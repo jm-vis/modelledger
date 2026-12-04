@@ -1,11 +1,13 @@
+<img src="docs/assets/banner.svg" width="100%" alt="ModelLedger banner">
+
 # ModelLedger
 
 Records and measures AI review runs.
 
 MIT licensed, Python, on PyPI as `vis-modelledger`.
 
-ModelLedger will record AI review runs and measure them: which reviewer looked at
-which change, what it found, and what the run cost in time and tokens. The ledger is
+ModelLedger will record AI review runs and measure them: what each reviewer finds, how
+much of it holds (precision and recall), and what the run costs in tokens. The ledger is
 meant to answer one question with numbers: what does a review by a second model add?
 
 ## Status
