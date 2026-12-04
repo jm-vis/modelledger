@@ -1,0 +1,54 @@
+# Publishes the Python distribution to PyPI with Trusted Publishing (OIDC): no API token, no
+# stored secret. PyPI accepts the upload only from this repository, this workflow file and the
+# environment `pypi`; the environment asks a required reviewer to approve every run.
+name: Publish to PyPI
+
+on:
+  workflow_dispatch:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build distribution
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install pypa/build
+        run: python3 -m pip install build
+      - name: Build a wheel and a source distribution
+        run: python3 -m build
+      - name: Store the distribution packages
+        uses: actions/upload-artifact@v5
+        with:
+          name: python-package-distributions
+          path: dist/
+          if-no-files-found: error
+
+  publish-to-pypi:
+    name: Publish to PyPI
+    needs:
+      - build
+    runs-on: ubuntu-latest
+    environment:
+      name: pypi
+      url: https://pypi.org/p/vis-modelledger
+    permissions:
+      id-token: write  # mandatory for Trusted Publishing
+    steps:
+      - name: Download the distribution packages
+        uses: actions/download-artifact@v6
+        with:
+          name: python-package-distributions
+          path: dist/
+      - name: Publish distribution to PyPI
+        uses: pypa/gh-action-pypi-publish@release/v1
