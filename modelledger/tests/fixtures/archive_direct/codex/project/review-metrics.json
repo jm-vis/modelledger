@@ -1,0 +1,42 @@
+{
+ "case_dir": "cases",
+ "ledger_path": "out/metrics-ledger.jsonl",
+ "out_dir": "out",
+ "reference_store": "review-metrics-references",
+ "reviewer": {
+  "kind": "codex_cli",
+  "codex": "C:\\archive\\python.exe",
+  "command": [
+   "<codex>",
+   "C:\\archive\\repo\\modelledger\\tests\\fake_codex_e2e.py",
+   "exec",
+   "--skip-git-repo-check",
+   "--enable",
+   "prefer_mxc",
+   "-c",
+   "suppress_unstable_features_warning=true",
+   "--model",
+   "<model>",
+   "-c",
+   "model_reasoning_effort=\"<effort>\"",
+   "-c",
+   "sandbox_mode=\"read-only\"",
+   "<isolation>",
+   "--json",
+   "-o",
+   "<last_message>",
+   "-"
+  ],
+  "model": "gpt-6-astra",
+  "effort": "high",
+  "timeout_s": 60,
+  "isolation": "acl_lock"
+ },
+ "arms": [
+  "house_diff_only"
+ ],
+ "counting_modes": [
+  "course",
+  "contract"
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "run_id": "demo-02__house_diff_only__r1",
+ "experiment_id": "exp",
+ "case_id": "demo-02",
+ "arm": "house_diff_only",
+ "repetition": 1,
+ "pair_id": "demo-02__r1",
+ "attempt": 1,
+ "run_status": "failed",
+ "abort_reason": "exit code 1",
+ "partial": false,
+ "parser_version": "1.1",
+ "calls": [
+  {
+   "role": null,
+   "call_id": "demo-02__house_diff_only__r1__general__t1",
+   "reviewer_input": {
+    "case_id": "demo-02",
+    "arm": "house_diff_only",
+    "title": "Add call_with_retry",
+    "diff": "--- a/retry.py\n+++ b/retry.py\n@@ -1,3 +1,16 @@\n+import time\n+\n+\n+def call_with_retry(func, attempts=3, delay=0.5):\n+    \"\"\"Call func up to `attempts` times and return its result.\"\"\"\n+    last_error = None\n+    for _ in range(attempts - 1):\n+        try:\n+            return func()\n+        except OSError as error:\n+            last_error = error\n+            time.sleep(delay)\n+    raise last_error\n",
+    "instructions": "Review the change (title and diff). Report each finding as one line `<MUSS|SOLL|HINWEIS> | <file>:<line> | <error class or -> | <text>`. If you find nothing, answer with the single line `NONE`. Report nothing else."
+   },
+   "review_result": {
+    "run_status": "failed",
+    "text": "MUSS | retry.py:7 | boundary | the loop runs attempts - 1 times\n",
+    "started_at": "2026-12-15T06:55:45+00:00",
+    "first_output_at": "2026-11-08T18:05:19+00:00",
+    "finished_at": "2026-12-15T06:55:45+00:00",
+    "usage": {
+     "input_tokens": 25214,
+     "output_tokens": 132,
+     "cache_write_tokens": 0,
+     "cache_read_tokens": 14080,
+     "reasoning_tokens": 87
+    },
+    "status": {
+     "input_tokens": "measured",
+     "output_tokens": "measured",
+     "cache_write_tokens": "measured",
+     "cache_read_tokens": "measured",
+     "reasoning_tokens": "measured",
+     "usage": "measured",
+     "retry": "not_observed",
+     "cost": "not_observed"
+    },
+    "abort_reason": "exit code 1",
+    "session_ref": "01a1bc55-ecc9-7003-8843-2195f90898e5",
+    "model": "gpt-6-astra",
+    "turns": 1,
+    "provider": "codex-cli",
+    "price_version": "codex-cli 0.166.0-alpha.6 2026-12-15",
+    "cost": null,
+    "currency": null,
+    "start_record": {
+     "argv": [
+      "C:\\archive\\python.exe",
+      "C:\\archive\\repo\\modelledger\\tests\\fake_codex_e2e.py",
+      "exec",
+      "--skip-git-repo-check",
+      "--enable",
+      "prefer_mxc",
+      "-c",
+      "suppress_unstable_features_warning=true",
+      "--model",
+      "gpt-6-astra",
+      "-c",
+      "model_reasoning_effort=\"high\"",
+      "-c",
+      "sandbox_mode=\"read-only\"",
+      "-c",
+      "permissions.messwerk.filesystem={':root'='read','C:/archive/work/refs'='deny','C:/archive/work/project'='deny'}",
+      "-c",
+      "default_permissions=\"messwerk\"",
+      "--json",
+      "-o",
+      "C:\\archive\\work\\project\\out\\exp\\raw\\demo-02__house_diff_only__r1__general__t1\\last-message.md",
+      "-"
+     ],
+     "cwd": "C:\\archive\\work\\project\\out\\exp\\raw\\demo-02__house_diff_only__r1__general__t1\\cwd",
+     "cwd_before": [],
+     "cwd_after": [],
+     "workdir_changed": null,
+     "timeout_cleanup": null,
+     "exit_code": 1,
+     "probe": null,
+     "start_context_chars": null,
+     "start_context_sources": null,
+     "lock_bound": true,
+     "reviewer_kind": "codex_cli",
+     "comparison_kind": "course",
+     "isolation": "acl_lock",
+     "lock": {
+      "profile": "messwerk",
+      "paths": [
+       "C:/archive/work/refs",
+       "C:/archive/work/project"
+      ]
+     },
+     "system_prompt_chars": 214,
+     "input_chars": 651,
+     "estimated_input_tokens": 162,
+     "warnings": 2,
+     "thread_id": "01a1bc55-ecc9-7003-8843-2195f90898e5",
+     "tool_events": 0,
+     "read_events": 0,
+     "write_events": 0,
+     "tool_events_denied": 0,
+     "tool_event_list": [],
+     "first_output_at": "2026-11-08T18:05:19+00:00",
+     "result_subtype": "success",
+     "is_error": false,
+     "rollout_path": "C:\\archive\\work\\home\\.codex\\sessions\\2026\\12\\15\\rollout-2026-12-15T07-55-45-01a1bc55-ecc9-7003-8843-2195f90898e5.jsonl",
+     "transcript_path": "C:\\archive\\work\\home\\.codex\\sessions\\2026\\12\\15\\rollout-2026-12-15T07-55-45-01a1bc55-ecc9-7003-8843-2195f90898e5.jsonl",
+     "num_turns": 1,
+     "cli_version": "0.166.0-alpha.6",
+     "tool_namespaces": [
+      "functions",
+      "clock",
+      "collaboration",
+      "mcp__cua_repl"
+     ],
+     "tools_available": [
+      "functions",
+      "clock",
+      "collaboration",
+      "mcp__cua_repl"
+     ],
+     "tool_calls": 0,
+     "tool_outputs": 0,
+     "model": "gpt-6-astra",
+     "effort": "high",
+     "sandbox": "read-only",
+     "evidence_gaps": [
+      "unattributed input block"
+     ],
+     "isolation_hash": "af33ad52362d128a5d4bf7c8ba09acb1919368747218c330964919af0da48171",
+     "recipe_version": "5490a7e8",
+     "token_difference_estimated": 25052
+    }
+   },
+   "status": "failed",
+   "abort_reason": "exit code 1",
+   "findings": [
+    {
+     "finding_id": "demo-02__house_diff_only__r1__general__t1-f001",
+     "run_id": "demo-02__house_diff_only__r1",
+     "text": "the loop runs attempts - 1 times",
+     "severity": "high",
+     "location": "retry.py:7",
+     "defect_class": "boundary"
+    }
+   ],
+   "problems": []
+  }
+ ],
+ "session_link": {
+  "status": "missing",
+  "reason": "lookup exit 1",
+  "calls": [
+   {
+    "call_id": "demo-02__house_diff_only__r1__general__t1",
+    "expected": true,
+    "session_id": "01a1bc55-ecc9-7003-8843-2195f90898e5",
+    "transcript": "C:\\archive\\work\\home\\.codex\\sessions\\2026\\12\\15\\rollout-2026-12-15T07-55-45-01a1bc55-ecc9-7003-8843-2195f90898e5.jsonl",
+    "status": "missing",
+    "reason": "lookup exit 1"
+   }
+  ]
+ }
+}

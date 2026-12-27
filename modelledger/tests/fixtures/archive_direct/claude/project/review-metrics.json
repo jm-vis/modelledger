@@ -1,0 +1,44 @@
+{
+ "case_dir": "cases",
+ "ledger_path": "out/metrics-ledger.jsonl",
+ "out_dir": "out",
+ "reference_store": "review-metrics-references",
+ "reviewer": {
+  "kind": "claude_cli",
+  "command": [
+   "C:\\archive\\python.exe",
+   "C:\\archive\\repo\\modelledger\\tests\\fake_claude_e2e.py",
+   "-p",
+   "--output-format",
+   "stream-json",
+   "--verbose",
+   "--model",
+   "<model>",
+   "--effort",
+   "<effort>",
+   "--system-prompt",
+   "<instructions>",
+   "--tools",
+   "",
+   "--disallowed-tools",
+   "*",
+   "--strict-mcp-config",
+   "--setting-sources",
+   "",
+   "--permission-mode",
+   "dontAsk",
+   "--max-turns",
+   "1"
+  ],
+  "model": "fable",
+  "effort": "high",
+  "timeout_s": 60
+ },
+ "arms": [
+  "house_diff_only"
+ ],
+ "counting_modes": [
+  "course",
+  "contract"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "case_id": "house-07",
+  "case_version": "1",
+  "title": "Add settings.py: project settings and reference store resolution",
+  "task": "Build settings.py: load_settings(project_root) reads review-metrics.json, uses documented defaults without the file and resolves paths against the project root, and resolve_reference_dir(settings) resolves the name of the sealed reference store through a machine-local mapping.",
+  "visible_requirements": "No fixed paths in the code. The reference store is a name, never a path inside the project or the package. The settings select arms (names from the arm table) and counting modes.",
+  "area": "settings",
+  "risk_group": "medium",
+  "defect_family": "input-validation",
+  "split": "house-p1",
+  "language": "python",
+  "project": "houserepo",
+  "repo": "00_HouseRepo",
+  "base_revision": "0f150c329bab9dcc2ff2184ae24b1ce9780a3694",
+  "diff_file": "C:/Users/user/00_HouseRepo/scripts/_work_rfc0029_messwerk/p1e-r1.diff",
+  "target_file": "scripts/review_metrics/settings.py",
+  "context_files": [
+    "scripts/review_metrics/contracts.py"
+  ],
+  "diff_hash": "41af51392eccee6771f4b4b3658ebf3f5d1278e8c1e3be75c94f17e9d080fd97",
+  "source_manifest": {
+    "scripts/review_metrics/contracts.py": "59bca0c883e75421638ab444d9bd9ed214e6b123e1a492f43ffb4bcb4aa1393e",
+    "scripts/review_metrics/settings.py": "55ed5e1484a5833bba7ef73de7322fd5e976a51b63b1d07f02e9dc5557f17ed1"
+  },
+  "built_at": "2026-11-07T18:35:09Z",
+  "tool": "casebuild",
+  "diff_file_name": "p1e-r1.diff",
+  "line_endings_normalized": "LF"
+}

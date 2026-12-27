@@ -1,0 +1,211 @@
+{
+ "run_id": "op-20261215T065547Z-be6611__house_operation__r1",
+ "experiment_id": "op-20261215T065547Z-be6611",
+ "case_id": "op-20261215T065547Z-be6611",
+ "arm": "house_operation",
+ "repetition": 1,
+ "pair_id": "op-20261215T065547Z-be6611__r1",
+ "attempt": 1,
+ "run_status": "invalid",
+ "abort_reason": "unparsable answer: 1 problem line(s)",
+ "partial": false,
+ "parser_version": "1.0",
+ "calls": [
+  {
+   "role": null,
+   "call_id": "op-20261215T065547Z-be6611__house_operation__r1__general__t1",
+   "reviewer_input": {
+    "case_id": "op-20261215T065547Z-be6611",
+    "arm": "house_operation",
+    "title": "archive",
+    "task": "# Prüfauftrag\n\nRolle: Reviewer. Umfang: pkg.\nDiff: change.diff SHA-256 53bee587d70eefcb56820072841cc1bfe62733151afa195ee564d38fc2f3e4bd\n",
+    "diff": "(the diff files are named in the order above)",
+    "instructions": "Review the change as instructed above. You may read the working tree and the diff files named above. Begin your answer with one line per finding `<MUSS|SOLL|HINWEIS> | <file>:<line or -> | <error class or -> | <text>`, or the single line `NONE`; then an empty line; then your reasoning; end with the single line `VERDICT: APPROVED` or `VERDICT: REVISE`."
+   },
+   "review_result": {
+    "run_status": "completed",
+    "text": "MUSS | pkg/a.py:1 | boundary | The constant is wrong\nSOLL | - | - | Naming\n\nReasoning: see the diff.\nVERDICT: REVISE\n",
+    "started_at": "2026-12-15T06:55:47+00:00",
+    "first_output_at": "2026-11-08T18:07:30+00:00",
+    "finished_at": "2026-12-15T06:55:47+00:00",
+    "usage": {
+     "input_tokens": 50279,
+     "output_tokens": 133,
+     "cache_write_tokens": 0,
+     "cache_read_tokens": 45696,
+     "reasoning_tokens": 0
+    },
+    "status": {
+     "input_tokens": "measured",
+     "output_tokens": "measured",
+     "cache_write_tokens": "measured",
+     "cache_read_tokens": "measured",
+     "reasoning_tokens": "measured",
+     "usage": "measured",
+     "retry": "not_observed",
+     "cost": "not_observed"
+    },
+    "abort_reason": null,
+    "session_ref": "01a1bc57-f35c-7f43-8aff-841b29093597",
+    "model": "gpt-6-astra",
+    "turns": 2,
+    "provider": "codex-cli",
+    "price_version": "codex-cli 0.166.0-alpha.6 2026-12-15",
+    "cost": null,
+    "currency": null,
+    "start_record": {
+     "argv": [
+      "C:\\archive\\python.exe",
+      "C:\\archive\\repo\\modelledger\\tests\\fake_codex_e2e.py",
+      "exec",
+      "--skip-git-repo-check",
+      "--enable",
+      "prefer_mxc",
+      "-c",
+      "suppress_unstable_features_warning=true",
+      "--model",
+      "gpt-6-astra",
+      "-c",
+      "model_reasoning_effort=\"high\"",
+      "-c",
+      "sandbox_mode=\"read-only\"",
+      "--json",
+      "-o",
+      "C:\\archive\\work\\project\\out\\op-20261215T065547Z-be6611\\raw\\op-20261215T065547Z-be6611__house_operation__r1__general__t1\\last-message.md",
+      "-"
+     ],
+     "cwd": "C:\\archive\\work\\repo",
+     "cwd_before": [],
+     "cwd_after": [],
+     "workdir_changed": [],
+     "timeout_cleanup": null,
+     "exit_code": 0,
+     "probe": null,
+     "start_context_chars": 109571,
+     "start_context_sources": [
+      {
+       "type": "model.base_instructions",
+       "chars": 21175
+      },
+      {
+       "type": "additional_tools",
+       "chars": 49803
+      },
+      {
+       "type": "host_skills.instructions",
+       "chars": 22170
+      },
+      {
+       "type": "permissions.instructions",
+       "chars": 342
+      },
+      {
+       "type": "collaboration_mode.instructions",
+       "chars": 1056
+      },
+      {
+       "type": "plugins.recommendations",
+       "chars": 876
+      },
+      {
+       "type": "multi_agent.role_instructions",
+       "chars": 2400
+      },
+      {
+       "type": "multi_agent.mode_instructions",
+       "chars": 271
+      },
+      {
+       "type": "agents_md.instructions",
+       "chars": 10774
+      },
+      {
+       "type": "environments.environment_context",
+       "chars": 633
+      },
+      {
+       "type": "hooks.additional_context",
+       "chars": 71
+      }
+     ],
+     "lock_bound": null,
+     "reviewer_kind": "codex_cli",
+     "comparison_kind": "operation",
+     "isolation": null,
+     "lock": null,
+     "system_prompt_chars": 353,
+     "input_chars": 567,
+     "estimated_input_tokens": 141,
+     "workdir_files": 3,
+     "warnings": 2,
+     "thread_id": "01a1bc57-f35c-7f43-8aff-841b29093597",
+     "tool_events": 1,
+     "read_events": 1,
+     "write_events": 0,
+     "tool_events_denied": 0,
+     "tool_event_list": [
+      {
+       "type": "command_execution",
+       "command": "\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -LiteralPath 'C:\\\\Users\\\\user\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c7de447c7b788683\\\\ed53c31f-32b3-4737-bcbe-55db705343d7\\\\scratchpad\\\\vorlaufc\\\\cwd4\\\\offen.txt' -Raw\"",
+       "exit_code": 0,
+       "status": "completed",
+       "output_chars": 25,
+       "write": false,
+       "read": true,
+       "denied": false,
+       "bait_in_output": false
+      }
+     ],
+     "first_output_at": "2026-11-08T18:07:30+00:00",
+     "result_subtype": "success",
+     "is_error": false,
+     "rollout_path": "C:\\archive\\work\\home\\.codex\\sessions\\2026\\12\\15\\rollout-2026-12-15T07-55-47-01a1bc57-f35c-7f43-8aff-841b29093597.jsonl",
+     "transcript_path": "C:\\archive\\work\\home\\.codex\\sessions\\2026\\12\\15\\rollout-2026-12-15T07-55-47-01a1bc57-f35c-7f43-8aff-841b29093597.jsonl",
+     "num_turns": 2,
+     "cli_version": "0.166.0-alpha.6",
+     "tool_namespaces": [
+      "functions",
+      "clock",
+      "collaboration",
+      "mcp__cua_repl"
+     ],
+     "tools_available": [
+      "functions",
+      "clock",
+      "collaboration",
+      "mcp__cua_repl"
+     ],
+     "tool_calls": 1,
+     "tool_outputs": 1,
+     "model": "gpt-6-astra",
+     "effort": "high",
+     "sandbox": "read-only",
+     "evidence_gaps": [],
+     "isolation_hash": "4f8a124ccdddc5980bbc8c961b165bad38deb64f53a1345c346aca446f76deb2",
+     "recipe_version": "b4bf8f99",
+     "token_difference_estimated": 50138
+    }
+   },
+   "status": "invalid",
+   "abort_reason": "unparsable answer: 1 problem line(s)",
+   "findings": [],
+   "problems": [
+    "line 2: unreadable place"
+   ]
+  }
+ ],
+ "session_link": {
+  "status": "missing",
+  "reason": "lookup exit 1",
+  "calls": [
+   {
+    "call_id": "op-20261215T065547Z-be6611__house_operation__r1__general__t1",
+    "expected": true,
+    "session_id": "01a1bc57-f35c-7f43-8aff-841b29093597",
+    "transcript": "C:\\archive\\work\\home\\.codex\\sessions\\2026\\12\\15\\rollout-2026-12-15T07-55-47-01a1bc57-f35c-7f43-8aff-841b29093597.jsonl",
+    "status": "missing",
+    "reason": "lookup exit 1"
+   }
+  ]
+ }
+}

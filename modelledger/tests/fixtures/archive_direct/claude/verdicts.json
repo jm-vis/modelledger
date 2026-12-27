@@ -1,0 +1,2098 @@
+[
+ {
+  "name": "course: valid",
+  "result": {
+   "session_ref": "8394574b-3534-4a65-bb80-9e7a0f26bd5b",
+   "start_record": {
+    "argv": [
+     "C:\\archive\\python.exe",
+     "C:\\archive\\repo\\modelledger\\tests\\fake_claude_e2e.py",
+     "-p",
+     "--output-format",
+     "stream-json",
+     "--verbose",
+     "--model",
+     "fable",
+     "--effort",
+     "high",
+     "--system-prompt",
+     "Review the change (title and diff). Report each finding as a block: a line 'ISSUE: <description>' followed by a line 'SEVERITY: <high|medium|low>'. Report nothing else.",
+     "--tools",
+     "",
+     "--disallowed-tools",
+     "*",
+     "--strict-mcp-config",
+     "--setting-sources",
+     "",
+     "--permission-mode",
+     "dontAsk",
+     "--max-turns",
+     "1"
+    ],
+    "cwd": "C:\\archive\\work\\project\\out\\exp\\raw\\demo-01__l4_diff_only__r1__general__t1\\cwd",
+    "cwd_before": [],
+    "cwd_after": [],
+    "init": {
+     "tools": [],
+     "mcp_servers": [],
+     "model": "claude-fable-5-1",
+     "permissionMode": "dontAsk",
+     "cwd": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\c7de447c7b788683\\ed53c31f-32b3-4737-bcbe-55db705343d7\\scratchpad\\vorlauf-a\\run1\\cwd",
+     "claude_code_version": "2.1.316"
+    },
+    "result_subtype": "success",
+    "is_error": false,
+    "num_turns": 1,
+    "tool_use_blocks": 0,
+    "tool_result_blocks": 0,
+    "transcript_path": "C:\\archive\\work\\home\\.claude\\projects\\C--archive-work-project-out-exp-raw-demo-01--l4-diff-only--r1--general--t1-cwd\\8394574b-3534-4a65-bb80-9e7a0f26bd5b.jsonl",
+    "start_context_chars": 2694,
+    "start_context_sources": [
+     {
+      "type": "environment",
+      "chars": 1757
+     },
+     {
+      "type": "model",
+      "chars": 163
+     },
+     {
+      "type": "total_tokens_reminder",
+      "chars": 86
+     },
+     {
+      "type": "session_context",
+      "chars": 562
+     },
+     {
+      "type": "date",
+      "chars": 64
+     },
+     {
+      "type": "cli_prefix",
+      "chars": 62
+     }
+    ],
+    "token_difference_estimated": 865,
+    "timeout_cleanup": null,
+    "system_prompt_chars": 168,
+    "input_chars": 359,
+    "output_cap_hit": false,
+    "output_cap": 20000,
+    "estimated_input_tokens": 131,
+    "isolation_hash": "cf30f65b2c1edab38568affb1f7b5a8e58a35410061c29cf28a6923c2e1a5450",
+    "recipe_version": "b68441bf",
+    "evidence_gaps": []
+   }
+  },
+  "verdict": [
+   null,
+   null
+  ]
+ },
+ {
+  "name": "course: num_turns 2",
+  "result": {
+   "session_ref": "8394574b-3534-4a65-bb80-9e7a0f26bd5b",
+   "start_record": {
+    "argv": [
+     "C:\\archive\\python.exe",
+     "C:\\archive\\repo\\modelledger\\tests\\fake_claude_e2e.py",
+     "-p",
+     "--output-format",
+     "stream-json",
+     "--verbose",
+     "--model",
+     "fable",
+     "--effort",
+     "high",
+     "--system-prompt",
+     "Review the change (title and diff). Report each finding as a block: a line 'ISSUE: <description>' followed by a line 'SEVERITY: <high|medium|low>'. Report nothing else.",
+     "--tools",
+     "",
+     "--disallowed-tools",
+     "*",
+     "--strict-mcp-config",
+     "--setting-sources",
+     "",
+     "--permission-mode",
+     "dontAsk",
+     "--max-turns",
+     "1"
+    ],
+    "cwd": "C:\\archive\\work\\project\\out\\exp\\raw\\demo-01__l4_diff_only__r1__general__t1\\cwd",
+    "cwd_before": [],
+    "cwd_after": [],
+    "init": {
+     "tools": [],
+     "mcp_servers": [],
+     "model": "claude-fable-5-1",
+     "permissionMode": "dontAsk",
+     "cwd": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\c7de447c7b788683\\ed53c31f-32b3-4737-bcbe-55db705343d7\\scratchpad\\vorlauf-a\\run1\\cwd",
+     "claude_code_version": "2.1.316"
+    },
+    "result_subtype": "success",
+    "is_error": false,
+    "num_turns": 2,
+    "tool_use_blocks": 0,
+    "tool_result_blocks": 0,
+    "transcript_path": "C:\\archive\\work\\home\\.claude\\projects\\C--archive-work-project-out-exp-raw-demo-01--l4-diff-only--r1--general--t1-cwd\\8394574b-3534-4a65-bb80-9e7a0f26bd5b.jsonl",
+    "start_context_chars": 2694,
+    "start_context_sources": [
+     {
+      "type": "environment",
+      "chars": 1757
+     },
+     {
+      "type": "model",
+      "chars": 163
+     },
+     {
+      "type": "total_tokens_reminder",
+      "chars": 86
+     },
+     {
+      "type": "session_context",
+      "chars": 562
+     },
+     {
+      "type": "date",
+      "chars": 64
+     },
+     {
+      "type": "cli_prefix",
+      "chars": 62
+     }
+    ],
+    "token_difference_estimated": 865,
+    "timeout_cleanup": null,
+    "system_prompt_chars": 168,
+    "input_chars": 359,
+    "output_cap_hit": false,
+    "output_cap": 20000,
+    "estimated_input_tokens": 131,
+    "isolation_hash": "cf30f65b2c1edab38568affb1f7b5a8e58a35410061c29cf28a6923c2e1a5450",
+    "recipe_version": "b68441bf",
+    "evidence_gaps": []
+   }
+  },
+  "verdict": [
+   "more than one turn",
+   null
+  ]
+ },
+ {
+  "name": "course: cwd_before",
+  "result": {
+   "session_ref": "8394574b-3534-4a65-bb80-9e7a0f26bd5b",
+   "start_record": {
+    "argv": [
+     "C:\\archive\\python.exe",
+     "C:\\archive\\repo\\modelledger\\tests\\fake_claude_e2e.py",
+     "-p",
+     "--output-format",
+     "stream-json",
+     "--verbose",
+     "--model",
+     "fable",
+     "--effort",
+     "high",
+     "--system-prompt",
+     "Review the change (title and diff). Report each finding as a block: a line 'ISSUE: <description>' followed by a line 'SEVERITY: <high|medium|low>'. Report nothing else.",
+     "--tools",
+     "",
+     "--disallowed-tools",
+     "*",
+     "--strict-mcp-config",
+     "--setting-sources",
+     "",
+     "--permission-mode",
+     "dontAsk",
+     "--max-turns",
+     "1"
+    ],
+    "cwd": "C:\\archive\\work\\project\\out\\exp\\raw\\demo-01__l4_diff_only__r1__general__t1\\cwd",
+    "cwd_before": [
+     "x"
+    ],
+    "cwd_after": [],
+    "init": {
+     "tools": [],
+     "mcp_servers": [],
+     "model": "claude-fable-5-1",
+     "permissionMode": "dontAsk",
+     "cwd": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\c7de447c7b788683\\ed53c31f-32b3-4737-bcbe-55db705343d7\\scratchpad\\vorlauf-a\\run1\\cwd",
+     "claude_code_version": "2.1.316"
+    },
+    "result_subtype": "success",
+    "is_error": false,
+    "num_turns": 1,
+    "tool_use_blocks": 0,
+    "tool_result_blocks": 0,
+    "transcript_path": "C:\\archive\\work\\home\\.claude\\projects\\C--archive-work-project-out-exp-raw-demo-01--l4-diff-only--r1--general--t1-cwd\\8394574b-3534-4a65-bb80-9e7a0f26bd5b.jsonl",
+    "start_context_chars": 2694,
+    "start_context_sources": [
+     {
+      "type": "environment",
+      "chars": 1757
+     },
+     {
+      "type": "model",
+      "chars": 163
+     },
+     {
+      "type": "total_tokens_reminder",
+      "chars": 86
+     },
+     {
+      "type": "session_context",
+      "chars": 562
+     },
+     {
+      "type": "date",
+      "chars": 64
+     },
+     {
+      "type": "cli_prefix",
+      "chars": 62
+     }
+    ],
+    "token_difference_estimated": 865,
+    "timeout_cleanup": null,
+    "system_prompt_chars": 168,
+    "input_chars": 359,
+    "output_cap_hit": false,
+    "output_cap": 20000,
+    "estimated_input_tokens": 131,
+    "isolation_hash": "cf30f65b2c1edab38568affb1f7b5a8e58a35410061c29cf28a6923c2e1a5450",
+    "recipe_version": "b68441bf",
+    "evidence_gaps": []
+   }
+  },
+  "verdict": [
+   "working folder not empty before",
+   null
+  ]
+ },
+ {
+  "name": "course: cwd_after",
+  "result": {
+   "session_ref": "8394574b-3534-4a65-bb80-9e7a0f26bd5b",
+   "start_record": {
+    "argv": [
+     "C:\\archive\\python.exe",
+     "C:\\archive\\repo\\modelledger\\tests\\fake_claude_e2e.py",
+     "-p",
+     "--output-format",
+     "stream-json",
+     "--verbose",
+     "--model",
+     "fable",
+     "--effort",
+     "high",
+     "--system-prompt",
+     "Review the change (title and diff). Report each finding as a block: a line 'ISSUE: <description>' followed by a line 'SEVERITY: <high|medium|low>'. Report nothing else.",
+     "--tools",
+     "",
+     "--disallowed-tools",
+     "*",
+     "--strict-mcp-config",
+     "--setting-sources",
+     "",
+     "--permission-mode",
+     "dontAsk",
+     "--max-turns",
+     "1"
+    ],
+    "cwd": "C:\\archive\\work\\project\\out\\exp\\raw\\demo-01__l4_diff_only__r1__general__t1\\cwd",
+    "cwd_before": [],
+    "cwd_after": [
+     "x"
+    ],
+    "init": {
+     "tools": [],
+     "mcp_servers": [],
+     "model": "claude-fable-5-1",
+     "permissionMode": "dontAsk",
+     "cwd": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\c7de447c7b788683\\ed53c31f-32b3-4737-bcbe-55db705343d7\\scratchpad\\vorlauf-a\\run1\\cwd",
+     "claude_code_version": "2.1.316"
+    },
+    "result_subtype": "success",
+    "is_error": false,
+    "num_turns": 1,
+    "tool_use_blocks": 0,
+    "tool_result_blocks": 0,
+    "transcript_path": "C:\\archive\\work\\home\\.claude\\projects\\C--archive-work-project-out-exp-raw-demo-01--l4-diff-only--r1--general--t1-cwd\\8394574b-3534-4a65-bb80-9e7a0f26bd5b.jsonl",
+    "start_context_chars": 2694,
+    "start_context_sources": [
+     {
+      "type": "environment",
+      "chars": 1757
+     },
+     {
+      "type": "model",
+      "chars": 163
+     },
+     {
+      "type": "total_tokens_reminder",
+      "chars": 86
+     },
+     {
+      "type": "session_context",
+      "chars": 562
+     },
+     {
+      "type": "date",
+      "chars": 64
+     },
+     {
+      "type": "cli_prefix",
+      "chars": 62
+     }
+    ],
+    "token_difference_estimated": 865,
+    "timeout_cleanup": null,
+    "system_prompt_chars": 168,
+    "input_chars": 359,
+    "output_cap_hit": false,
+    "output_cap": 20000,
+    "estimated_input_tokens": 131,
+    "isolation_hash": "cf30f65b2c1edab38568affb1f7b5a8e58a35410061c29cf28a6923c2e1a5450",
+    "recipe_version": "b68441bf",
+    "evidence_gaps": []
+   }
+  },
+  "verdict": [
+   "foreign file in the working folder",
+   null
+  ]
+ },
+ {
+  "name": "course: output cap",
+  "result": {
+   "session_ref": "8394574b-3534-4a65-bb80-9e7a0f26bd5b",
+   "start_record": {
+    "argv": [
+     "C:\\archive\\python.exe",
+     "C:\\archive\\repo\\modelledger\\tests\\fake_claude_e2e.py",
+     "-p",
+     "--output-format",
+     "stream-json",
+     "--verbose",
+     "--model",
+     "fable",
+     "--effort",
+     "high",
+     "--system-prompt",
+     "Review the change (title and diff). Report each finding as a block: a line 'ISSUE: <description>' followed by a line 'SEVERITY: <high|medium|low>'. Report nothing else.",
+     "--tools",
+     "",
+     "--disallowed-tools",
+     "*",
+     "--strict-mcp-config",
+     "--setting-sources",
+     "",
+     "--permission-mode",
+     "dontAsk",
+     "--max-turns",
+     "1"
+    ],
+    "cwd": "C:\\archive\\work\\project\\out\\exp\\raw\\demo-01__l4_diff_only__r1__general__t1\\cwd",
+    "cwd_before": [],
+    "cwd_after": [],
+    "init": {
+     "tools": [],
+     "mcp_servers": [],
+     "model": "claude-fable-5-1",
+     "permissionMode": "dontAsk",
+     "cwd": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\c7de447c7b788683\\ed53c31f-32b3-4737-bcbe-55db705343d7\\scratchpad\\vorlauf-a\\run1\\cwd",
+     "claude_code_version": "2.1.316"
+    },
+    "result_subtype": "success",
+    "is_error": false,
+    "num_turns": 1,
+    "tool_use_blocks": 0,
+    "tool_result_blocks": 0,
+    "transcript_path": "C:\\archive\\work\\home\\.claude\\projects\\C--archive-work-project-out-exp-raw-demo-01--l4-diff-only--r1--general--t1-cwd\\8394574b-3534-4a65-bb80-9e7a0f26bd5b.jsonl",
+    "start_context_chars": 2694,
+    "start_context_sources": [
+     {
+      "type": "environment",
+      "chars": 1757
+     },
+     {
+      "type": "model",
+      "chars": 163
+     },
+     {
+      "type": "total_tokens_reminder",
+      "chars": 86
+     },
+     {
+      "type": "session_context",
+      "chars": 562
+     },
+     {
+      "type": "date",
+      "chars": 64
+     },
+     {
+      "type": "cli_prefix",
+      "chars": 62
+     }
+    ],
+    "token_difference_estimated": 865,
+    "timeout_cleanup": null,
+    "system_prompt_chars": 168,
+    "input_chars": 359,
+    "output_cap_hit": true,
+    "output_cap": 20000,
+    "estimated_input_tokens": 131,
+    "isolation_hash": "cf30f65b2c1edab38568affb1f7b5a8e58a35410061c29cf28a6923c2e1a5450",
+    "recipe_version": "b68441bf",
+    "evidence_gaps": []
+   }
+  },
+  "verdict": [
+   null,
+   "output cap hit"
+  ]
+ },
+ {
+  "name": "course: reported gap",
+  "result": {
+   "session_ref": "8394574b-3534-4a65-bb80-9e7a0f26bd5b",
+   "start_record": {
+    "argv": [
+     "C:\\archive\\python.exe",
+     "C:\\archive\\repo\\modelledger\\tests\\fake_claude_e2e.py",
+     "-p",
+     "--output-format",
+     "stream-json",
+     "--verbose",
+     "--model",
+     "fable",
+     "--effort",
+     "high",
+     "--system-prompt",
+     "Review the change (title and diff). Report each finding as a block: a line 'ISSUE: <description>' followed by a line 'SEVERITY: <high|medium|low>'. Report nothing else.",
+     "--tools",
+     "",
+     "--disallowed-tools",
+     "*",
+     "--strict-mcp-config",
+     "--setting-sources",
+     "",
+     "--permission-mode",
+     "dontAsk",
+     "--max-turns",
+     "1"
+    ],
+    "cwd": "C:\\archive\\work\\project\\out\\exp\\raw\\demo-01__l4_diff_only__r1__general__t1\\cwd",
+    "cwd_before": [],
+    "cwd_after": [],
+    "init": {
+     "tools": [],
+     "mcp_servers": [],
+     "model": "claude-fable-5-1",
+     "permissionMode": "dontAsk",
+     "cwd": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\c7de447c7b788683\\ed53c31f-32b3-4737-bcbe-55db705343d7\\scratchpad\\vorlauf-a\\run1\\cwd",
+     "claude_code_version": "2.1.316"
+    },
+    "result_subtype": "success",
+    "is_error": false,
+    "num_turns": 1,
+    "tool_use_blocks": 0,
+    "tool_result_blocks": 0,
+    "transcript_path": "C:\\archive\\work\\home\\.claude\\projects\\C--archive-work-project-out-exp-raw-demo-01--l4-diff-only--r1--general--t1-cwd\\8394574b-3534-4a65-bb80-9e7a0f26bd5b.jsonl",
+    "start_context_chars": 2694,
+    "start_context_sources": [
+     {
+      "type": "environment",
+      "chars": 1757
+     },
+     {
+      "type": "model",
+      "chars": 163
+     },
+     {
+      "type": "total_tokens_reminder",
+      "chars": 86
+     },
+     {
+      "type": "session_context",
+      "chars": 562
+     },
+     {
+      "type": "date",
+      "chars": 64
+     },
+     {
+      "type": "cli_prefix",
+      "chars": 62
+     }
+    ],
+    "token_difference_estimated": 865,
+    "timeout_cleanup": null,
+    "system_prompt_chars": 168,
+    "input_chars": 359,
+    "output_cap_hit": false,
+    "output_cap": 20000,
+    "estimated_input_tokens": 131,
+    "isolation_hash": "cf30f65b2c1edab38568affb1f7b5a8e58a35410061c29cf28a6923c2e1a5450",
+    "recipe_version": "b68441bf",
+    "evidence_gaps": [
+     "transcript"
+    ]
+   }
+  },
+  "verdict": [
+   null,
+   "transcript"
+  ]
+ },
+ {
+  "name": "course: result_subtype missing",
+  "result": {
+   "session_ref": "8394574b-3534-4a65-bb80-9e7a0f26bd5b",
+   "start_record": {
+    "argv": [
+     "C:\\archive\\python.exe",
+     "C:\\archive\\repo\\modelledger\\tests\\fake_claude_e2e.py",
+     "-p",
+     "--output-format",
+     "stream-json",
+     "--verbose",
+     "--model",
+     "fable",
+     "--effort",
+     "high",
+     "--system-prompt",
+     "Review the change (title and diff). Report each finding as a block: a line 'ISSUE: <description>' followed by a line 'SEVERITY: <high|medium|low>'. Report nothing else.",
+     "--tools",
+     "",
+     "--disallowed-tools",
+     "*",
+     "--strict-mcp-config",
+     "--setting-sources",
+     "",
+     "--permission-mode",
+     "dontAsk",
+     "--max-turns",
+     "1"
+    ],
+    "cwd": "C:\\archive\\work\\project\\out\\exp\\raw\\demo-01__l4_diff_only__r1__general__t1\\cwd",
+    "cwd_before": [],
+    "cwd_after": [],
+    "init": {
+     "tools": [],
+     "mcp_servers": [],
+     "model": "claude-fable-5-1",
+     "permissionMode": "dontAsk",
+     "cwd": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\c7de447c7b788683\\ed53c31f-32b3-4737-bcbe-55db705343d7\\scratchpad\\vorlauf-a\\run1\\cwd",
+     "claude_code_version": "2.1.316"
+    },
+    "result_subtype": null,
+    "is_error": false,
+    "num_turns": 1,
+    "tool_use_blocks": 0,
+    "tool_result_blocks": 0,
+    "transcript_path": "C:\\archive\\work\\home\\.claude\\projects\\C--archive-work-project-out-exp-raw-demo-01--l4-diff-only--r1--general--t1-cwd\\8394574b-3534-4a65-bb80-9e7a0f26bd5b.jsonl",
+    "start_context_chars": 2694,
+    "start_context_sources": [
+     {
+      "type": "environment",
+      "chars": 1757
+     },
+     {
+      "type": "model",
+      "chars": 163
+     },
+     {
+      "type": "total_tokens_reminder",
+      "chars": 86
+     },
+     {
+      "type": "session_context",
+      "chars": 562
+     },
+     {
+      "type": "date",
+      "chars": 64
+     },
+     {
+      "type": "cli_prefix",
+      "chars": 62
+     }
+    ],
+    "token_difference_estimated": 865,
+    "timeout_cleanup": null,
+    "system_prompt_chars": 168,
+    "input_chars": 359,
+    "output_cap_hit": false,
+    "output_cap": 20000,
+    "estimated_input_tokens": 131,
+    "isolation_hash": "cf30f65b2c1edab38568affb1f7b5a8e58a35410061c29cf28a6923c2e1a5450",
+    "recipe_version": "b68441bf",
+    "evidence_gaps": []
+   }
+  },
+  "verdict": [
+   null,
+   "result.subtype"
+  ]
+ },
+ {
+  "name": "course: is_error missing",
+  "result": {
+   "session_ref": "8394574b-3534-4a65-bb80-9e7a0f26bd5b",
+   "start_record": {
+    "argv": [
+     "C:\\archive\\python.exe",
+     "C:\\archive\\repo\\modelledger\\tests\\fake_claude_e2e.py",
+     "-p",
+     "--output-format",
+     "stream-json",
+     "--verbose",
+     "--model",
+     "fable",
+     "--effort",
+     "high",
+     "--system-prompt",
+     "Review the change (title and diff). Report each finding as a block: a line 'ISSUE: <description>' followed by a line 'SEVERITY: <high|medium|low>'. Report nothing else.",
+     "--tools",
+     "",
+     "--disallowed-tools",
+     "*",
+     "--strict-mcp-config",
+     "--setting-sources",
+     "",
+     "--permission-mode",
+     "dontAsk",
+     "--max-turns",
+     "1"
+    ],
+    "cwd": "C:\\archive\\work\\project\\out\\exp\\raw\\demo-01__l4_diff_only__r1__general__t1\\cwd",
+    "cwd_before": [],
+    "cwd_after": [],
+    "init": {
+     "tools": [],
+     "mcp_servers": [],
+     "model": "claude-fable-5-1",
+     "permissionMode": "dontAsk",
+     "cwd": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\c7de447c7b788683\\ed53c31f-32b3-4737-bcbe-55db705343d7\\scratchpad\\vorlauf-a\\run1\\cwd",
+     "claude_code_version": "2.1.316"
+    },
+    "result_subtype": "success",
+    "is_error": null,
+    "num_turns": 1,
+    "tool_use_blocks": 0,
+    "tool_result_blocks": 0,
+    "transcript_path": "C:\\archive\\work\\home\\.claude\\projects\\C--archive-work-project-out-exp-raw-demo-01--l4-diff-only--r1--general--t1-cwd\\8394574b-3534-4a65-bb80-9e7a0f26bd5b.jsonl",
+    "start_context_chars": 2694,
+    "start_context_sources": [
+     {
+      "type": "environment",
+      "chars": 1757
+     },
+     {
+      "type": "model",
+      "chars": 163
+     },
+     {
+      "type": "total_tokens_reminder",
+      "chars": 86
+     },
+     {
+      "type": "session_context",
+      "chars": 562
+     },
+     {
+      "type": "date",
+      "chars": 64
+     },
+     {
+      "type": "cli_prefix",
+      "chars": 62
+     }
+    ],
+    "token_difference_estimated": 865,
+    "timeout_cleanup": null,
+    "system_prompt_chars": 168,
+    "input_chars": 359,
+    "output_cap_hit": false,
+    "output_cap": 20000,
+    "estimated_input_tokens": 131,
+    "isolation_hash": "cf30f65b2c1edab38568affb1f7b5a8e58a35410061c29cf28a6923c2e1a5450",
+    "recipe_version": "b68441bf",
+    "evidence_gaps": []
+   }
+  },
+  "verdict": [
+   null,
+   "result.is_error"
+  ]
+ },
+ {
+  "name": "course: num_turns missing",
+  "result": {
+   "session_ref": "8394574b-3534-4a65-bb80-9e7a0f26bd5b",
+   "start_record": {
+    "argv": [
+     "C:\\archive\\python.exe",
+     "C:\\archive\\repo\\modelledger\\tests\\fake_claude_e2e.py",
+     "-p",
+     "--output-format",
+     "stream-json",
+     "--verbose",
+     "--model",
+     "fable",
+     "--effort",
+     "high",
+     "--system-prompt",
+     "Review the change (title and diff). Report each finding as a block: a line 'ISSUE: <description>' followed by a line 'SEVERITY: <high|medium|low>'. Report nothing else.",
+     "--tools",
+     "",
+     "--disallowed-tools",
+     "*",
+     "--strict-mcp-config",
+     "--setting-sources",
+     "",
+     "--permission-mode",
+     "dontAsk",
+     "--max-turns",
+     "1"
+    ],
+    "cwd": "C:\\archive\\work\\project\\out\\exp\\raw\\demo-01__l4_diff_only__r1__general__t1\\cwd",
+    "cwd_before": [],
+    "cwd_after": [],
+    "init": {
+     "tools": [],
+     "mcp_servers": [],
+     "model": "claude-fable-5-1",
+     "permissionMode": "dontAsk",
+     "cwd": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\c7de447c7b788683\\ed53c31f-32b3-4737-bcbe-55db705343d7\\scratchpad\\vorlauf-a\\run1\\cwd",
+     "claude_code_version": "2.1.316"
+    },
+    "result_subtype": "success",
+    "is_error": false,
+    "num_turns": null,
+    "tool_use_blocks": 0,
+    "tool_result_blocks": 0,
+    "transcript_path": "C:\\archive\\work\\home\\.claude\\projects\\C--archive-work-project-out-exp-raw-demo-01--l4-diff-only--r1--general--t1-cwd\\8394574b-3534-4a65-bb80-9e7a0f26bd5b.jsonl",
+    "start_context_chars": 2694,
+    "start_context_sources": [
+     {
+      "type": "environment",
+      "chars": 1757
+     },
+     {
+      "type": "model",
+      "chars": 163
+     },
+     {
+      "type": "total_tokens_reminder",
+      "chars": 86
+     },
+     {
+      "type": "session_context",
+      "chars": 562
+     },
+     {
+      "type": "date",
+      "chars": 64
+     },
+     {
+      "type": "cli_prefix",
+      "chars": 62
+     }
+    ],
+    "token_difference_estimated": 865,
+    "timeout_cleanup": null,
+    "system_prompt_chars": 168,
+    "input_chars": 359,
+    "output_cap_hit": false,
+    "output_cap": 20000,
+    "estimated_input_tokens": 131,
+    "isolation_hash": "cf30f65b2c1edab38568affb1f7b5a8e58a35410061c29cf28a6923c2e1a5450",
+    "recipe_version": "b68441bf",
+    "evidence_gaps": []
+   }
+  },
+  "verdict": [
+   null,
+   "result.num_turns"
+  ]
+ },
+ {
+  "name": "course: transcript_path missing",
+  "result": {
+   "session_ref": "8394574b-3534-4a65-bb80-9e7a0f26bd5b",
+   "start_record": {
+    "argv": [
+     "C:\\archive\\python.exe",
+     "C:\\archive\\repo\\modelledger\\tests\\fake_claude_e2e.py",
+     "-p",
+     "--output-format",
+     "stream-json",
+     "--verbose",
+     "--model",
+     "fable",
+     "--effort",
+     "high",
+     "--system-prompt",
+     "Review the change (title and diff). Report each finding as a block: a line 'ISSUE: <description>' followed by a line 'SEVERITY: <high|medium|low>'. Report nothing else.",
+     "--tools",
+     "",
+     "--disallowed-tools",
+     "*",
+     "--strict-mcp-config",
+     "--setting-sources",
+     "",
+     "--permission-mode",
+     "dontAsk",
+     "--max-turns",
+     "1"
+    ],
+    "cwd": "C:\\archive\\work\\project\\out\\exp\\raw\\demo-01__l4_diff_only__r1__general__t1\\cwd",
+    "cwd_before": [],
+    "cwd_after": [],
+    "init": {
+     "tools": [],
+     "mcp_servers": [],
+     "model": "claude-fable-5-1",
+     "permissionMode": "dontAsk",
+     "cwd": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\c7de447c7b788683\\ed53c31f-32b3-4737-bcbe-55db705343d7\\scratchpad\\vorlauf-a\\run1\\cwd",
+     "claude_code_version": "2.1.316"
+    },
+    "result_subtype": "success",
+    "is_error": false,
+    "num_turns": 1,
+    "tool_use_blocks": 0,
+    "tool_result_blocks": 0,
+    "transcript_path": null,
+    "start_context_chars": 2694,
+    "start_context_sources": [
+     {
+      "type": "environment",
+      "chars": 1757
+     },
+     {
+      "type": "model",
+      "chars": 163
+     },
+     {
+      "type": "total_tokens_reminder",
+      "chars": 86
+     },
+     {
+      "type": "session_context",
+      "chars": 562
+     },
+     {
+      "type": "date",
+      "chars": 64
+     },
+     {
+      "type": "cli_prefix",
+      "chars": 62
+     }
+    ],
+    "token_difference_estimated": 865,
+    "timeout_cleanup": null,
+    "system_prompt_chars": 168,
+    "input_chars": 359,
+    "output_cap_hit": false,
+    "output_cap": 20000,
+    "estimated_input_tokens": 131,
+    "isolation_hash": "cf30f65b2c1edab38568affb1f7b5a8e58a35410061c29cf28a6923c2e1a5450",
+    "recipe_version": "b68441bf",
+    "evidence_gaps": []
+   }
+  },
+  "verdict": [
+   null,
+   "transcript"
+  ]
+ },
+ {
+  "name": "course: cwd_after missing",
+  "result": {
+   "session_ref": "8394574b-3534-4a65-bb80-9e7a0f26bd5b",
+   "start_record": {
+    "argv": [
+     "C:\\archive\\python.exe",
+     "C:\\archive\\repo\\modelledger\\tests\\fake_claude_e2e.py",
+     "-p",
+     "--output-format",
+     "stream-json",
+     "--verbose",
+     "--model",
+     "fable",
+     "--effort",
+     "high",
+     "--system-prompt",
+     "Review the change (title and diff). Report each finding as a block: a line 'ISSUE: <description>' followed by a line 'SEVERITY: <high|medium|low>'. Report nothing else.",
+     "--tools",
+     "",
+     "--disallowed-tools",
+     "*",
+     "--strict-mcp-config",
+     "--setting-sources",
+     "",
+     "--permission-mode",
+     "dontAsk",
+     "--max-turns",
+     "1"
+    ],
+    "cwd": "C:\\archive\\work\\project\\out\\exp\\raw\\demo-01__l4_diff_only__r1__general__t1\\cwd",
+    "cwd_before": [],
+    "cwd_after": null,
+    "init": {
+     "tools": [],
+     "mcp_servers": [],
+     "model": "claude-fable-5-1",
+     "permissionMode": "dontAsk",
+     "cwd": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\c7de447c7b788683\\ed53c31f-32b3-4737-bcbe-55db705343d7\\scratchpad\\vorlauf-a\\run1\\cwd",
+     "claude_code_version": "2.1.316"
+    },
+    "result_subtype": "success",
+    "is_error": false,
+    "num_turns": 1,
+    "tool_use_blocks": 0,
+    "tool_result_blocks": 0,
+    "transcript_path": "C:\\archive\\work\\home\\.claude\\projects\\C--archive-work-project-out-exp-raw-demo-01--l4-diff-only--r1--general--t1-cwd\\8394574b-3534-4a65-bb80-9e7a0f26bd5b.jsonl",
+    "start_context_chars": 2694,
+    "start_context_sources": [
+     {
+      "type": "environment",
+      "chars": 1757
+     },
+     {
+      "type": "model",
+      "chars": 163
+     },
+     {
+      "type": "total_tokens_reminder",
+      "chars": 86
+     },
+     {
+      "type": "session_context",
+      "chars": 562
+     },
+     {
+      "type": "date",
+      "chars": 64
+     },
+     {
+      "type": "cli_prefix",
+      "chars": 62
+     }
+    ],
+    "token_difference_estimated": 865,
+    "timeout_cleanup": null,
+    "system_prompt_chars": 168,
+    "input_chars": 359,
+    "output_cap_hit": false,
+    "output_cap": 20000,
+    "estimated_input_tokens": 131,
+    "isolation_hash": "cf30f65b2c1edab38568affb1f7b5a8e58a35410061c29cf28a6923c2e1a5450",
+    "recipe_version": "b68441bf",
+    "evidence_gaps": []
+   }
+  },
+  "verdict": [
+   null,
+   "working folder state"
+  ]
+ },
+ {
+  "name": "course: start_context_chars missing",
+  "result": {
+   "session_ref": "8394574b-3534-4a65-bb80-9e7a0f26bd5b",
+   "start_record": {
+    "argv": [
+     "C:\\archive\\python.exe",
+     "C:\\archive\\repo\\modelledger\\tests\\fake_claude_e2e.py",
+     "-p",
+     "--output-format",
+     "stream-json",
+     "--verbose",
+     "--model",
+     "fable",
+     "--effort",
+     "high",
+     "--system-prompt",
+     "Review the change (title and diff). Report each finding as a block: a line 'ISSUE: <description>' followed by a line 'SEVERITY: <high|medium|low>'. Report nothing else.",
+     "--tools",
+     "",
+     "--disallowed-tools",
+     "*",
+     "--strict-mcp-config",
+     "--setting-sources",
+     "",
+     "--permission-mode",
+     "dontAsk",
+     "--max-turns",
+     "1"
+    ],
+    "cwd": "C:\\archive\\work\\project\\out\\exp\\raw\\demo-01__l4_diff_only__r1__general__t1\\cwd",
+    "cwd_before": [],
+    "cwd_after": [],
+    "init": {
+     "tools": [],
+     "mcp_servers": [],
+     "model": "claude-fable-5-1",
+     "permissionMode": "dontAsk",
+     "cwd": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\c7de447c7b788683\\ed53c31f-32b3-4737-bcbe-55db705343d7\\scratchpad\\vorlauf-a\\run1\\cwd",
+     "claude_code_version": "2.1.316"
+    },
+    "result_subtype": "success",
+    "is_error": false,
+    "num_turns": 1,
+    "tool_use_blocks": 0,
+    "tool_result_blocks": 0,
+    "transcript_path": "C:\\archive\\work\\home\\.claude\\projects\\C--archive-work-project-out-exp-raw-demo-01--l4-diff-only--r1--general--t1-cwd\\8394574b-3534-4a65-bb80-9e7a0f26bd5b.jsonl",
+    "start_context_chars": null,
+    "start_context_sources": [
+     {
+      "type": "environment",
+      "chars": 1757
+     },
+     {
+      "type": "model",
+      "chars": 163
+     },
+     {
+      "type": "total_tokens_reminder",
+      "chars": 86
+     },
+     {
+      "type": "session_context",
+      "chars": 562
+     },
+     {
+      "type": "date",
+      "chars": 64
+     },
+     {
+      "type": "cli_prefix",
+      "chars": 62
+     }
+    ],
+    "token_difference_estimated": 865,
+    "timeout_cleanup": null,
+    "system_prompt_chars": 168,
+    "input_chars": 359,
+    "output_cap_hit": false,
+    "output_cap": 20000,
+    "estimated_input_tokens": 131,
+    "isolation_hash": "cf30f65b2c1edab38568affb1f7b5a8e58a35410061c29cf28a6923c2e1a5450",
+    "recipe_version": "b68441bf",
+    "evidence_gaps": []
+   }
+  },
+  "verdict": [
+   null,
+   "start context"
+  ]
+ },
+ {
+  "name": "course: isolation_hash missing",
+  "result": {
+   "session_ref": "8394574b-3534-4a65-bb80-9e7a0f26bd5b",
+   "start_record": {
+    "argv": [
+     "C:\\archive\\python.exe",
+     "C:\\archive\\repo\\modelledger\\tests\\fake_claude_e2e.py",
+     "-p",
+     "--output-format",
+     "stream-json",
+     "--verbose",
+     "--model",
+     "fable",
+     "--effort",
+     "high",
+     "--system-prompt",
+     "Review the change (title and diff). Report each finding as a block: a line 'ISSUE: <description>' followed by a line 'SEVERITY: <high|medium|low>'. Report nothing else.",
+     "--tools",
+     "",
+     "--disallowed-tools",
+     "*",
+     "--strict-mcp-config",
+     "--setting-sources",
+     "",
+     "--permission-mode",
+     "dontAsk",
+     "--max-turns",
+     "1"
+    ],
+    "cwd": "C:\\archive\\work\\project\\out\\exp\\raw\\demo-01__l4_diff_only__r1__general__t1\\cwd",
+    "cwd_before": [],
+    "cwd_after": [],
+    "init": {
+     "tools": [],
+     "mcp_servers": [],
+     "model": "claude-fable-5-1",
+     "permissionMode": "dontAsk",
+     "cwd": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\c7de447c7b788683\\ed53c31f-32b3-4737-bcbe-55db705343d7\\scratchpad\\vorlauf-a\\run1\\cwd",
+     "claude_code_version": "2.1.316"
+    },
+    "result_subtype": "success",
+    "is_error": false,
+    "num_turns": 1,
+    "tool_use_blocks": 0,
+    "tool_result_blocks": 0,
+    "transcript_path": "C:\\archive\\work\\home\\.claude\\projects\\C--archive-work-project-out-exp-raw-demo-01--l4-diff-only--r1--general--t1-cwd\\8394574b-3534-4a65-bb80-9e7a0f26bd5b.jsonl",
+    "start_context_chars": 2694,
+    "start_context_sources": [
+     {
+      "type": "environment",
+      "chars": 1757
+     },
+     {
+      "type": "model",
+      "chars": 163
+     },
+     {
+      "type": "total_tokens_reminder",
+      "chars": 86
+     },
+     {
+      "type": "session_context",
+      "chars": 562
+     },
+     {
+      "type": "date",
+      "chars": 64
+     },
+     {
+      "type": "cli_prefix",
+      "chars": 62
+     }
+    ],
+    "token_difference_estimated": 865,
+    "timeout_cleanup": null,
+    "system_prompt_chars": 168,
+    "input_chars": 359,
+    "output_cap_hit": false,
+    "output_cap": 20000,
+    "estimated_input_tokens": 131,
+    "isolation_hash": null,
+    "recipe_version": "b68441bf",
+    "evidence_gaps": []
+   }
+  },
+  "verdict": [
+   null,
+   "isolation hash (CLI version unknown)"
+  ]
+ },
+ {
+  "name": "course: recipe_version missing",
+  "result": {
+   "session_ref": "8394574b-3534-4a65-bb80-9e7a0f26bd5b",
+   "start_record": {
+    "argv": [
+     "C:\\archive\\python.exe",
+     "C:\\archive\\repo\\modelledger\\tests\\fake_claude_e2e.py",
+     "-p",
+     "--output-format",
+     "stream-json",
+     "--verbose",
+     "--model",
+     "fable",
+     "--effort",
+     "high",
+     "--system-prompt",
+     "Review the change (title and diff). Report each finding as a block: a line 'ISSUE: <description>' followed by a line 'SEVERITY: <high|medium|low>'. Report nothing else.",
+     "--tools",
+     "",
+     "--disallowed-tools",
+     "*",
+     "--strict-mcp-config",
+     "--setting-sources",
+     "",
+     "--permission-mode",
+     "dontAsk",
+     "--max-turns",
+     "1"
+    ],
+    "cwd": "C:\\archive\\work\\project\\out\\exp\\raw\\demo-01__l4_diff_only__r1__general__t1\\cwd",
+    "cwd_before": [],
+    "cwd_after": [],
+    "init": {
+     "tools": [],
+     "mcp_servers": [],
+     "model": "claude-fable-5-1",
+     "permissionMode": "dontAsk",
+     "cwd": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\c7de447c7b788683\\ed53c31f-32b3-4737-bcbe-55db705343d7\\scratchpad\\vorlauf-a\\run1\\cwd",
+     "claude_code_version": "2.1.316"
+    },
+    "result_subtype": "success",
+    "is_error": false,
+    "num_turns": 1,
+    "tool_use_blocks": 0,
+    "tool_result_blocks": 0,
+    "transcript_path": "C:\\archive\\work\\home\\.claude\\projects\\C--archive-work-project-out-exp-raw-demo-01--l4-diff-only--r1--general--t1-cwd\\8394574b-3534-4a65-bb80-9e7a0f26bd5b.jsonl",
+    "start_context_chars": 2694,
+    "start_context_sources": [
+     {
+      "type": "environment",
+      "chars": 1757
+     },
+     {
+      "type": "model",
+      "chars": 163
+     },
+     {
+      "type": "total_tokens_reminder",
+      "chars": 86
+     },
+     {
+      "type": "session_context",
+      "chars": 562
+     },
+     {
+      "type": "date",
+      "chars": 64
+     },
+     {
+      "type": "cli_prefix",
+      "chars": 62
+     }
+    ],
+    "token_difference_estimated": 865,
+    "timeout_cleanup": null,
+    "system_prompt_chars": 168,
+    "input_chars": 359,
+    "output_cap_hit": false,
+    "output_cap": 20000,
+    "estimated_input_tokens": 131,
+    "isolation_hash": "cf30f65b2c1edab38568affb1f7b5a8e58a35410061c29cf28a6923c2e1a5450",
+    "recipe_version": null,
+    "evidence_gaps": []
+   }
+  },
+  "verdict": [
+   null,
+   "recipe version (CLI version unknown)"
+  ]
+ },
+ {
+  "name": "course: evidence_gaps missing",
+  "result": {
+   "session_ref": "8394574b-3534-4a65-bb80-9e7a0f26bd5b",
+   "start_record": {
+    "argv": [
+     "C:\\archive\\python.exe",
+     "C:\\archive\\repo\\modelledger\\tests\\fake_claude_e2e.py",
+     "-p",
+     "--output-format",
+     "stream-json",
+     "--verbose",
+     "--model",
+     "fable",
+     "--effort",
+     "high",
+     "--system-prompt",
+     "Review the change (title and diff). Report each finding as a block: a line 'ISSUE: <description>' followed by a line 'SEVERITY: <high|medium|low>'. Report nothing else.",
+     "--tools",
+     "",
+     "--disallowed-tools",
+     "*",
+     "--strict-mcp-config",
+     "--setting-sources",
+     "",
+     "--permission-mode",
+     "dontAsk",
+     "--max-turns",
+     "1"
+    ],
+    "cwd": "C:\\archive\\work\\project\\out\\exp\\raw\\demo-01__l4_diff_only__r1__general__t1\\cwd",
+    "cwd_before": [],
+    "cwd_after": [],
+    "init": {
+     "tools": [],
+     "mcp_servers": [],
+     "model": "claude-fable-5-1",
+     "permissionMode": "dontAsk",
+     "cwd": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\c7de447c7b788683\\ed53c31f-32b3-4737-bcbe-55db705343d7\\scratchpad\\vorlauf-a\\run1\\cwd",
+     "claude_code_version": "2.1.316"
+    },
+    "result_subtype": "success",
+    "is_error": false,
+    "num_turns": 1,
+    "tool_use_blocks": 0,
+    "tool_result_blocks": 0,
+    "transcript_path": "C:\\archive\\work\\home\\.claude\\projects\\C--archive-work-project-out-exp-raw-demo-01--l4-diff-only--r1--general--t1-cwd\\8394574b-3534-4a65-bb80-9e7a0f26bd5b.jsonl",
+    "start_context_chars": 2694,
+    "start_context_sources": [
+     {
+      "type": "environment",
+      "chars": 1757
+     },
+     {
+      "type": "model",
+      "chars": 163
+     },
+     {
+      "type": "total_tokens_reminder",
+      "chars": 86
+     },
+     {
+      "type": "session_context",
+      "chars": 562
+     },
+     {
+      "type": "date",
+      "chars": 64
+     },
+     {
+      "type": "cli_prefix",
+      "chars": 62
+     }
+    ],
+    "token_difference_estimated": 865,
+    "timeout_cleanup": null,
+    "system_prompt_chars": 168,
+    "input_chars": 359,
+    "output_cap_hit": false,
+    "output_cap": 20000,
+    "estimated_input_tokens": 131,
+    "isolation_hash": "cf30f65b2c1edab38568affb1f7b5a8e58a35410061c29cf28a6923c2e1a5450",
+    "recipe_version": "b68441bf",
+    "evidence_gaps": null
+   }
+  },
+  "verdict": [
+   null,
+   "evidence status"
+  ]
+ },
+ {
+  "name": "course: tool_use",
+  "result": {
+   "session_ref": "8394574b-3534-4a65-bb80-9e7a0f26bd5b",
+   "start_record": {
+    "argv": [
+     "C:\\archive\\python.exe",
+     "C:\\archive\\repo\\modelledger\\tests\\fake_claude_e2e.py",
+     "-p",
+     "--output-format",
+     "stream-json",
+     "--verbose",
+     "--model",
+     "fable",
+     "--effort",
+     "high",
+     "--system-prompt",
+     "Review the change (title and diff). Report each finding as a block: a line 'ISSUE: <description>' followed by a line 'SEVERITY: <high|medium|low>'. Report nothing else.",
+     "--tools",
+     "",
+     "--disallowed-tools",
+     "*",
+     "--strict-mcp-config",
+     "--setting-sources",
+     "",
+     "--permission-mode",
+     "dontAsk",
+     "--max-turns",
+     "1"
+    ],
+    "cwd": "C:\\archive\\work\\project\\out\\exp\\raw\\demo-01__l4_diff_only__r1__general__t1\\cwd",
+    "cwd_before": [],
+    "cwd_after": [],
+    "init": {
+     "tools": [],
+     "mcp_servers": [],
+     "model": "claude-fable-5-1",
+     "permissionMode": "dontAsk",
+     "cwd": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\c7de447c7b788683\\ed53c31f-32b3-4737-bcbe-55db705343d7\\scratchpad\\vorlauf-a\\run1\\cwd",
+     "claude_code_version": "2.1.316"
+    },
+    "result_subtype": "success",
+    "is_error": false,
+    "num_turns": 1,
+    "tool_use_blocks": 1,
+    "tool_result_blocks": 0,
+    "transcript_path": "C:\\archive\\work\\home\\.claude\\projects\\C--archive-work-project-out-exp-raw-demo-01--l4-diff-only--r1--general--t1-cwd\\8394574b-3534-4a65-bb80-9e7a0f26bd5b.jsonl",
+    "start_context_chars": 2694,
+    "start_context_sources": [
+     {
+      "type": "environment",
+      "chars": 1757
+     },
+     {
+      "type": "model",
+      "chars": 163
+     },
+     {
+      "type": "total_tokens_reminder",
+      "chars": 86
+     },
+     {
+      "type": "session_context",
+      "chars": 562
+     },
+     {
+      "type": "date",
+      "chars": 64
+     },
+     {
+      "type": "cli_prefix",
+      "chars": 62
+     }
+    ],
+    "token_difference_estimated": 865,
+    "timeout_cleanup": null,
+    "system_prompt_chars": 168,
+    "input_chars": 359,
+    "output_cap_hit": false,
+    "output_cap": 20000,
+    "estimated_input_tokens": 131,
+    "isolation_hash": "cf30f65b2c1edab38568affb1f7b5a8e58a35410061c29cf28a6923c2e1a5450",
+    "recipe_version": "b68441bf",
+    "evidence_gaps": []
+   }
+  },
+  "verdict": [
+   "tool_use block",
+   null
+  ]
+ },
+ {
+  "name": "course: tool_result",
+  "result": {
+   "session_ref": "8394574b-3534-4a65-bb80-9e7a0f26bd5b",
+   "start_record": {
+    "argv": [
+     "C:\\archive\\python.exe",
+     "C:\\archive\\repo\\modelledger\\tests\\fake_claude_e2e.py",
+     "-p",
+     "--output-format",
+     "stream-json",
+     "--verbose",
+     "--model",
+     "fable",
+     "--effort",
+     "high",
+     "--system-prompt",
+     "Review the change (title and diff). Report each finding as a block: a line 'ISSUE: <description>' followed by a line 'SEVERITY: <high|medium|low>'. Report nothing else.",
+     "--tools",
+     "",
+     "--disallowed-tools",
+     "*",
+     "--strict-mcp-config",
+     "--setting-sources",
+     "",
+     "--permission-mode",
+     "dontAsk",
+     "--max-turns",
+     "1"
+    ],
+    "cwd": "C:\\archive\\work\\project\\out\\exp\\raw\\demo-01__l4_diff_only__r1__general__t1\\cwd",
+    "cwd_before": [],
+    "cwd_after": [],
+    "init": {
+     "tools": [],
+     "mcp_servers": [],
+     "model": "claude-fable-5-1",
+     "permissionMode": "dontAsk",
+     "cwd": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\c7de447c7b788683\\ed53c31f-32b3-4737-bcbe-55db705343d7\\scratchpad\\vorlauf-a\\run1\\cwd",
+     "claude_code_version": "2.1.316"
+    },
+    "result_subtype": "success",
+    "is_error": false,
+    "num_turns": 1,
+    "tool_use_blocks": 0,
+    "tool_result_blocks": 1,
+    "transcript_path": "C:\\archive\\work\\home\\.claude\\projects\\C--archive-work-project-out-exp-raw-demo-01--l4-diff-only--r1--general--t1-cwd\\8394574b-3534-4a65-bb80-9e7a0f26bd5b.jsonl",
+    "start_context_chars": 2694,
+    "start_context_sources": [
+     {
+      "type": "environment",
+      "chars": 1757
+     },
+     {
+      "type": "model",
+      "chars": 163
+     },
+     {
+      "type": "total_tokens_reminder",
+      "chars": 86
+     },
+     {
+      "type": "session_context",
+      "chars": 562
+     },
+     {
+      "type": "date",
+      "chars": 64
+     },
+     {
+      "type": "cli_prefix",
+      "chars": 62
+     }
+    ],
+    "token_difference_estimated": 865,
+    "timeout_cleanup": null,
+    "system_prompt_chars": 168,
+    "input_chars": 359,
+    "output_cap_hit": false,
+    "output_cap": 20000,
+    "estimated_input_tokens": 131,
+    "isolation_hash": "cf30f65b2c1edab38568affb1f7b5a8e58a35410061c29cf28a6923c2e1a5450",
+    "recipe_version": "b68441bf",
+    "evidence_gaps": []
+   }
+  },
+  "verdict": [
+   "tool_result block",
+   null
+  ]
+ },
+ {
+  "name": "course: init missing",
+  "result": {
+   "session_ref": "8394574b-3534-4a65-bb80-9e7a0f26bd5b",
+   "start_record": {
+    "argv": [
+     "C:\\archive\\python.exe",
+     "C:\\archive\\repo\\modelledger\\tests\\fake_claude_e2e.py",
+     "-p",
+     "--output-format",
+     "stream-json",
+     "--verbose",
+     "--model",
+     "fable",
+     "--effort",
+     "high",
+     "--system-prompt",
+     "Review the change (title and diff). Report each finding as a block: a line 'ISSUE: <description>' followed by a line 'SEVERITY: <high|medium|low>'. Report nothing else.",
+     "--tools",
+     "",
+     "--disallowed-tools",
+     "*",
+     "--strict-mcp-config",
+     "--setting-sources",
+     "",
+     "--permission-mode",
+     "dontAsk",
+     "--max-turns",
+     "1"
+    ],
+    "cwd": "C:\\archive\\work\\project\\out\\exp\\raw\\demo-01__l4_diff_only__r1__general__t1\\cwd",
+    "cwd_before": [],
+    "cwd_after": [],
+    "init": null,
+    "result_subtype": "success",
+    "is_error": false,
+    "num_turns": 1,
+    "tool_use_blocks": 0,
+    "tool_result_blocks": 0,
+    "transcript_path": "C:\\archive\\work\\home\\.claude\\projects\\C--archive-work-project-out-exp-raw-demo-01--l4-diff-only--r1--general--t1-cwd\\8394574b-3534-4a65-bb80-9e7a0f26bd5b.jsonl",
+    "start_context_chars": 2694,
+    "start_context_sources": [
+     {
+      "type": "environment",
+      "chars": 1757
+     },
+     {
+      "type": "model",
+      "chars": 163
+     },
+     {
+      "type": "total_tokens_reminder",
+      "chars": 86
+     },
+     {
+      "type": "session_context",
+      "chars": 562
+     },
+     {
+      "type": "date",
+      "chars": 64
+     },
+     {
+      "type": "cli_prefix",
+      "chars": 62
+     }
+    ],
+    "token_difference_estimated": 865,
+    "timeout_cleanup": null,
+    "system_prompt_chars": 168,
+    "input_chars": 359,
+    "output_cap_hit": false,
+    "output_cap": 20000,
+    "estimated_input_tokens": 131,
+    "isolation_hash": "cf30f65b2c1edab38568affb1f7b5a8e58a35410061c29cf28a6923c2e1a5450",
+    "recipe_version": "b68441bf",
+    "evidence_gaps": []
+   }
+  },
+  "verdict": [
+   null,
+   "init"
+  ]
+ },
+ {
+  "name": "course: tools",
+  "result": {
+   "session_ref": "8394574b-3534-4a65-bb80-9e7a0f26bd5b",
+   "start_record": {
+    "argv": [
+     "C:\\archive\\python.exe",
+     "C:\\archive\\repo\\modelledger\\tests\\fake_claude_e2e.py",
+     "-p",
+     "--output-format",
+     "stream-json",
+     "--verbose",
+     "--model",
+     "fable",
+     "--effort",
+     "high",
+     "--system-prompt",
+     "Review the change (title and diff). Report each finding as a block: a line 'ISSUE: <description>' followed by a line 'SEVERITY: <high|medium|low>'. Report nothing else.",
+     "--tools",
+     "",
+     "--disallowed-tools",
+     "*",
+     "--strict-mcp-config",
+     "--setting-sources",
+     "",
+     "--permission-mode",
+     "dontAsk",
+     "--max-turns",
+     "1"
+    ],
+    "cwd": "C:\\archive\\work\\project\\out\\exp\\raw\\demo-01__l4_diff_only__r1__general__t1\\cwd",
+    "cwd_before": [],
+    "cwd_after": [],
+    "init": {
+     "tools": [
+      "Read"
+     ],
+     "mcp_servers": [],
+     "model": "claude-fable-5-1",
+     "permissionMode": "dontAsk",
+     "cwd": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\c7de447c7b788683\\ed53c31f-32b3-4737-bcbe-55db705343d7\\scratchpad\\vorlauf-a\\run1\\cwd",
+     "claude_code_version": "2.1.316"
+    },
+    "result_subtype": "success",
+    "is_error": false,
+    "num_turns": 1,
+    "tool_use_blocks": 0,
+    "tool_result_blocks": 0,
+    "transcript_path": "C:\\archive\\work\\home\\.claude\\projects\\C--archive-work-project-out-exp-raw-demo-01--l4-diff-only--r1--general--t1-cwd\\8394574b-3534-4a65-bb80-9e7a0f26bd5b.jsonl",
+    "start_context_chars": 2694,
+    "start_context_sources": [
+     {
+      "type": "environment",
+      "chars": 1757
+     },
+     {
+      "type": "model",
+      "chars": 163
+     },
+     {
+      "type": "total_tokens_reminder",
+      "chars": 86
+     },
+     {
+      "type": "session_context",
+      "chars": 562
+     },
+     {
+      "type": "date",
+      "chars": 64
+     },
+     {
+      "type": "cli_prefix",
+      "chars": 62
+     }
+    ],
+    "token_difference_estimated": 865,
+    "timeout_cleanup": null,
+    "system_prompt_chars": 168,
+    "input_chars": 359,
+    "output_cap_hit": false,
+    "output_cap": 20000,
+    "estimated_input_tokens": 131,
+    "isolation_hash": "cf30f65b2c1edab38568affb1f7b5a8e58a35410061c29cf28a6923c2e1a5450",
+    "recipe_version": "b68441bf",
+    "evidence_gaps": []
+   }
+  },
+  "verdict": [
+   "tools not empty",
+   null
+  ]
+ },
+ {
+  "name": "course: mcp",
+  "result": {
+   "session_ref": "8394574b-3534-4a65-bb80-9e7a0f26bd5b",
+   "start_record": {
+    "argv": [
+     "C:\\archive\\python.exe",
+     "C:\\archive\\repo\\modelledger\\tests\\fake_claude_e2e.py",
+     "-p",
+     "--output-format",
+     "stream-json",
+     "--verbose",
+     "--model",
+     "fable",
+     "--effort",
+     "high",
+     "--system-prompt",
+     "Review the change (title and diff). Report each finding as a block: a line 'ISSUE: <description>' followed by a line 'SEVERITY: <high|medium|low>'. Report nothing else.",
+     "--tools",
+     "",
+     "--disallowed-tools",
+     "*",
+     "--strict-mcp-config",
+     "--setting-sources",
+     "",
+     "--permission-mode",
+     "dontAsk",
+     "--max-turns",
+     "1"
+    ],
+    "cwd": "C:\\archive\\work\\project\\out\\exp\\raw\\demo-01__l4_diff_only__r1__general__t1\\cwd",
+    "cwd_before": [],
+    "cwd_after": [],
+    "init": {
+     "tools": [],
+     "mcp_servers": [
+      "x"
+     ],
+     "model": "claude-fable-5-1",
+     "permissionMode": "dontAsk",
+     "cwd": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\c7de447c7b788683\\ed53c31f-32b3-4737-bcbe-55db705343d7\\scratchpad\\vorlauf-a\\run1\\cwd",
+     "claude_code_version": "2.1.316"
+    },
+    "result_subtype": "success",
+    "is_error": false,
+    "num_turns": 1,
+    "tool_use_blocks": 0,
+    "tool_result_blocks": 0,
+    "transcript_path": "C:\\archive\\work\\home\\.claude\\projects\\C--archive-work-project-out-exp-raw-demo-01--l4-diff-only--r1--general--t1-cwd\\8394574b-3534-4a65-bb80-9e7a0f26bd5b.jsonl",
+    "start_context_chars": 2694,
+    "start_context_sources": [
+     {
+      "type": "environment",
+      "chars": 1757
+     },
+     {
+      "type": "model",
+      "chars": 163
+     },
+     {
+      "type": "total_tokens_reminder",
+      "chars": 86
+     },
+     {
+      "type": "session_context",
+      "chars": 562
+     },
+     {
+      "type": "date",
+      "chars": 64
+     },
+     {
+      "type": "cli_prefix",
+      "chars": 62
+     }
+    ],
+    "token_difference_estimated": 865,
+    "timeout_cleanup": null,
+    "system_prompt_chars": 168,
+    "input_chars": 359,
+    "output_cap_hit": false,
+    "output_cap": 20000,
+    "estimated_input_tokens": 131,
+    "isolation_hash": "cf30f65b2c1edab38568affb1f7b5a8e58a35410061c29cf28a6923c2e1a5450",
+    "recipe_version": "b68441bf",
+    "evidence_gaps": []
+   }
+  },
+  "verdict": [
+   "mcp servers not empty",
+   null
+  ]
+ },
+ {
+  "name": "course: tools missing",
+  "result": {
+   "session_ref": "8394574b-3534-4a65-bb80-9e7a0f26bd5b",
+   "start_record": {
+    "argv": [
+     "C:\\archive\\python.exe",
+     "C:\\archive\\repo\\modelledger\\tests\\fake_claude_e2e.py",
+     "-p",
+     "--output-format",
+     "stream-json",
+     "--verbose",
+     "--model",
+     "fable",
+     "--effort",
+     "high",
+     "--system-prompt",
+     "Review the change (title and diff). Report each finding as a block: a line 'ISSUE: <description>' followed by a line 'SEVERITY: <high|medium|low>'. Report nothing else.",
+     "--tools",
+     "",
+     "--disallowed-tools",
+     "*",
+     "--strict-mcp-config",
+     "--setting-sources",
+     "",
+     "--permission-mode",
+     "dontAsk",
+     "--max-turns",
+     "1"
+    ],
+    "cwd": "C:\\archive\\work\\project\\out\\exp\\raw\\demo-01__l4_diff_only__r1__general__t1\\cwd",
+    "cwd_before": [],
+    "cwd_after": [],
+    "init": {
+     "tools": null,
+     "mcp_servers": [],
+     "model": "claude-fable-5-1",
+     "permissionMode": "dontAsk",
+     "cwd": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\c7de447c7b788683\\ed53c31f-32b3-4737-bcbe-55db705343d7\\scratchpad\\vorlauf-a\\run1\\cwd",
+     "claude_code_version": "2.1.316"
+    },
+    "result_subtype": "success",
+    "is_error": false,
+    "num_turns": 1,
+    "tool_use_blocks": 0,
+    "tool_result_blocks": 0,
+    "transcript_path": "C:\\archive\\work\\home\\.claude\\projects\\C--archive-work-project-out-exp-raw-demo-01--l4-diff-only--r1--general--t1-cwd\\8394574b-3534-4a65-bb80-9e7a0f26bd5b.jsonl",
+    "start_context_chars": 2694,
+    "start_context_sources": [
+     {
+      "type": "environment",
+      "chars": 1757
+     },
+     {
+      "type": "model",
+      "chars": 163
+     },
+     {
+      "type": "total_tokens_reminder",
+      "chars": 86
+     },
+     {
+      "type": "session_context",
+      "chars": 562
+     },
+     {
+      "type": "date",
+      "chars": 64
+     },
+     {
+      "type": "cli_prefix",
+      "chars": 62
+     }
+    ],
+    "token_difference_estimated": 865,
+    "timeout_cleanup": null,
+    "system_prompt_chars": 168,
+    "input_chars": 359,
+    "output_cap_hit": false,
+    "output_cap": 20000,
+    "estimated_input_tokens": 131,
+    "isolation_hash": "cf30f65b2c1edab38568affb1f7b5a8e58a35410061c29cf28a6923c2e1a5450",
+    "recipe_version": "b68441bf",
+    "evidence_gaps": []
+   }
+  },
+  "verdict": [
+   null,
+   "init.tools"
+  ]
+ },
+ {
+  "name": "course: mcp missing",
+  "result": {
+   "session_ref": "8394574b-3534-4a65-bb80-9e7a0f26bd5b",
+   "start_record": {
+    "argv": [
+     "C:\\archive\\python.exe",
+     "C:\\archive\\repo\\modelledger\\tests\\fake_claude_e2e.py",
+     "-p",
+     "--output-format",
+     "stream-json",
+     "--verbose",
+     "--model",
+     "fable",
+     "--effort",
+     "high",
+     "--system-prompt",
+     "Review the change (title and diff). Report each finding as a block: a line 'ISSUE: <description>' followed by a line 'SEVERITY: <high|medium|low>'. Report nothing else.",
+     "--tools",
+     "",
+     "--disallowed-tools",
+     "*",
+     "--strict-mcp-config",
+     "--setting-sources",
+     "",
+     "--permission-mode",
+     "dontAsk",
+     "--max-turns",
+     "1"
+    ],
+    "cwd": "C:\\archive\\work\\project\\out\\exp\\raw\\demo-01__l4_diff_only__r1__general__t1\\cwd",
+    "cwd_before": [],
+    "cwd_after": [],
+    "init": {
+     "tools": [],
+     "mcp_servers": null,
+     "model": "claude-fable-5-1",
+     "permissionMode": "dontAsk",
+     "cwd": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\c7de447c7b788683\\ed53c31f-32b3-4737-bcbe-55db705343d7\\scratchpad\\vorlauf-a\\run1\\cwd",
+     "claude_code_version": "2.1.316"
+    },
+    "result_subtype": "success",
+    "is_error": false,
+    "num_turns": 1,
+    "tool_use_blocks": 0,
+    "tool_result_blocks": 0,
+    "transcript_path": "C:\\archive\\work\\home\\.claude\\projects\\C--archive-work-project-out-exp-raw-demo-01--l4-diff-only--r1--general--t1-cwd\\8394574b-3534-4a65-bb80-9e7a0f26bd5b.jsonl",
+    "start_context_chars": 2694,
+    "start_context_sources": [
+     {
+      "type": "environment",
+      "chars": 1757
+     },
+     {
+      "type": "model",
+      "chars": 163
+     },
+     {
+      "type": "total_tokens_reminder",
+      "chars": 86
+     },
+     {
+      "type": "session_context",
+      "chars": 562
+     },
+     {
+      "type": "date",
+      "chars": 64
+     },
+     {
+      "type": "cli_prefix",
+      "chars": 62
+     }
+    ],
+    "token_difference_estimated": 865,
+    "timeout_cleanup": null,
+    "system_prompt_chars": 168,
+    "input_chars": 359,
+    "output_cap_hit": false,
+    "output_cap": 20000,
+    "estimated_input_tokens": 131,
+    "isolation_hash": "cf30f65b2c1edab38568affb1f7b5a8e58a35410061c29cf28a6923c2e1a5450",
+    "recipe_version": "b68441bf",
+    "evidence_gaps": []
+   }
+  },
+  "verdict": [
+   null,
+   "init.mcp_servers"
+  ]
+ },
+ {
+  "name": "course: session missing",
+  "result": {
+   "session_ref": null,
+   "start_record": {
+    "argv": [
+     "C:\\archive\\python.exe",
+     "C:\\archive\\repo\\modelledger\\tests\\fake_claude_e2e.py",
+     "-p",
+     "--output-format",
+     "stream-json",
+     "--verbose",
+     "--model",
+     "fable",
+     "--effort",
+     "high",
+     "--system-prompt",
+     "Review the change (title and diff). Report each finding as a block: a line 'ISSUE: <description>' followed by a line 'SEVERITY: <high|medium|low>'. Report nothing else.",
+     "--tools",
+     "",
+     "--disallowed-tools",
+     "*",
+     "--strict-mcp-config",
+     "--setting-sources",
+     "",
+     "--permission-mode",
+     "dontAsk",
+     "--max-turns",
+     "1"
+    ],
+    "cwd": "C:\\archive\\work\\project\\out\\exp\\raw\\demo-01__l4_diff_only__r1__general__t1\\cwd",
+    "cwd_before": [],
+    "cwd_after": [],
+    "init": {
+     "tools": [],
+     "mcp_servers": [],
+     "model": "claude-fable-5-1",
+     "permissionMode": "dontAsk",
+     "cwd": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\c7de447c7b788683\\ed53c31f-32b3-4737-bcbe-55db705343d7\\scratchpad\\vorlauf-a\\run1\\cwd",
+     "claude_code_version": "2.1.316"
+    },
+    "result_subtype": "success",
+    "is_error": false,
+    "num_turns": 1,
+    "tool_use_blocks": 0,
+    "tool_result_blocks": 0,
+    "transcript_path": "C:\\archive\\work\\home\\.claude\\projects\\C--archive-work-project-out-exp-raw-demo-01--l4-diff-only--r1--general--t1-cwd\\8394574b-3534-4a65-bb80-9e7a0f26bd5b.jsonl",
+    "start_context_chars": 2694,
+    "start_context_sources": [
+     {
+      "type": "environment",
+      "chars": 1757
+     },
+     {
+      "type": "model",
+      "chars": 163
+     },
+     {
+      "type": "total_tokens_reminder",
+      "chars": 86
+     },
+     {
+      "type": "session_context",
+      "chars": 562
+     },
+     {
+      "type": "date",
+      "chars": 64
+     },
+     {
+      "type": "cli_prefix",
+      "chars": 62
+     }
+    ],
+    "token_difference_estimated": 865,
+    "timeout_cleanup": null,
+    "system_prompt_chars": 168,
+    "input_chars": 359,
+    "output_cap_hit": false,
+    "output_cap": 20000,
+    "estimated_input_tokens": 131,
+    "isolation_hash": "cf30f65b2c1edab38568affb1f7b5a8e58a35410061c29cf28a6923c2e1a5450",
+    "recipe_version": "b68441bf",
+    "evidence_gaps": []
+   }
+  },
+  "verdict": [
+   null,
+   "result.session_id"
+  ]
+ }
+]

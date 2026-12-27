@@ -1,0 +1,28 @@
+{
+  "case_id": "house-09",
+  "case_version": "1",
+  "title": "Add pipeline.py: experiment path with result identity and reference version",
+  "task": "Build pipeline.py, the whole path of an experiment: fix the plan of all cases and arms, review each with the replay reviewer and write run files and ledger rows, score the results against the plan in both counting modes, and report with the coverage of the ledger fields.",
+  "visible_requirements": "One run per case and arm, one effort row per reviewer call. Run files are checked against the plan (run, case, arm and calls) before they are used. The reference version of a case is recorded in the plan and compared when scoring. Exit 0 on success, 1 on a domain error, 2 on a usage error.",
+  "area": "pipeline",
+  "risk_group": "medium",
+  "defect_family": "input-validation",
+  "split": "house-p1",
+  "language": "python",
+  "project": "houserepo",
+  "repo": "00_HouseRepo",
+  "base_revision": "0f150c329bab9dcc2ff2184ae24b1ce9780a3694",
+  "diff_file": "C:/Users/user/00_HouseRepo/scripts/_work_rfc0029_messwerk/p1e-r3-gesamt.diff",
+  "target_file": "scripts/review_metrics/pipeline.py",
+  "context_files": [
+    "scripts/review_metrics/cases.py",
+    "scripts/review_metrics/contracts.py",
+    "scripts/review_metrics/findings.py",
+    "scripts/review_metrics/ledger.py",
+    "scripts/review_metrics/matching.py",
+    "scripts/review_metrics/metrics.py",
+    "scripts/review_metrics/report.py",
+    "scripts/review_metrics/reviewer_replay.py",
+    "scripts/review_metrics/settings.py"
+  ]
+}

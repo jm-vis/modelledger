@@ -1,0 +1,18 @@
+{
+  "case_id": "house-10",
+  "case_version": "1",
+  "title": "Add metrics.py: course and contract counting",
+  "task": "Build metrics.py: course_metrics(counts) and contract_metrics(counts) compute precision, recall and F1 of one arm in the two counting modes, and operative_summary(planned_runs) summarizes all planned runs of an arm.",
+  "visible_requirements": "The formulas are those of measurement contract 13.4. A rate whose denominator is 0 is None. A failed run without a usable result counts its expected defects as not found.",
+  "area": "metrics",
+  "risk_group": "low",
+  "defect_family": "input-validation",
+  "split": "house-p1",
+  "language": "python",
+  "project": "houserepo",
+  "repo": "00_HouseRepo",
+  "base_revision": "1149343c063e8fe941ee84aac751fa0d8ed0f93e",
+  "diff_file": "C:/Users/user/00_HouseRepo/scripts/_work_rfc0029_messwerk/p1b-r1.diff",
+  "target_file": "scripts/review_metrics/metrics.py",
+  "context_files": ["scripts/review_metrics/contracts.py"]
+}

@@ -1,0 +1,28 @@
+{
+  "case_id": "house-05",
+  "case_version": "1",
+  "title": "Add ledger.py: locked append and verify",
+  "task": "Build ledger.py: append(ledger_path, record, wait_seconds=10.0) validates a record and adds it as one line under a lock file and returns its line hash, and verify(ledger_path) returns a list of the problems found in a ledger file.",
+  "visible_requirements": "A line is a JSON object, UTF-8 without BOM, ending in a line feed. The prev_hash of a line is the line_hash of the previous line (64 zeros for the first). The lock is its own file next to the ledger. verify reports a broken chain, a changed line, an incomplete last line and violations of the conditional exceptions.",
+  "area": "ledger",
+  "risk_group": "medium",
+  "defect_family": "path-filesystem",
+  "split": "house-p1",
+  "language": "python",
+  "project": "houserepo",
+  "repo": "00_HouseRepo",
+  "base_revision": "1149343c063e8fe941ee84aac751fa0d8ed0f93e",
+  "diff_file": "C:/Users/user/00_HouseRepo/scripts/_work_rfc0029_messwerk/p1d-r1.diff",
+  "target_file": "scripts/review_metrics/ledger.py",
+  "context_files": [
+    "scripts/review_metrics/contracts.py"
+  ],
+  "diff_hash": "a0da572ae774ed830dcccc61418264378abc6e4db1c55961ccfc46550e2376ac",
+  "source_manifest": {
+    "scripts/review_metrics/contracts.py": "59bca0c883e75421638ab444d9bd9ed214e6b123e1a492f43ffb4bcb4aa1393e",
+    "scripts/review_metrics/ledger.py": "f0b81455106d045eaec2b4223b0804b468a546588ed5424c84f8352e413703f5"
+  },
+  "built_at": "2026-11-07T18:04:57Z",
+  "tool": "casebuild",
+  "diff_file_name": "p1d-r1.diff"
+}

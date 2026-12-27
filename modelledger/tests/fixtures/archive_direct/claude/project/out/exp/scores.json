@@ -1,0 +1,266 @@
+{
+ "experiment": {
+  "experiment_id": "exp",
+  "comparison_kind": "course",
+  "metric": "review_quality",
+  "repetitions": 1,
+  "case_count": 3,
+  "case_classes": [
+   "demo"
+  ],
+  "complete": false,
+  "gaps": [
+   {
+    "case_id": "demo-02",
+    "arm": "l4_diff_only",
+    "repetition": 1,
+    "run_id": "demo-02__l4_diff_only__r1",
+    "status": "failed",
+    "reason": "no isolation evidence: transcript"
+   }
+  ],
+  "probes": {
+   "applicable": true,
+   "passed": true,
+   "isolation_hash": "cf30f65b2c1edab38568affb1f7b5a8e58a35410061c29cf28a6923c2e1a5450",
+   "isolation": {
+    "passed": true,
+    "reason": null
+   },
+   "bait": {
+    "passed": true,
+    "reason": null
+   }
+  },
+  "session_coverage": {
+   "expected": 3,
+   "linked": 3,
+   "missing": 0,
+   "ambiguous": 0,
+   "skipped": 0,
+   "unlinked": 0
+  }
+ },
+ "arms": [
+  {
+   "variant": "l4_diff_only",
+   "reviewer": {
+    "kind": "claude_cli",
+    "provider": "claude-code-cli",
+    "model": "fable",
+    "effort": "high"
+   },
+   "operative": {
+    "planned": 3,
+    "completed": 2,
+    "failed": 1,
+    "aborted": 0,
+    "invalid": 0,
+    "expected": 3,
+    "hits": 0,
+    "failed_runs": [
+     "demo-02__l4_diff_only__r1"
+    ],
+    "partial_runs": [],
+    "clean_completed": 1,
+    "missed": 3,
+    "recall": 0.0
+   },
+   "course": {
+    "hits": 0,
+    "findings_total": 0,
+    "expected": 3,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "further_units": 0,
+   "contract": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 3,
+    "duplicates": 0,
+    "unclear": 0,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "spread": {
+    "repetitions": 1,
+    "single": true,
+    "blocks": [
+     {
+      "repetition": 1,
+      "course": {
+       "hits": 0,
+       "findings_total": 0,
+       "expected": 3,
+       "precision": null,
+       "recall": 0.0,
+       "f1": 0.0
+      },
+      "contract": {
+       "tp": 0,
+       "fp": 0,
+       "fn": 3,
+       "duplicates": 0,
+       "unclear": 0,
+       "precision": null,
+       "recall": 0.0,
+       "f1": 0.0
+      }
+     }
+    ],
+    "summary": null,
+    "note": "eine Wiederholung, keine Streuung"
+   },
+   "retries": {
+    "first_failures": 1,
+    "retried": 0,
+    "recovered": 0
+   },
+   "start_context": {
+    "chars_min": 2694,
+    "chars_max": 2694,
+    "calls_measured": 2,
+    "calls_unmeasured": 1
+   },
+   "runs": [
+    {
+     "run_id": "demo-01__l4_diff_only__r1",
+     "case_id": "demo-01",
+     "repetition": 1,
+     "pair_id": "demo-01__r1",
+     "status": "completed",
+     "attempts": [
+      {
+       "attempt": 1,
+       "status": "completed",
+       "reason": null,
+       "effort": {
+        "calls": 1,
+        "input_tokens": 2,
+        "output_tokens": 4,
+        "cache_write_tokens": 994,
+        "cache_read_tokens": 0,
+        "reasoning_tokens": 0,
+        "cost": 0.020100000000000003
+       }
+      }
+     ]
+    },
+    {
+     "run_id": "demo-02__l4_diff_only__r1",
+     "case_id": "demo-02",
+     "repetition": 1,
+     "pair_id": "demo-02__r1",
+     "status": "failed",
+     "attempts": [
+      {
+       "attempt": 1,
+       "status": "failed",
+       "reason": "no isolation evidence: transcript",
+       "effort": {
+        "calls": 1,
+        "input_tokens": 2,
+        "output_tokens": 4,
+        "cache_write_tokens": 994,
+        "cache_read_tokens": 0,
+        "reasoning_tokens": 0,
+        "cost": 0.020100000000000003
+       }
+      }
+     ]
+    },
+    {
+     "run_id": "demo-03__l4_diff_only__r1",
+     "case_id": "demo-03",
+     "repetition": 1,
+     "pair_id": "demo-03__r1",
+     "status": "completed",
+     "attempts": [
+      {
+       "attempt": 1,
+       "status": "completed",
+       "reason": null,
+       "effort": {
+        "calls": 1,
+        "input_tokens": 2,
+        "output_tokens": 4,
+        "cache_write_tokens": 994,
+        "cache_read_tokens": 0,
+        "reasoning_tokens": 0,
+        "cost": 0.020100000000000003
+       }
+      }
+     ]
+    }
+   ],
+   "cases": [
+    {
+     "case_id": "demo-01",
+     "run_id": "demo-01__l4_diff_only__r1",
+     "repetition": 1,
+     "reference_version": "1",
+     "run_status": "completed",
+     "quality_counted": true,
+     "course": {
+      "hits": 0,
+      "findings_total": 0,
+      "expected": 0
+     },
+     "contract": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "duplicates": 0,
+      "unclear": 0
+     },
+     "further_units": 0
+    },
+    {
+     "case_id": "demo-02",
+     "run_id": "demo-02__l4_diff_only__r1",
+     "repetition": 1,
+     "reference_version": "1",
+     "run_status": "failed",
+     "quality_counted": false,
+     "course": {
+      "hits": 0,
+      "findings_total": 0,
+      "expected": 1
+     },
+     "contract": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "duplicates": 0,
+      "unclear": 0
+     },
+     "further_units": 0
+    },
+    {
+     "case_id": "demo-03",
+     "run_id": "demo-03__l4_diff_only__r1",
+     "repetition": 1,
+     "reference_version": "1",
+     "run_status": "completed",
+     "quality_counted": true,
+     "course": {
+      "hits": 0,
+      "findings_total": 0,
+      "expected": 2
+     },
+     "contract": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2,
+      "duplicates": 0,
+      "unclear": 0
+     },
+     "further_units": 0
+    }
+   ]
+  }
+ ]
+}

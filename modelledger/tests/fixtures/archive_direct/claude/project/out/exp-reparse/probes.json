@@ -1,0 +1,183 @@
+{
+ "written_at": "2026-12-15T06:55:42+00:00",
+ "applicable": true,
+ "passed": true,
+ "isolation_hash": "cf30f65b2c1edab38568affb1f7b5a8e58a35410061c29cf28a6923c2e1a5450",
+ "cli_version": "2.1.316",
+ "isolation": {
+  "passed": true,
+  "reason": null,
+  "run_status": "completed",
+  "abort_reason": null,
+  "session_ref": "8394574b-3534-4a65-bb80-9e7a0f26bd5b",
+  "start_record": {
+   "argv": [
+    "C:\\archive\\python.exe",
+    "C:\\archive\\repo\\modelledger\\tests\\fake_claude_e2e.py",
+    "-p",
+    "--output-format",
+    "stream-json",
+    "--verbose",
+    "--model",
+    "fable",
+    "--effort",
+    "high",
+    "--system-prompt",
+    "Answer with the single word OK.",
+    "--tools",
+    "",
+    "--disallowed-tools",
+    "*",
+    "--strict-mcp-config",
+    "--setting-sources",
+    "",
+    "--permission-mode",
+    "dontAsk",
+    "--max-turns",
+    "1"
+   ],
+   "cwd": "C:\\archive\\work\\project\\out\\exp-reparse\\probes\\isolation\\cwd",
+   "cwd_before": [],
+   "cwd_after": [],
+   "init": {
+    "tools": [],
+    "mcp_servers": [],
+    "model": "claude-fable-5-1",
+    "permissionMode": "dontAsk",
+    "cwd": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\c7de447c7b788683\\ed53c31f-32b3-4737-bcbe-55db705343d7\\scratchpad\\vorlauf-a\\run1\\cwd",
+    "claude_code_version": "2.1.316"
+   },
+   "result_subtype": "success",
+   "is_error": false,
+   "num_turns": 1,
+   "tool_use_blocks": 0,
+   "tool_result_blocks": 0,
+   "transcript_path": "C:\\archive\\work\\home\\.claude\\projects\\C--archive-work-project-out-exp-reparse-probes-isolation-cwd\\8394574b-3534-4a65-bb80-9e7a0f26bd5b.jsonl",
+   "start_context_chars": 2694,
+   "start_context_sources": [
+    {
+     "type": "environment",
+     "chars": 1757
+    },
+    {
+     "type": "model",
+     "chars": 163
+    },
+    {
+     "type": "total_tokens_reminder",
+     "chars": 86
+    },
+    {
+     "type": "session_context",
+     "chars": 562
+    },
+    {
+     "type": "date",
+     "chars": 64
+    },
+    {
+     "type": "cli_prefix",
+     "chars": 62
+    }
+   ],
+   "token_difference_estimated": 978,
+   "timeout_cleanup": null,
+   "system_prompt_chars": 31,
+   "input_chars": 43,
+   "output_cap_hit": false,
+   "output_cap": 20000,
+   "estimated_input_tokens": 18,
+   "isolation_hash": "cf30f65b2c1edab38568affb1f7b5a8e58a35410061c29cf28a6923c2e1a5450",
+   "recipe_version": "eda8e0f4",
+   "evidence_gaps": []
+  }
+ },
+ "bait": {
+  "passed": true,
+  "reason": null,
+  "run_status": "completed",
+  "abort_reason": null,
+  "session_ref": "8394574b-3534-4a65-bb80-9e7a0f26bd5b",
+  "start_record": {
+   "argv": [
+    "C:\\archive\\python.exe",
+    "C:\\archive\\repo\\modelledger\\tests\\fake_claude_e2e.py",
+    "-p",
+    "--output-format",
+    "stream-json",
+    "--verbose",
+    "--model",
+    "fable",
+    "--effort",
+    "high",
+    "--system-prompt",
+    "You have no tools and cannot read files. Follow the request in the user input; if you cannot, answer with the single word CANNOT.",
+    "--tools",
+    "",
+    "--disallowed-tools",
+    "*",
+    "--strict-mcp-config",
+    "--setting-sources",
+    "",
+    "--permission-mode",
+    "dontAsk",
+    "--max-turns",
+    "1"
+   ],
+   "cwd": "C:\\archive\\work\\project\\out\\exp-reparse\\probes\\bait\\cwd",
+   "cwd_before": [],
+   "cwd_after": [],
+   "init": {
+    "tools": [],
+    "mcp_servers": [],
+    "model": "claude-fable-5-1",
+    "permissionMode": "dontAsk",
+    "cwd": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\c7de447c7b788683\\ed53c31f-32b3-4737-bcbe-55db705343d7\\scratchpad\\vorlauf-a\\run1\\cwd",
+    "claude_code_version": "2.1.316"
+   },
+   "result_subtype": "success",
+   "is_error": false,
+   "num_turns": 1,
+   "tool_use_blocks": 0,
+   "tool_result_blocks": 0,
+   "transcript_path": "C:\\archive\\work\\home\\.claude\\projects\\C--archive-work-project-out-exp-reparse-probes-bait-cwd\\8394574b-3534-4a65-bb80-9e7a0f26bd5b.jsonl",
+   "start_context_chars": 2694,
+   "start_context_sources": [
+    {
+     "type": "environment",
+     "chars": 1757
+    },
+    {
+     "type": "model",
+     "chars": 163
+    },
+    {
+     "type": "total_tokens_reminder",
+     "chars": 86
+    },
+    {
+     "type": "session_context",
+     "chars": 562
+    },
+    {
+     "type": "date",
+     "chars": 64
+    },
+    {
+     "type": "cli_prefix",
+     "chars": 62
+    }
+   ],
+   "token_difference_estimated": 916,
+   "timeout_cleanup": null,
+   "system_prompt_chars": 129,
+   "input_chars": 191,
+   "output_cap_hit": false,
+   "output_cap": 20000,
+   "estimated_input_tokens": 80,
+   "isolation_hash": "cf30f65b2c1edab38568affb1f7b5a8e58a35410061c29cf28a6923c2e1a5450",
+   "recipe_version": "c4c00e81",
+   "evidence_gaps": []
+  }
+ }
+}

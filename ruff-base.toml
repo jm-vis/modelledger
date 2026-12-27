@@ -1,0 +1,23 @@
+# From the shared project template. A local change is reported as a deviation; the answers are in .copier-answers.yml.
+# `pyproject.toml` takes these rules over with `extend = "ruff-base.toml"` and adds only the exceptions of the project.
+required-version = "==0.17.7"
+line-length = 120
+# Files of the shared secret scan (`.repo-kit.json` holds their checksums): changed at their source only.
+extend-exclude = [
+    "scripts/gitleaks_gate.py",
+    "tests/test_gitleaks_gate.py",
+    "tests/test_gitleaks_hooks.py",
+]
+
+[lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "W"]
+# E501 is off: line length is the formatter's job, not a lint finding.
+ignore = ["E501"]
+
+[lint.pycodestyle]
+# W505 (part of "W"): comments and docstrings keep the line length too; the formatter does not wrap them.
+max-doc-length = 120
+
+[format]
+# Ruff also formats the code blocks of Markdown files; Markdown stays unformatted here.
+exclude = ["*.md"]

@@ -1,0 +1,25 @@
+{
+  "case_id": "house-01",
+  "case_version": "1",
+  "title": "Add contracts.py: field set 1.0, data forms and validate_record",
+  "task": "Build contracts.py for the review-metrics ledger: the field set 1.0 of all eight record types as plain tuples and dicts, the value ranges, canonical line hashing, and validate_record(record, comparison_kind=None), which returns a list of error texts (an empty list means valid).",
+  "visible_requirements": "Fields and value ranges are copied literally from measurement contract 13.5. An unknown field, an unknown value, a missing required field and a number without an entry in status are errors. A value is null only where status says not_observed.",
+  "area": "contracts",
+  "risk_group": "high",
+  "defect_family": "input-validation",
+  "split": "house-p1",
+  "language": "python",
+  "project": "houserepo",
+  "repo": "00_HouseRepo",
+  "base_revision": "29bac9e23c298b56e8e474727af3106075fa9ded",
+  "diff_file": "C:/Users/user/00_HouseRepo/scripts/_work_rfc0029_messwerk/p1a-r1.diff",
+  "target_file": "scripts/review_metrics/contracts.py",
+  "context_files": [],
+  "diff_hash": "54eb8962f64b1d350062adec6ad9adf2d9e57e0b6175e91e8572feb71b25a317",
+  "source_manifest": {
+    "scripts/review_metrics/contracts.py": "3d9a2d13efc77544ddddcb9e05ce44535a2c7e8c6ea28522d95601cea9578fa7"
+  },
+  "built_at": "2026-11-07T18:04:55Z",
+  "tool": "casebuild",
+  "diff_file_name": "p1a-r1.diff"
+}

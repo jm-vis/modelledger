@@ -1,0 +1,28 @@
+{
+  "case_id": "house-06",
+  "case_version": "1",
+  "title": "Add the review_metrics command line with the run, score and report path",
+  "task": "Build the command line of review_metrics with run, score, report, verify-ledger and selftest: run reviews every case with every arm through the replay reviewer and writes the ledger rows, score counts the results in both counting modes, report renders the report, and selftest drives the demo cases to the report.",
+  "visible_requirements": "Exit 0 on success, 1 on a domain error with a message on stderr, 2 on a usage error. Run files and ledger rows follow the field set 1.0 of measurement contract 13.5. The operative evaluation follows measurement contract sections 7 and 13.4.",
+  "area": "cli",
+  "risk_group": "high",
+  "defect_family": "state-logic",
+  "split": "house-p1",
+  "language": "python",
+  "project": "houserepo",
+  "repo": "00_HouseRepo",
+  "base_revision": "0f150c329bab9dcc2ff2184ae24b1ce9780a3694",
+  "diff_file": "C:/Users/user/00_HouseRepo/scripts/_work_rfc0029_messwerk/p1e-r1.diff",
+  "target_file": "scripts/review_metrics/__main__.py",
+  "context_files": [
+    "scripts/review_metrics/cases.py",
+    "scripts/review_metrics/contracts.py",
+    "scripts/review_metrics/findings.py",
+    "scripts/review_metrics/ledger.py",
+    "scripts/review_metrics/matching.py",
+    "scripts/review_metrics/metrics.py",
+    "scripts/review_metrics/report.py",
+    "scripts/review_metrics/reviewer_replay.py",
+    "scripts/review_metrics/settings.py"
+  ]
+}

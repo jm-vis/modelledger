@@ -1,0 +1,98 @@
+{
+  "state": "error",
+  "exit_code": 12,
+  "verdict": null,
+  "reason": "non-zero exit code 3",
+  "proof": {
+    "tool": "vibe",
+    "version": "3.1.5",
+    "model": "zai-glm-5-3-flash",
+    "duration_ms": 140955.493,
+    "is_error": false,
+    "exit_code": 3,
+    "session_id": "655cdc18-3be1-66d4-95ac-ca950f6bcac8",
+    "abort_reason": "turn_limit",
+    "usage": {
+      "input_tokens": 1169279,
+      "output_tokens": 9210
+    }
+  },
+  "findings": {
+    "status": "not_evaluable",
+    "items": [],
+    "discarded": [],
+    "notes": [
+      "findings_not_evaluable"
+    ],
+    "open_items": []
+  },
+  "session_id": null,
+  "answer_file": "written",
+  "tool": "vibe",
+  "request_type": "review",
+  "abort_reason": {
+    "state": "observed",
+    "value": "turn_limit"
+  },
+  "format_version": 6,
+  "rubric_id": "sha256:65797bab661f587913c1a5618d4644ce98044fb39d633eafb9192b09b5e1517b",
+  "run": {
+    "id": "mq-20261207T180809989Z-f619dbb4",
+    "started_at": {
+      "state": "observed",
+      "value": "2026-12-07T18:08:09.989Z"
+    },
+    "ended_at": {
+      "state": "observed",
+      "value": "2026-12-07T18:10:31.191Z"
+    },
+    "call_duration_ms": {
+      "state": "observed",
+      "value": 141202
+    },
+    "guest_duration_ms": {
+      "state": "not_observed",
+      "value": null
+    },
+    "model_requested": {
+      "state": "observed",
+      "value": "zai-glm-5-3-flash"
+    },
+    "model_reported": {
+      "state": "not_observed",
+      "value": null
+    },
+    "route_provider": {
+      "state": "not_observed",
+      "value": null
+    },
+    "model_provider": {
+      "state": "not_supported",
+      "value": null
+    },
+    "thinking_requested": {
+      "state": "not_requested",
+      "value": null
+    },
+    "thinking_effective": {
+      "state": "not_supported",
+      "value": null
+    },
+    "input_tokens": {
+      "state": "not_observed",
+      "value": null
+    },
+    "output_tokens": {
+      "state": "not_observed",
+      "value": null
+    },
+    "cached_input_tokens": {
+      "state": "not_observed",
+      "value": null
+    },
+    "cache_creation_input_tokens": {
+      "state": "not_supported",
+      "value": null
+    }
+  }
+}

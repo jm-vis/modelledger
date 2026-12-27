@@ -1,0 +1,3 @@
+ISSUE: The variable timeout is read before it is defined, so call_with_retry raises a NameError on the first attempt.
+SEVERITY: high
+LOCATION: retry.py:9

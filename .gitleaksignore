@@ -1,0 +1,96 @@
+# Known findings. Every entry has a reason line above it; forms and rules: scripts/gitleaks_gate.py.
+
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:ea70bcd805f19eb14ca5c66ed0f45fbde162b138:modelledger/tests/fixtures/claude_cli/empty_session_id/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:ea70bcd805f19eb14ca5c66ed0f45fbde162b138:modelledger/tests/fixtures/claude_cli/exit_1/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:0906da3ba641dc0a7d0607d9ab3fe12acf341f7f:modelledger/tests/fixtures/claude_cli/explicit_empty_prefix/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:a7e909a67045a9d93569004e65ec4de32789b438:modelledger/tests/fixtures/claude_cli/foreign_block/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:ea70bcd805f19eb14ca5c66ed0f45fbde162b138:modelledger/tests/fixtures/claude_cli/foreign_file/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:60d8db8b8b7b71c56254d34029187e1d4dc338c1:modelledger/tests/fixtures/claude_cli/injected_block/transcript.jsonl:generic-api-key:17
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:f9eb31cb3955db2b6f0161926ab0fae05b423146:modelledger/tests/fixtures/claude_cli/late_attachment/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:c5542caf094b84c741b02576c475bd0bda2bc936:modelledger/tests/fixtures/claude_cli/late_known_block/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:ea70bcd805f19eb14ca5c66ed0f45fbde162b138:modelledger/tests/fixtures/claude_cli/mcp_in_init/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:1d6ab3f6132abd9230ae1486b5ce33b6e7c9470c:modelledger/tests/fixtures/claude_cli/missing_system_blob/transcript.jsonl:generic-api-key:15
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:c758104734819a8b5bc710e39586b9cf37790f5e:modelledger/tests/fixtures/claude_cli/missing_system_blob_and_attachments/transcript.jsonl:generic-api-key:11
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:cb85c86670bc2bfe4059ad2a67042a9fc08df63c:modelledger/tests/fixtures/claude_cli/no_blobs/transcript.jsonl:generic-api-key:14
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:ea70bcd805f19eb14ca5c66ed0f45fbde162b138:modelledger/tests/fixtures/claude_cli/no_init/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:3bbd88c7bd5b689e64d67c859363a277ae4435ec:modelledger/tests/fixtures/claude_cli/no_prefix_evidence/transcript.jsonl:generic-api-key:15
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:ea70bcd805f19eb14ca5c66ed0f45fbde162b138:modelledger/tests/fixtures/claude_cli/no_result/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:03d940fabd3bafbcb1ed4231f3b4c13e2f27d013:modelledger/tests/fixtures/claude_cli/no_snapshot_tools/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:30365d67d8b0a09cfa9050debbba27940308af2f:modelledger/tests/fixtures/claude_cli/no_start_context/transcript.jsonl:generic-api-key:10
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:a77754bbdf6d814c19a4d375a57f90a0259728b5:modelledger/tests/fixtures/claude_cli/ok_house/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:ea70bcd805f19eb14ca5c66ed0f45fbde162b138:modelledger/tests/fixtures/claude_cli/ok_minimal/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:ea70bcd805f19eb14ca5c66ed0f45fbde162b138:modelledger/tests/fixtures/claude_cli/result_error/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:f0770111de547709e5ed85696ea84b8d34a16a8c:modelledger/tests/fixtures/claude_cli/snapshot_tools/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:471cc3409aac40b8767aeee9cb2cd5262d516aaf:modelledger/tests/fixtures/claude_cli/system_prompt_differs/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:ea70bcd805f19eb14ca5c66ed0f45fbde162b138:modelledger/tests/fixtures/claude_cli/timeout/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:ea70bcd805f19eb14ca5c66ed0f45fbde162b138:modelledger/tests/fixtures/claude_cli/timeout_child/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:ea70bcd805f19eb14ca5c66ed0f45fbde162b138:modelledger/tests/fixtures/claude_cli/tool_and_no_result/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:ea70bcd805f19eb14ca5c66ed0f45fbde162b138:modelledger/tests/fixtures/claude_cli/tool_in_init/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:ea70bcd805f19eb14ca5c66ed0f45fbde162b138:modelledger/tests/fixtures/claude_cli/tool_use_block/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:ea70bcd805f19eb14ca5c66ed0f45fbde162b138:modelledger/tests/fixtures/claude_cli/tools_text/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:ea70bcd805f19eb14ca5c66ed0f45fbde162b138:modelledger/tests/fixtures/claude_cli/turns_text/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:ea70bcd805f19eb14ca5c66ed0f45fbde162b138:modelledger/tests/fixtures/claude_cli/two_turns/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:e03e5e9105b58549e5bbb6547c028a60415a5658:modelledger/tests/fixtures/claude_cli/unknown_block/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:71feb11caa83e0c8f3cd49c19ec4e33ffef07610:modelledger/tests/fixtures/archive_direct/claude/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:bf69d8987b4ca990f7349c9b48bbdfae6ebc438a:modelledger/tests/fixtures/claude_cli/explicit_empty_prefix/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:0bcd9b7e7c1b8633af7e710f1d4da547072ebcb3:modelledger/tests/fixtures/claude_cli/foreign_block/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:92f140af0c03a90e4f69c18b1e15ede1bb6309af:modelledger/tests/fixtures/claude_cli/injected_block/transcript.jsonl:generic-api-key:17
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:26d3d2584d9ad57778f28e62a7e3e7d5467b4f68:modelledger/tests/fixtures/claude_cli/late_attachment/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:348e310c476c3b0efe8418e18074fd8cb6f00e2f:modelledger/tests/fixtures/claude_cli/late_known_block/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:de9cd644ca2a24bb6a4e07ab901d73c7e887d53e:modelledger/tests/fixtures/claude_cli/missing_system_blob/transcript.jsonl:generic-api-key:15
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:10da1e8574253b585a5156469806d0691c2f456b:modelledger/tests/fixtures/claude_cli/missing_system_blob_and_attachments/transcript.jsonl:generic-api-key:11
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:17dca479fcfba6fe03e764b0ae7fb7e6a7934d2a:modelledger/tests/fixtures/claude_cli/no_blobs/transcript.jsonl:generic-api-key:14
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:e29c7476ebf17f07bd05da5a402af9719eec4023:modelledger/tests/fixtures/claude_cli/no_prefix_evidence/transcript.jsonl:generic-api-key:15
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:322d649bfe34e5d066c7634882eb01b77ad57624:modelledger/tests/fixtures/claude_cli/no_snapshot_tools/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:e3e4230361fdd3554fd39049ea6c32fce0d92d4a:modelledger/tests/fixtures/claude_cli/no_start_context/transcript.jsonl:generic-api-key:10
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:b078d77e853c7f13b741581d62bd9bb5bce6cfba:modelledger/tests/fixtures/claude_cli/ok_minimal/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:2240d25c09c15074e5f68c2d246ad53d2b989538:modelledger/tests/fixtures/claude_cli/snapshot_tools/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:eb414817251f349dfdfb02747ea6175e8091236e:modelledger/tests/fixtures/claude_cli/system_prompt_differs/transcript.jsonl:generic-api-key:16
+# Recorded name of a public beta flag in a frozen test transcript; not a secret.
+blob:6388591027b6944291bd01e80e028e5df9ce16f4:modelledger/tests/fixtures/claude_cli/unknown_block/transcript.jsonl:generic-api-key:16

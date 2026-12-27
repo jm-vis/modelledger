@@ -1,0 +1,25 @@
+{
+  "case_id": "house-02",
+  "case_version": "1",
+  "title": "Check measurement fields for finite numbers in validate_record",
+  "task": "Build contracts.py for the review-metrics ledger: the field set 1.0 of all eight record types as plain tuples and dicts, the value ranges, canonical line hashing, and validate_record(record, comparison_kind=None), which returns a list of error texts (an empty list means valid).",
+  "visible_requirements": "Fields and value ranges are copied literally from measurement contract 13.5. An unknown field, an unknown value, a missing required field and a number without an entry in status are errors. The fixed measurement fields (tokens, cost, milliseconds, counters) hold null or a finite number, never a bool, a text or an object.",
+  "area": "contracts",
+  "risk_group": "medium",
+  "defect_family": "input-validation",
+  "split": "house-p1",
+  "language": "python",
+  "project": "houserepo",
+  "repo": "00_HouseRepo",
+  "base_revision": "29bac9e23c298b56e8e474727af3106075fa9ded",
+  "diff_file": "C:/Users/user/00_HouseRepo/scripts/_work_rfc0029_messwerk/p1a-r2.diff",
+  "target_file": "scripts/review_metrics/contracts.py",
+  "context_files": [],
+  "diff_hash": "b8642a721955be0dd65b4dd4f77f8a1129bae6abf36916e224b1fae5a335b029",
+  "source_manifest": {
+    "scripts/review_metrics/contracts.py": "7f7cca07a3b5934cd12b9d85785a48bd46cfa961a9cfd0dab9f44a85994752e3"
+  },
+  "built_at": "2026-11-07T18:04:56Z",
+  "tool": "casebuild",
+  "diff_file_name": "p1a-r2.diff"
+}

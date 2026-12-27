@@ -1,0 +1,151 @@
+{
+  "stem": "demo-code-r1-w1",
+  "project": "Demo",
+  "package": "slugs",
+  "gate": "code",
+  "status": "complete",
+  "reasons": [],
+  "review_state": {
+    "source": "house",
+    "repo": "C:\\work\\demo",
+    "base": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "mode": "export",
+    "folder": "C:\\work\\review\\demo-code-r1-w1",
+    "folder_instance": "cccccccccccccccccccccccccccccccc",
+    "folder_created_ms": 1798967000000.5,
+    "folder_dev": "1000000001",
+    "folder_ino": "2000000002",
+    "changes": [
+      {
+        "kind": "modified",
+        "path": "src/slugs.py",
+        "state": "applied",
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      }
+    ],
+    "context": [
+      {
+        "target": "context/order.md",
+        "state": "copied",
+        "sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+        "copied_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+      }
+    ],
+    "probes": {
+      "file": "src/slugs.py"
+    },
+    "data_file": "review-data.md",
+    "excluded": {
+      "base_after_git_archive": 0,
+      "changes": 0,
+      "context": 0,
+      "context_paths": 0,
+      "paths": 0,
+      "probes": 0,
+      "links": 0
+    }
+  },
+  "procedure": {
+    "quorum_version": "1.0.0",
+    "runner_version": "eeeeeeeeeeee",
+    "seats": {
+      "codex": {
+        "max_turns": "not_applicable",
+        "timeout_ms": 600000
+      },
+      "vibe": {
+        "max_turns": 40,
+        "timeout_ms": 600000
+      }
+    }
+  },
+  "panel_id": "mqp-20270104T091500004Z-c0de0001",
+  "panel_state": "revise",
+  "panel_exit_code": 10,
+  "origin": {
+    "state": "observed",
+    "tool": "claude",
+    "session_id": "00000000-1111-4222-8333-444444444444",
+    "source": "CLAUDE_CODE_SESSION_ID",
+    "host": "h1-00112233445566778899aabbccddeeff",
+    "host_label": null
+  },
+  "baskets": [
+    {
+      "kind": "single",
+      "file": "src/slugs.py",
+      "location": "line:12-14",
+      "seats": [
+        "codex"
+      ],
+      "levels": [
+        "MUST"
+      ],
+      "finding_ids": [
+        "mq-20270104T091500012Z-0a1b2c3d-f001"
+      ]
+    },
+    {
+      "kind": "single",
+      "file": "src/slugs.py",
+      "location": "line:5",
+      "seats": [
+        "vibe"
+      ],
+      "levels": [
+        "MAY"
+      ],
+      "finding_ids": [
+        "mq-20270104T091500019Z-4e5f6a7b-f001"
+      ]
+    },
+    {
+      "kind": "single",
+      "file": "tests/test_slugs.py",
+      "location": "line:3-9",
+      "seats": [
+        "codex"
+      ],
+      "levels": [
+        "SHOULD"
+      ],
+      "finding_ids": [
+        "mq-20270104T091500012Z-0a1b2c3d-f002"
+      ]
+    }
+  ],
+  "reviewers": [
+    {
+      "id": "codex",
+      "tool": "codex",
+      "model": "example-large-1",
+      "role": "voting",
+      "state": "revise",
+      "exit_code": 10,
+      "verdict": "REVISE",
+      "run_id": "mq-20270104T091500012Z-0a1b2c3d",
+      "answer_file": "demo-code-r1-w1-codex-antwort.md",
+      "ask_text_file": "demo-code-r1-w1-codex-ask.txt",
+      "log_entry": true,
+      "probes": {
+        "file": "proven"
+      }
+    },
+    {
+      "id": "vibe",
+      "tool": "vibe",
+      "model": null,
+      "role": "advisory",
+      "state": "approved",
+      "exit_code": 0,
+      "verdict": "APPROVED",
+      "run_id": "mq-20270104T091500019Z-4e5f6a7b",
+      "answer_file": "demo-code-r1-w1-vibe-antwort.md",
+      "ask_text_file": "demo-code-r1-w1-vibe-ask.txt",
+      "log_entry": true,
+      "probes": {
+        "file": "proven"
+      }
+    }
+  ]
+}

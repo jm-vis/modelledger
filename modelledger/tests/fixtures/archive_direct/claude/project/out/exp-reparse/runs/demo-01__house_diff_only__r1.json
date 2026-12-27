@@ -1,0 +1,157 @@
+{
+ "run_id": "demo-01__house_diff_only__r1",
+ "experiment_id": "exp-reparse",
+ "case_id": "demo-01",
+ "arm": "house_diff_only",
+ "repetition": 1,
+ "pair_id": "demo-01__r1",
+ "attempt": 1,
+ "run_status": "completed",
+ "abort_reason": null,
+ "partial": false,
+ "parser_version": "1.0",
+ "calls": [
+  {
+   "role": null,
+   "call_id": "demo-01__house_diff_only__r1__general__t1",
+   "reviewer_input": {
+    "case_id": "demo-01",
+    "arm": "house_diff_only",
+    "title": "Add clamp_percent",
+    "diff": "--- a/percent.py\n+++ b/percent.py\n@@ -1,3 +1,12 @@\n+\"\"\"Percentage helpers.\"\"\"\n+\n+\n+def clamp_percent(value):\n+    \"\"\"Return value limited to the range 0 to 100.\"\"\"\n+    return max(0, min(100, value))\n+\n+\n+def to_ratio(value):\n+    \"\"\"Return the percentage as a ratio between 0 and 1.\"\"\"\n+    return clamp_percent(value) / 100\n",
+    "instructions": "Review the change (title and diff). Report each finding as one line `<MUSS|SOLL|HINWEIS> | <file>:<line> | <error class or -> | <text>`. If you find nothing, answer with the single line `NONE`. Report nothing else."
+   },
+   "review_result": {
+    "run_status": "completed",
+    "text": "NONE\n",
+    "started_at": "2026-12-15T06:55:42+00:00",
+    "first_output_at": "2026-11-07T17:38:45+00:00",
+    "finished_at": "2026-12-15T06:55:42+00:00",
+    "usage": {
+     "input_tokens": 2,
+     "output_tokens": 4,
+     "cache_write_tokens": 994,
+     "cache_read_tokens": 0,
+     "reasoning_tokens": 0
+    },
+    "status": {
+     "input_tokens": "measured",
+     "output_tokens": "measured",
+     "cache_write_tokens": "measured",
+     "cache_read_tokens": "measured",
+     "reasoning_tokens": "measured",
+     "usage": "measured",
+     "retry": "not_observed",
+     "cost": "derived"
+    },
+    "abort_reason": null,
+    "session_ref": "8394574b-3534-4a65-bb80-9e7a0f26bd5b",
+    "model": "claude-fable-5-1",
+    "turns": 1,
+    "provider": "claude-code-cli",
+    "price_version": "claude-code-cli 2.1.316 2026-12-15",
+    "cost": 0.020100000000000003,
+    "currency": "USD",
+    "start_record": {
+     "argv": [
+      "C:\\archive\\python.exe",
+      "C:\\archive\\repo\\modelledger\\tests\\fake_claude_e2e.py",
+      "-p",
+      "--output-format",
+      "stream-json",
+      "--verbose",
+      "--model",
+      "fable",
+      "--effort",
+      "high",
+      "--system-prompt",
+      "Review the change (title and diff). Report each finding as one line `<MUSS|SOLL|HINWEIS> | <file>:<line> | <error class or -> | <text>`. If you find nothing, answer with the single line `NONE`. Report nothing else.",
+      "--tools",
+      "",
+      "--disallowed-tools",
+      "*",
+      "--strict-mcp-config",
+      "--setting-sources",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--max-turns",
+      "1"
+     ],
+     "cwd": "C:\\archive\\work\\project\\out\\exp-reparse\\raw\\demo-01__house_diff_only__r1__general__t1\\cwd",
+     "cwd_before": [],
+     "cwd_after": [],
+     "init": {
+      "tools": [],
+      "mcp_servers": [],
+      "model": "claude-fable-5-1",
+      "permissionMode": "dontAsk",
+      "cwd": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\c7de447c7b788683\\ed53c31f-32b3-4737-bcbe-55db705343d7\\scratchpad\\vorlauf-a\\run1\\cwd",
+      "claude_code_version": "2.1.316"
+     },
+     "result_subtype": "success",
+     "is_error": false,
+     "num_turns": 1,
+     "tool_use_blocks": 0,
+     "tool_result_blocks": 0,
+     "transcript_path": "C:\\archive\\work\\home\\.claude\\projects\\C--archive-work-project-out-exp-reparse-raw-demo-01--house-diff-only--r1--general--t1-cwd\\8394574b-3534-4a65-bb80-9e7a0f26bd5b.jsonl",
+     "start_context_chars": 2694,
+     "start_context_sources": [
+      {
+       "type": "environment",
+       "chars": 1757
+      },
+      {
+       "type": "model",
+       "chars": 163
+      },
+      {
+       "type": "total_tokens_reminder",
+       "chars": 86
+      },
+      {
+       "type": "session_context",
+       "chars": 562
+      },
+      {
+       "type": "date",
+       "chars": 64
+      },
+      {
+       "type": "cli_prefix",
+       "chars": 62
+      }
+     ],
+     "token_difference_estimated": 853,
+     "timeout_cleanup": null,
+     "system_prompt_chars": 214,
+     "input_chars": 359,
+     "output_cap_hit": false,
+     "output_cap": 20000,
+     "estimated_input_tokens": 143,
+     "isolation_hash": "cf30f65b2c1edab38568affb1f7b5a8e58a35410061c29cf28a6923c2e1a5450",
+     "recipe_version": "96b69625",
+     "evidence_gaps": []
+    }
+   },
+   "status": "completed",
+   "abort_reason": null,
+   "findings": [],
+   "problems": []
+  }
+ ],
+ "session_link": {
+  "status": "linked",
+  "reason": null,
+  "calls": [
+   {
+    "call_id": "demo-01__house_diff_only__r1__general__t1",
+    "expected": true,
+    "session_id": "8394574b-3534-4a65-bb80-9e7a0f26bd5b",
+    "transcript": "C:\\archive\\work\\home\\.claude\\projects\\C--archive-work-project-out-exp-reparse-raw-demo-01--house-diff-only--r1--general--t1-cwd\\8394574b-3534-4a65-bb80-9e7a0f26bd5b.jsonl",
+    "status": "linked",
+    "reason": null
+   }
+  ]
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "op-20261215T065547Z-be6611": {
+  "reviewer_provider": "codex-cli",
+  "reviewer_model": "gpt-6-astra",
+  "reviewer_effort": "high",
+  "recipe_version": "b4bf8f99"
+ }
+}

@@ -1,0 +1,9 @@
+{
+  "case_dir": "cases",
+  "ledger_path": "out/metrics-ledger.jsonl",
+  "out_dir": "out",
+  "reference_store": "review-metrics-references",
+  "reviewer": {"kind": "replay", "replay_dir": "replay"},
+  "arms": ["l4_diff_only", "l6_ensemble"],
+  "counting_modes": ["course", "contract"]
+}

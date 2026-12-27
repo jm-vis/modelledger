@@ -1,0 +1,27 @@
+{
+ "case_id": "demo-03",
+ "case_version": "1",
+ "title": "Add parse_line",
+ "diff": "--- a/config.py\n+++ b/config.py\n@@ -1,3 +1,13 @@\n+def parse_line(line):\n+    \"\"\"Parse 'key = value' into a pair; comment lines return None.\"\"\"\n+    if line.startswith(\"#\"):\n+        return None\n+    key, value = line.split(\"=\")\n+    return key.strip(), int(value)\n+\n+\n+def parse_lines(lines):\n+    \"\"\"Return all settings of the lines as a dict.\"\"\"\n+    pairs = map(parse_line, lines)\n+    return dict(p for p in pairs if p)\n",
+ "task": null,
+ "contexts": {
+  "README.md": "Config lines look like 'name = value'. Values may contain '='.\n",
+  "tests/test_config.py": "def test_comment():\n    assert parse_line('# note') is None\n"
+ },
+ "area": "core",
+ "meta": {
+  "case_class": "demo",
+  "project": "demo",
+  "repo": "demo-repo",
+  "base_revision": "b1",
+  "candidate_revision": "c1",
+  "source_manifest": null,
+  "diff_hash": null,
+  "visible_requirements": null,
+  "language": "python",
+  "size": null,
+  "risk_group": "low",
+  "split": "demo",
+  "defect_family": null
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "demo-02",
+ "case_version": "1",
+ "title": "Add call_with_retry",
+ "diff": "--- a/retry.py\n+++ b/retry.py\n@@ -1,3 +1,16 @@\n+import time\n+\n+\n+def call_with_retry(func, attempts=3, delay=0.5):\n+    \"\"\"Call func up to `attempts` times and return its result.\"\"\"\n+    last_error = None\n+    for _ in range(attempts - 1):\n+        try:\n+            return func()\n+        except OSError as error:\n+            last_error = error\n+            time.sleep(delay)\n+    raise last_error\n",
+ "task": "Add call_with_retry that calls a function up to `attempts` times.",
+ "contexts": {
+  "README.md": "call_with_retry(func, attempts=3) calls func up to `attempts` times.\n",
+  "tests/test_retry.py": "def test_three_attempts():\n    assert calls_until_failure(attempts=3) == 3\n",
+  "docs/errors.md": "Only OSError is retried; other errors pass through.\n"
+ },
+ "area": "net",
+ "meta": {
+  "case_class": "demo",
+  "project": "demo",
+  "repo": "demo-repo",
+  "base_revision": "b1",
+  "candidate_revision": "c1",
+  "source_manifest": null,
+  "diff_hash": null,
+  "visible_requirements": "Add call_with_retry that calls a function up to `attempts` times.",
+  "language": "python",
+  "size": null,
+  "risk_group": "low",
+  "split": "demo",
+  "defect_family": null
+ }
+}

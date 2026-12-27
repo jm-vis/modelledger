@@ -1,0 +1,3 @@
+ISSUE: range(attempts - 1) retries one time less than the attempts argument says.
+SEVERITY: medium
+LOCATION: retry.py:7

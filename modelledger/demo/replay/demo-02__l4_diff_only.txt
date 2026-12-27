@@ -1,0 +1,7 @@
+ISSUE: The retry loop uses range(attempts - 1), so the function is tried one time less than requested.
+SEVERITY: medium
+LOCATION: retry.py:7
+
+ISSUE: With attempts=1 the loop never runs and raise last_error raises None, which fails with a TypeError.
+SEVERITY: high
+LOCATION: retry.py:13

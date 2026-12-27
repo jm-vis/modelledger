@@ -1,0 +1,12 @@
+{
+  "reference_version": "1",
+  "case_status": "confirmed",
+  "defects": [
+    {"defect_id": "D1", "cause": "split without a limit breaks on values that contain '='",
+     "location": "config.py:5", "impact": "ValueError for such a line", "severity": "medium",
+     "critical": false, "evidence": null, "confirmed_by": null},
+    {"defect_id": "D2", "cause": "int() on every value", "location": "config.py:6",
+     "impact": "ValueError for text values", "severity": "high", "critical": true,
+     "evidence": null, "confirmed_by": null}
+  ]
+}

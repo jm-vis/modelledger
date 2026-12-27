@@ -1,0 +1,66 @@
+{
+ "experiment_id": "exp-reparse",
+ "arms": [
+  "house_diff_only"
+ ],
+ "repetitions": 1,
+ "written_at": "2026-12-15T06:55:42+00:00",
+ "case_classes": [
+  "demo"
+ ],
+ "reviewer": {
+  "kind": "claude_cli",
+  "provider": "claude-code-cli",
+  "model": "fable",
+  "effort": "high"
+ },
+ "cli_version": "2.1.316",
+ "isolation_hash": "cf30f65b2c1edab38568affb1f7b5a8e58a35410061c29cf28a6923c2e1a5450",
+ "recipes": {
+  "house_diff_only": "96b69625"
+ },
+ "jobs": [
+  {
+   "run_id": "demo-01__house_diff_only__r1",
+   "case_id": "demo-01",
+   "arm": "house_diff_only",
+   "repetition": 1,
+   "pair_id": "demo-01__r1",
+   "roles": [],
+   "applicable": true,
+   "reason": null,
+   "input_hash": "76b379a3c1f2f203381b62c72126a80b3dc7af16de55607cbe49e8a26b11b438",
+   "case_version": "1",
+   "area": "core",
+   "reference_version": "1"
+  },
+  {
+   "run_id": "demo-02__house_diff_only__r1",
+   "case_id": "demo-02",
+   "arm": "house_diff_only",
+   "repetition": 1,
+   "pair_id": "demo-02__r1",
+   "roles": [],
+   "applicable": true,
+   "reason": null,
+   "input_hash": "3fdf3682d6ac21d2c16d54e500be1d93cca822fc3ac3570ce2299b005d9c143b",
+   "case_version": "1",
+   "area": "net",
+   "reference_version": "1"
+  },
+  {
+   "run_id": "demo-03__house_diff_only__r1",
+   "case_id": "demo-03",
+   "arm": "house_diff_only",
+   "repetition": 1,
+   "pair_id": "demo-03__r1",
+   "roles": [],
+   "applicable": true,
+   "reason": null,
+   "input_hash": "4076231402e15fb2b0c89ef67df917c910148099b2a555b4ecbc311ce427affd",
+   "case_version": "1",
+   "area": "core",
+   "reference_version": "1"
+  }
+ ]
+}

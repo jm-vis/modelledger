@@ -1,0 +1,100 @@
+{
+  "stem": "ml-l4-plan-r3",
+  "status": "complete",
+  "reasons": [],
+  "review_state": {
+    "source": "house",
+    "repo": "C:\\Users\\user\\00_House",
+    "base": "b939573378653671c794468b7756a662f24316ba",
+    "mode": "export",
+    "folder": "C:\\Users\\user\\AppData\\Local\\House\\modelquorum\\pruefordner\\ml-l4-plan-r3",
+    "changes": [
+      {
+        "kind": "added",
+        "path": "house_docs/30_Plans/2026-12-06-modelledger-l4-abbau-bauauftrag.md",
+        "state": "applied",
+        "sha256": "7c8f24dd834e965fd9212e9c471c51b80208506e22985b64409cf3a78b82ca8c"
+      },
+      {
+        "kind": "added",
+        "path": "house_docs/30_Plans/2026-12-06-modelledger-l2-sitzungsbezug-bauauftrag.md",
+        "state": "applied",
+        "sha256": "1cae83685723c3a86944aedfb2ce77070b10a0273482b2d0f756ef991bba8fb1"
+      }
+    ],
+    "context": [
+      {
+        "target": "kontext/runde/codex-antwort-ml-l4-plan-r2.md",
+        "state": "copied",
+        "sha256": "7fb872a669e12dfd95e2c079dd7fdd0b3eddea4de760b13cf6d19607ee9bb1cb",
+        "copied_sha256": "7fb872a669e12dfd95e2c079dd7fdd0b3eddea4de760b13cf6d19607ee9bb1cb"
+      }
+    ],
+    "probes": {
+      "file": "house_docs/30_Plans/2026-12-06-modelledger-l4-abbau-bauauftrag.md"
+    },
+    "data_file": null,
+    "excluded": {
+      "base_after_git_archive": 0,
+      "changes": 0,
+      "context": 0,
+      "context_paths": 0,
+      "paths": 0,
+      "probes": 0,
+      "links": 0
+    }
+  },
+  "panel_id": "mqp-20261206T154125963Z-f617e10b",
+  "panel_state": "approved",
+  "panel_exit_code": 0,
+  "baskets": [
+    {
+      "kind": "single",
+      "file": "house_docs/30_Plans/2026-12-06-modelledger-l4-abbau-bauauftrag.md",
+      "location": "line:5",
+      "seats": [
+        "vibe"
+      ],
+      "levels": [
+        "MAY"
+      ],
+      "finding_ids": [
+        "mq-20261206T154126019Z-88867bb3-f001"
+      ]
+    }
+  ],
+  "reviewers": [
+    {
+      "id": "codex",
+      "tool": "codex",
+      "model": "gpt-6.2-astra",
+      "role": "voting",
+      "state": "approved",
+      "exit_code": 0,
+      "verdict": "APPROVED",
+      "run_id": "mq-20261206T154125968Z-d5a0dee4",
+      "answer_file": "ml-l4-plan-r3-codex-antwort.md",
+      "ask_text_file": "ml-l4-plan-r3-codex-ask.txt",
+      "log_entry": true,
+      "probes": {
+        "file": "proven"
+      }
+    },
+    {
+      "id": "vibe",
+      "tool": "vibe",
+      "model": "zai-glm-5-3-flash",
+      "role": "advisory",
+      "state": "approved",
+      "exit_code": 0,
+      "verdict": "APPROVED",
+      "run_id": "mq-20261206T154126019Z-88867bb3",
+      "answer_file": "ml-l4-plan-r3-vibe-antwort.md",
+      "ask_text_file": "ml-l4-plan-r3-vibe-ask.txt",
+      "log_entry": true,
+      "probes": {
+        "file": "proven"
+      }
+    }
+  ]
+}

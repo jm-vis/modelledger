@@ -1,0 +1,131 @@
+{
+  "state": "approved",
+  "exit_code": 0,
+  "verdict": "APPROVED",
+  "reason": "verdict line found",
+  "proof": {
+    "tool": "vibe",
+    "version": "3.1.5",
+    "model": "zai-glm-5-3-flash",
+    "duration_ms": 238147.287,
+    "is_error": false,
+    "exit_code": 0,
+    "session_id": "c52f7507-4c47-de6d-e207-0eb1dccbbc7e",
+    "abort_reason": null,
+    "usage": {
+      "input_tokens": 176513,
+      "output_tokens": 24469
+    }
+  },
+  "findings": {
+    "status": "ok",
+    "items": [
+      {
+        "id": "F01",
+        "level": "MAY",
+        "file": "house_docs/30_Plans/2026-12-06-modelledger-l4-abbau-bauauftrag.md",
+        "section": null,
+        "text": "The comment says the check runs before the file is read; the code reads the file first. Correct the comment.",
+        "line": {
+          "from": 5,
+          "to": 5
+        },
+        "class": "5",
+        "finding_id": "mq-20261206T154126019Z-88867bb3-f001"
+      }
+    ],
+    "discarded": [],
+    "notes": [],
+    "open_items": [
+      {
+        "id": "PROBE-FILE",
+        "file": "house_docs/30_Plans/2026-12-06-modelledger-l4-abbau-bauauftrag.md",
+        "section": null,
+        "text": "The test accepts a result that the specification rules out. Compare the exit code as well.",
+        "line": {
+          "from": 1,
+          "to": 1
+        }
+      },
+      {
+        "id": "F02",
+        "file": "house_docs/30_Plans/2026-12-06-modelledger-l4-abbau-bauauftrag.md",
+        "section": null,
+        "text": "Two sentences describe the same case with different results. Keep the one that matches the code.",
+        "line": {
+          "from": 134,
+          "to": 134
+        }
+      }
+    ]
+  },
+  "session_id": "c52f7507-4c47-de6d-e207-0eb1dccbbc7e",
+  "answer_file": "written",
+  "tool": "vibe",
+  "request_type": "review",
+  "abort_reason": {
+    "state": "observed",
+    "value": null
+  },
+  "format_version": 6,
+  "rubric_id": "sha256:65797bab661f587913c1a5618d4644ce98044fb39d633eafb9192b09b5e1517b",
+  "run": {
+    "id": "mq-20261206T154126019Z-88867bb3",
+    "started_at": {
+      "state": "observed",
+      "value": "2026-12-06T15:41:26.019Z"
+    },
+    "ended_at": {
+      "state": "observed",
+      "value": "2026-12-06T15:45:24.636Z"
+    },
+    "call_duration_ms": {
+      "state": "observed",
+      "value": 238617
+    },
+    "guest_duration_ms": {
+      "state": "observed",
+      "value": 238147.287
+    },
+    "model_requested": {
+      "state": "observed",
+      "value": "zai-glm-5-3-flash"
+    },
+    "model_reported": {
+      "state": "observed",
+      "value": "zai-glm-5-3-flash"
+    },
+    "route_provider": {
+      "state": "observed",
+      "value": "mistral"
+    },
+    "model_provider": {
+      "state": "not_supported",
+      "value": null
+    },
+    "thinking_requested": {
+      "state": "not_requested",
+      "value": null
+    },
+    "thinking_effective": {
+      "state": "not_supported",
+      "value": null
+    },
+    "input_tokens": {
+      "state": "observed",
+      "value": 176513
+    },
+    "output_tokens": {
+      "state": "observed",
+      "value": 24469
+    },
+    "cached_input_tokens": {
+      "state": "observed",
+      "value": 88704
+    },
+    "cache_creation_input_tokens": {
+      "state": "not_supported",
+      "value": null
+    }
+  }
+}

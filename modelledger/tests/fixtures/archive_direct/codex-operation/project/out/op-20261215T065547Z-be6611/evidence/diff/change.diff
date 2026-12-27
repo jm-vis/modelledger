@@ -1,0 +1,14 @@
+diff --git a/pkg/a.py b/pkg/a.py
+index 76f516f..601a4ea 100644
+--- a/pkg/a.py
++++ b/pkg/a.py
+@@ -1 +1 @@
+-A = 1
++A = 2
+diff --git a/pkg/c.py b/pkg/c.py
+new file mode 100644
+index 0000000..48cb047
+--- /dev/null
++++ b/pkg/c.py
+@@ -0,0 +1 @@
++C = 3

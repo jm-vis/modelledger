@@ -1,0 +1,13 @@
+{
+  "case_dir": "review-metrics/cases",
+  "ledger_path": "review-metrics/metrics-ledger.jsonl",
+  "out_dir": "review-metrics/runs",
+  "reference_store": "review-metrics-references",
+  "reviewer": {"kind": "replay", "replay_dir": "review-metrics/replay"},
+  "arms": ["l4_diff_only", "l4_context", "l5_no_context", "l5_full", "l5_selective_15", "l6_general", "l6_ensemble", "house_diff_only", "house_context"],
+  "counting_modes": ["course", "contract"],
+  "session_link": {"command": ["python", "-m", "sitzungsbeleg"], "host": "pc", "kanal": "cli-print", "timeout_s": 120, "workdir": null},
+  "project": null,
+  "repo": null,
+  "areas": []
+}

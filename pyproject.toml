@@ -1,25 +1,33 @@
 [project]
 name = "vis-modelledger"
-version = "0.0.1"
-description = "Records and measures AI review runs. Early release, the measuring core follows."
+version = "0.1.0"
+description = "Records and measures AI review runs."
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "VISCONSULT" }]
 keywords = ["ai-coding-tools", "code-review", "llm", "metrics", "evaluation"]
 classifiers = [
-    "Development Status :: 1 - Planning",
+    "Development Status :: 3 - Alpha",
     "Intended Audience :: Developers",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
 ]
 dependencies = []
 
 [project.urls]
 Homepage = "https://vis-consult.eu"
+Repository = "https://github.com/jm-vis/modelledger"
+Changelog = "https://github.com/jm-vis/modelledger/blob/main/CHANGELOG.md"
+Issues = "https://github.com/jm-vis/modelledger/issues"
+
+[dependency-groups]
+dev = [
+    "pytest>=9,<10",
+    "ruff==0.17.7",
+]
 
 [build-system]
 requires = ["hatchling>=1.27,<2"]
@@ -27,13 +35,23 @@ build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
 packages = ["modelledger"]
+exclude = ["modelledger/tests/", "modelledger/cases/house/"]
 
 [tool.hatch.build.targets.sdist]
 # The npm package under npm/ is published on its own and stays out of the Python distribution.
-exclude = ["npm/", ".github/"]
+exclude = ["npm/", ".github/", "modelledger/tests/", "modelledger/cases/house/"]
 include = [
     "modelledger/",
     "README.md",
     "LICENSE",
     "pyproject.toml",
+]
+
+[tool.ruff]
+# The shared rules. Only exceptions of this project stand next to this line.
+extend = "ruff-base.toml"
+extend-exclude = [
+    # Byte-exact content: copied house modules and stored review rounds.
+    "modelledger/_vendor/",
+    "modelledger/tests/fixtures/",
 ]

@@ -1,5 +1,3 @@
-"""ModelLedger: records and measures AI review runs."""
+"""Review-metrics: measurement core and ledger for the code-review comparison (RFC 0029)."""
 
-__version__ = "0.0.1"
-
-__all__ = ["__version__"]
+__version__ = "0.1.0"

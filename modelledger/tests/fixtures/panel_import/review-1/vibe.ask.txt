@@ -1,0 +1,24 @@
+request: read - tool vibe
+run: started - id mq-20270104T091500019Z-4e5f6a7b, format 7, rubric sha256:0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef
+origin: observed - claude 00000000-1111-4222-8333-444444444444, host h1-00112233445566778899aabbccddeeff
+call: ok - guest process ended
+proof: seen - model example-small-1, version 1.0.0, 40100 ms, 30200 tokens in, 910 out, session 00000000-bbbb-4bbb-8bbb-000000000002
+run started_at: observed - 2027-01-04T09:15:00.019Z
+run ended_at: observed - 2027-01-04T09:15:41.219Z
+run call_duration_ms: observed - 41200
+run guest_duration_ms: observed - 40100
+run model_requested: not_requested - none
+run model_reported: observed - example-small-1
+run route_provider: observed - mistral
+run model_provider: not_supported - none
+run thinking_requested: not_requested - none
+run thinking_effective: not_supported - none
+run input_tokens: observed - 30200
+run output_tokens: observed - 910
+run cached_input_tokens: observed - 0
+run cache_creation_input_tokens: not_supported - none
+findings: 1 - MUST 0, SHOULD 0, MAY 1
+finding: F01 | MAY | src/slugs.py | line:5 | The name of the constant does not say that it is a pattern.
+answer: written - one file
+log: written - one entry
+result: approved (0) - verdict line found

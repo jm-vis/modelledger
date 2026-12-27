@@ -1,0 +1,14 @@
+{
+ "exp": {
+  "reviewer_provider": "claude-code-cli",
+  "reviewer_model": "claude-fable-5-1",
+  "reviewer_effort": "high",
+  "recipe_version": "b68441bf"
+ },
+ "exp-reparse": {
+  "reviewer_provider": "claude-code-cli",
+  "reviewer_model": "claude-fable-5-1",
+  "reviewer_effort": "high",
+  "recipe_version": "96b69625"
+ }
+}

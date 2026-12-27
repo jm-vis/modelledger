@@ -1,0 +1,205 @@
+{
+ "run_id": "demo-03__house_diff_only__r1",
+ "experiment_id": "exp-reparse",
+ "case_id": "demo-03",
+ "arm": "house_diff_only",
+ "repetition": 1,
+ "pair_id": "demo-03__r1",
+ "attempt": 1,
+ "run_status": "completed",
+ "abort_reason": null,
+ "partial": false,
+ "parser_version": "1.0",
+ "calls": [
+  {
+   "role": null,
+   "call_id": "demo-03__house_diff_only__r1__general__t1",
+   "reviewer_input": {
+    "case_id": "demo-03",
+    "arm": "house_diff_only",
+    "title": "Add parse_line",
+    "diff": "--- a/config.py\n+++ b/config.py\n@@ -1,3 +1,13 @@\n+def parse_line(line):\n+    \"\"\"Parse 'key = value' into a pair; comment lines return None.\"\"\"\n+    if line.startswith(\"#\"):\n+        return None\n+    key, value = line.split(\"=\")\n+    return key.strip(), int(value)\n+\n+\n+def parse_lines(lines):\n+    \"\"\"Return all settings of the lines as a dict.\"\"\"\n+    pairs = map(parse_line, lines)\n+    return dict(p for p in pairs if p)\n",
+    "instructions": "Review the change (title and diff). Report each finding as one line `<MUSS|SOLL|HINWEIS> | <file>:<line> | <error class or -> | <text>`. If you find nothing, answer with the single line `NONE`. Report nothing else."
+   },
+   "review_result": {
+    "run_status": "completed",
+    "text": "NONE\n",
+    "started_at": "2026-12-15T06:55:44+00:00",
+    "first_output_at": "2026-11-08T18:05:19+00:00",
+    "finished_at": "2026-12-15T06:55:44+00:00",
+    "usage": {
+     "input_tokens": 25214,
+     "output_tokens": 132,
+     "cache_write_tokens": 0,
+     "cache_read_tokens": 14080,
+     "reasoning_tokens": 87
+    },
+    "status": {
+     "input_tokens": "measured",
+     "output_tokens": "measured",
+     "cache_write_tokens": "measured",
+     "cache_read_tokens": "measured",
+     "reasoning_tokens": "measured",
+     "usage": "measured",
+     "retry": "not_observed",
+     "cost": "not_observed"
+    },
+    "abort_reason": null,
+    "session_ref": "01a1bc55-ecc9-7003-8843-2195f90898e5",
+    "model": "gpt-6-astra",
+    "turns": 1,
+    "provider": "codex-cli",
+    "price_version": "codex-cli 0.166.0-alpha.6 2026-12-15",
+    "cost": null,
+    "currency": null,
+    "start_record": {
+     "argv": [
+      "C:\\archive\\python.exe",
+      "C:\\archive\\repo\\modelledger\\tests\\fake_codex_e2e.py",
+      "exec",
+      "--skip-git-repo-check",
+      "--enable",
+      "prefer_mxc",
+      "-c",
+      "suppress_unstable_features_warning=true",
+      "--model",
+      "gpt-6-astra",
+      "-c",
+      "model_reasoning_effort=\"high\"",
+      "-c",
+      "sandbox_mode=\"read-only\"",
+      "-c",
+      "permissions.messwerk.filesystem={':root'='read','C:/archive/work/refs'='deny','C:/archive/work/project'='deny'}",
+      "-c",
+      "default_permissions=\"messwerk\"",
+      "--json",
+      "-o",
+      "C:\\archive\\work\\project\\out\\exp-reparse\\raw\\demo-03__house_diff_only__r1__general__t1\\last-message.md",
+      "-"
+     ],
+     "cwd": "C:\\archive\\work\\project\\out\\exp-reparse\\raw\\demo-03__house_diff_only__r1__general__t1\\cwd",
+     "cwd_before": [],
+     "cwd_after": [],
+     "workdir_changed": null,
+     "timeout_cleanup": null,
+     "exit_code": 0,
+     "probe": null,
+     "start_context_chars": 110081,
+     "start_context_sources": [
+      {
+       "type": "model.base_instructions",
+       "chars": 21175
+      },
+      {
+       "type": "additional_tools",
+       "chars": 49803
+      },
+      {
+       "type": "host_skills.instructions",
+       "chars": 22170
+      },
+      {
+       "type": "permissions.instructions",
+       "chars": 669
+      },
+      {
+       "type": "collaboration_mode.instructions",
+       "chars": 1056
+      },
+      {
+       "type": "plugins.recommendations",
+       "chars": 876
+      },
+      {
+       "type": "multi_agent.role_instructions",
+       "chars": 2400
+      },
+      {
+       "type": "multi_agent.mode_instructions",
+       "chars": 271
+      },
+      {
+       "type": "agents_md.instructions",
+       "chars": 10774
+      },
+      {
+       "type": "environments.environment_context",
+       "chars": 816
+      },
+      {
+       "type": "hooks.additional_context",
+       "chars": 71
+      }
+     ],
+     "lock_bound": true,
+     "reviewer_kind": "codex_cli",
+     "comparison_kind": "course",
+     "isolation": "acl_lock",
+     "lock": {
+      "profile": "messwerk",
+      "paths": [
+       "C:/archive/work/refs",
+       "C:/archive/work/project"
+      ]
+     },
+     "system_prompt_chars": 214,
+     "input_chars": 670,
+     "estimated_input_tokens": 167,
+     "warnings": 2,
+     "thread_id": "01a1bc55-ecc9-7003-8843-2195f90898e5",
+     "tool_events": 0,
+     "read_events": 0,
+     "write_events": 0,
+     "tool_events_denied": 0,
+     "tool_event_list": [],
+     "first_output_at": "2026-11-08T18:05:19+00:00",
+     "result_subtype": "success",
+     "is_error": false,
+     "rollout_path": "C:\\archive\\work\\home\\.codex\\sessions\\2026\\12\\15\\rollout-2026-12-15T07-55-44-01a1bc55-ecc9-7003-8843-2195f90898e5.jsonl",
+     "transcript_path": "C:\\archive\\work\\home\\.codex\\sessions\\2026\\12\\15\\rollout-2026-12-15T07-55-44-01a1bc55-ecc9-7003-8843-2195f90898e5.jsonl",
+     "num_turns": 1,
+     "cli_version": "0.166.0-alpha.6",
+     "tool_namespaces": [
+      "functions",
+      "clock",
+      "collaboration",
+      "mcp__cua_repl"
+     ],
+     "tools_available": [
+      "functions",
+      "clock",
+      "collaboration",
+      "mcp__cua_repl"
+     ],
+     "tool_calls": 0,
+     "tool_outputs": 0,
+     "model": "gpt-6-astra",
+     "effort": "high",
+     "sandbox": "read-only",
+     "evidence_gaps": [],
+     "isolation_hash": "af33ad52362d128a5d4bf7c8ba09acb1919368747218c330964919af0da48171",
+     "recipe_version": "5490a7e8",
+     "token_difference_estimated": 25047
+    }
+   },
+   "status": "completed",
+   "abort_reason": null,
+   "findings": [],
+   "problems": []
+  }
+ ],
+ "session_link": {
+  "status": "missing",
+  "reason": "lookup exit 1",
+  "calls": [
+   {
+    "call_id": "demo-03__house_diff_only__r1__general__t1",
+    "expected": true,
+    "session_id": "01a1bc55-ecc9-7003-8843-2195f90898e5",
+    "transcript": "C:\\archive\\work\\home\\.codex\\sessions\\2026\\12\\15\\rollout-2026-12-15T07-55-44-01a1bc55-ecc9-7003-8843-2195f90898e5.jsonl",
+    "status": "missing",
+    "reason": "lookup exit 1"
+   }
+  ]
+ }
+}

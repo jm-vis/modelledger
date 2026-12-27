@@ -1,0 +1,9 @@
+{
+  "reference_version": "1",
+  "case_status": "confirmed",
+  "defects": [
+    {"defect_id": "D1", "cause": "the loop runs attempts - 1 times", "location": "retry.py:7",
+     "impact": "one attempt less than requested; attempts=1 raises None", "severity": "medium",
+     "critical": false, "evidence": null, "confirmed_by": null}
+  ]
+}

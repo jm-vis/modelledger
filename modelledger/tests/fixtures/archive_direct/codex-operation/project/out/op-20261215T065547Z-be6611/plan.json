@@ -1,0 +1,41 @@
+{
+ "experiment_id": "op-20261215T065547Z-be6611",
+ "comparison_kind": "operation",
+ "package": "P3c",
+ "round": 1,
+ "title": "archive",
+ "base_revision": "70ba06c45283c63c5471ec17be166978aca66e43",
+ "workdir": "C:\\archive\\work\\repo",
+ "timeout_s": 60,
+ "arms": [
+  "house_operation"
+ ],
+ "repetitions": 1,
+ "written_at": "2026-12-15T06:55:47+00:00",
+ "case_classes": [],
+ "reviewer": {
+  "kind": "codex_cli",
+  "provider": "codex-cli",
+  "model": "gpt-6-astra",
+  "effort": "high"
+ },
+ "cli_version": null,
+ "isolation_hash": null,
+ "recipes": {},
+ "jobs": [
+  {
+   "run_id": "op-20261215T065547Z-be6611__house_operation__r1",
+   "case_id": "op-20261215T065547Z-be6611",
+   "arm": "house_operation",
+   "repetition": 1,
+   "pair_id": "op-20261215T065547Z-be6611__r1",
+   "roles": [],
+   "applicable": true,
+   "reason": null,
+   "input_hash": "024c7709858bc118b693c73b74a33252414a3f5005c80fa510c722696f9784a0",
+   "case_version": "1",
+   "area": "pkg-area",
+   "reference_version": null
+  }
+ ]
+}

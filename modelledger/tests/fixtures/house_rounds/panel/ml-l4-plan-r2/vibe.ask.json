@@ -1,0 +1,98 @@
+{
+  "state": "approved",
+  "exit_code": 0,
+  "verdict": "APPROVED",
+  "reason": "verdict line found",
+  "proof": {
+    "tool": "vibe",
+    "version": "3.1.5",
+    "model": "zai-glm-5-3-flash",
+    "duration_ms": 68480.059,
+    "is_error": false,
+    "exit_code": 0,
+    "session_id": "a60c3f1f-dde0-743e-5c2d-693f8e996105",
+    "abort_reason": null,
+    "usage": {
+      "input_tokens": 98595,
+      "output_tokens": 5691
+    }
+  },
+  "findings": {
+    "status": "not_evaluable",
+    "items": [],
+    "discarded": [],
+    "notes": [
+      "findings_not_evaluable"
+    ],
+    "open_items": []
+  },
+  "session_id": "a60c3f1f-dde0-743e-5c2d-693f8e996105",
+  "answer_file": "written",
+  "tool": "vibe",
+  "request_type": "review",
+  "abort_reason": {
+    "state": "observed",
+    "value": null
+  },
+  "format_version": 6,
+  "rubric_id": "sha256:65797bab661f587913c1a5618d4644ce98044fb39d633eafb9192b09b5e1517b",
+  "run": {
+    "id": "mq-20261206T153707144Z-60a865ef",
+    "started_at": {
+      "state": "observed",
+      "value": "2026-12-06T15:37:07.144Z"
+    },
+    "ended_at": {
+      "state": "observed",
+      "value": "2026-12-06T15:38:15.894Z"
+    },
+    "call_duration_ms": {
+      "state": "observed",
+      "value": 68750
+    },
+    "guest_duration_ms": {
+      "state": "observed",
+      "value": 68480.059
+    },
+    "model_requested": {
+      "state": "observed",
+      "value": "zai-glm-5-3-flash"
+    },
+    "model_reported": {
+      "state": "observed",
+      "value": "zai-glm-5-3-flash"
+    },
+    "route_provider": {
+      "state": "observed",
+      "value": "mistral"
+    },
+    "model_provider": {
+      "state": "not_supported",
+      "value": null
+    },
+    "thinking_requested": {
+      "state": "not_requested",
+      "value": null
+    },
+    "thinking_effective": {
+      "state": "not_supported",
+      "value": null
+    },
+    "input_tokens": {
+      "state": "observed",
+      "value": 98595
+    },
+    "output_tokens": {
+      "state": "observed",
+      "value": 5691
+    },
+    "cached_input_tokens": {
+      "state": "observed",
+      "value": 49536
+    },
+    "cache_creation_input_tokens": {
+      "state": "not_supported",
+      "value": null
+    }
+  }
+}

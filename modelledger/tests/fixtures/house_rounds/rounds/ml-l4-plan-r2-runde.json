@@ -1,0 +1,114 @@
+{
+  "stem": "ml-l4-plan-r2",
+  "status": "complete",
+  "reasons": [],
+  "review_state": {
+    "source": "house",
+    "repo": "C:\\Users\\user\\00_House",
+    "base": "f2745ec5a492712e1069adaef13e288fe3910669",
+    "mode": "export",
+    "folder": "C:\\Users\\user\\AppData\\Local\\House\\modelquorum\\pruefordner\\ml-l4-plan-r2",
+    "changes": [
+      {
+        "kind": "added",
+        "path": "house_docs/30_Plans/2026-12-06-modelledger-l4-abbau-bauauftrag.md",
+        "state": "applied",
+        "sha256": "d11f281cbfd1c3f3b4b49f37ce6f4916a5d4f78b6cf5a1b2bfa39259c72eb9b4"
+      },
+      {
+        "kind": "added",
+        "path": "house_docs/30_Plans/2026-12-06-modelledger-l2-sitzungsbezug-bauauftrag.md",
+        "state": "applied",
+        "sha256": "c6ce701741a53416c925ba451c740691f6c6c5ba20db6add2cc5a4093e249195"
+      }
+    ],
+    "context": [
+      {
+        "target": "kontext/runde/codex-antwort-ml-l4-plan-r1.md",
+        "state": "copied",
+        "sha256": "1eb5106a4dda6d8b0db4e94aaa0477c760372916cfeb4502c41577ccffe7b21f",
+        "copied_sha256": "1eb5106a4dda6d8b0db4e94aaa0477c760372916cfeb4502c41577ccffe7b21f"
+      }
+    ],
+    "probes": {
+      "file": "house_docs/30_Plans/2026-12-06-modelledger-l4-abbau-bauauftrag.md"
+    },
+    "data_file": null,
+    "excluded": {
+      "base_after_git_archive": 0,
+      "changes": 0,
+      "context": 0,
+      "context_paths": 0,
+      "paths": 0,
+      "probes": 0,
+      "links": 0
+    }
+  },
+  "panel_id": "mqp-20261206T153707110Z-552516a6",
+  "panel_state": "revise",
+  "panel_exit_code": 10,
+  "baskets": [
+    {
+      "kind": "single",
+      "file": "house_docs/30_Plans/2026-12-06-modelledger-l4-abbau-bauauftrag.md",
+      "location": "line:58",
+      "seats": [
+        "codex"
+      ],
+      "levels": [
+        "MUST"
+      ],
+      "finding_ids": [
+        "mq-20261206T153707114Z-fe204e13-f001"
+      ]
+    },
+    {
+      "kind": "single",
+      "file": "house_docs/30_Plans/2026-12-06-modelledger-l4-abbau-bauauftrag.md",
+      "location": "section:Prüfschritte",
+      "seats": [
+        "codex"
+      ],
+      "levels": [
+        "MUST"
+      ],
+      "finding_ids": [
+        "mq-20261206T153707114Z-fe204e13-f002"
+      ]
+    }
+  ],
+  "reviewers": [
+    {
+      "id": "codex",
+      "tool": "codex",
+      "model": "gpt-6.2-astra",
+      "role": "voting",
+      "state": "revise",
+      "exit_code": 10,
+      "verdict": "REVISE",
+      "run_id": "mq-20261206T153707114Z-fe204e13",
+      "answer_file": "ml-l4-plan-r2-codex-antwort.md",
+      "ask_text_file": "ml-l4-plan-r2-codex-ask.txt",
+      "log_entry": true,
+      "probes": {
+        "file": "proven"
+      }
+    },
+    {
+      "id": "vibe",
+      "tool": "vibe",
+      "model": "zai-glm-5-3-flash",
+      "role": "advisory",
+      "state": "approved",
+      "exit_code": 0,
+      "verdict": "APPROVED",
+      "run_id": "mq-20261206T153707144Z-60a865ef",
+      "answer_file": "ml-l4-plan-r2-vibe-antwort.md",
+      "ask_text_file": "ml-l4-plan-r2-vibe-ask.txt",
+      "log_entry": true,
+      "probes": {
+        "file": "not_proven"
+      }
+    }
+  ]
+}

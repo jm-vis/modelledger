@@ -1,0 +1,18 @@
+{
+  "case_id": "house-03",
+  "case_version": "1",
+  "title": "Add matching.py: load, validate and count assignments",
+  "task": "Build matching.py: load_assignments(path) reads the assignment file (a JSON list), validate_assignments(findings, references, assignments) checks the decisions, and counts(findings, references, assignments, counting_mode) returns the counts of one case for the course or the contract counting mode.",
+  "visible_requirements": "An assignment has finding_id, defect_id or None, assessment, duplicate_of or None, decided_by and reason. There is exactly one decision per finding. A duplicate counts as one more finding in the course mode, and as the same hit plus noise in the contract mode (13.4).",
+  "area": "matching",
+  "risk_group": "medium",
+  "defect_family": "input-validation",
+  "split": "house-p1",
+  "language": "python",
+  "project": "houserepo",
+  "repo": "00_HouseRepo",
+  "base_revision": "1149343c063e8fe941ee84aac751fa0d8ed0f93e",
+  "diff_file": "C:/Users/user/00_HouseRepo/scripts/_work_rfc0029_messwerk/p1c-r1.diff",
+  "target_file": "scripts/review_metrics/matching.py",
+  "context_files": ["scripts/review_metrics/contracts.py"]
+}

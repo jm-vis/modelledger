@@ -1,0 +1,122 @@
+{
+  "state": "revise",
+  "exit_code": 10,
+  "verdict": "REVISE",
+  "reason": "verdict line found",
+  "proof": {
+    "tool": "codex",
+    "version": "0.167.0-alpha.3.2",
+    "model": "gpt-6.2-astra",
+    "duration_ms": 95545,
+    "is_error": false,
+    "exit_code": 0,
+    "session_id": "01a2510b-f5ce-78c1-a257-fea605a89b81",
+    "abort_reason": null,
+    "usage": {
+      "input_tokens": 475079,
+      "output_tokens": 2301
+    }
+  },
+  "findings": {
+    "status": "ok",
+    "items": [
+      {
+        "id": "R8-01",
+        "level": "MUST",
+        "file": "scripts/tests/test-check-defect-classes.ps1",
+        "section": null,
+        "text": "The comment says the check runs before the file is read; the code reads the file first. Correct the comment.",
+        "line": {
+          "from": 826,
+          "to": 828
+        },
+        "class": null,
+        "finding_id": "mq-20261207T150747602Z-06fff0c6-f001"
+      }
+    ],
+    "discarded": [],
+    "notes": [],
+    "open_items": [
+      {
+        "id": "PROBE-FILE",
+        "file": "scripts/check-defect-classes.ps1",
+        "section": null,
+        "text": "The test accepts a result that the specification rules out. Compare the exit code as well.",
+        "line": {
+          "from": 1,
+          "to": 1
+        }
+      }
+    ]
+  },
+  "session_id": "01a2510b-f5ce-78c1-a257-fea605a89b81",
+  "thinking_requested": "medium",
+  "answer_file": "written",
+  "tool": "codex",
+  "request_type": "review",
+  "abort_reason": {
+    "state": "observed",
+    "value": null
+  },
+  "format_version": 6,
+  "rubric_id": "sha256:65797bab661f587913c1a5618d4644ce98044fb39d633eafb9192b09b5e1517b",
+  "run": {
+    "id": "mq-20261207T150747602Z-06fff0c6",
+    "started_at": {
+      "state": "observed",
+      "value": "2026-12-07T15:07:47.602Z"
+    },
+    "ended_at": {
+      "state": "observed",
+      "value": "2026-12-07T15:09:25.592Z"
+    },
+    "call_duration_ms": {
+      "state": "observed",
+      "value": 97990
+    },
+    "guest_duration_ms": {
+      "state": "observed",
+      "value": 95545
+    },
+    "model_requested": {
+      "state": "observed",
+      "value": "gpt-6.2-astra"
+    },
+    "model_reported": {
+      "state": "observed",
+      "value": "gpt-6.2-astra"
+    },
+    "route_provider": {
+      "state": "observed",
+      "value": "openai"
+    },
+    "model_provider": {
+      "state": "not_supported",
+      "value": null
+    },
+    "thinking_requested": {
+      "state": "observed",
+      "value": "medium"
+    },
+    "thinking_effective": {
+      "state": "observed",
+      "value": "medium"
+    },
+    "input_tokens": {
+      "state": "observed",
+      "value": 475079
+    },
+    "output_tokens": {
+      "state": "observed",
+      "value": 2301
+    },
+    "cached_input_tokens": {
+      "state": "observed",
+      "value": 425856
+    },
+    "cache_creation_input_tokens": {
+      "state": "not_supported",
+      "value": null
+    }
+  }
+}

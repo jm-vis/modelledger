@@ -1,0 +1,145 @@
+{
+  "state": "approved",
+  "exit_code": 0,
+  "verdict": "APPROVED",
+  "reason": "verdict line found",
+  "proof": {
+    "tool": "vibe",
+    "version": "3.1.5",
+    "model": "zai-glm-5-3-flash",
+    "duration_ms": 220147.241,
+    "is_error": false,
+    "exit_code": 0,
+    "session_id": "a480ddd5-9fe1-2d9d-284c-29c8bea4836a",
+    "abort_reason": null,
+    "usage": {
+      "input_tokens": 1746804,
+      "output_tokens": 22298
+    }
+  },
+  "findings": {
+    "status": "ok",
+    "items": [
+      {
+        "id": "L4-M1",
+        "level": "MAY",
+        "file": "scripts/check-defect-classes.ps1",
+        "section": null,
+        "text": "The help text names two of the three cases that end with exit code 2. Name the third case too.",
+        "line": {
+          "from": 203,
+          "to": 204
+        },
+        "class": "5",
+        "finding_id": "mq-20261207T174653097Z-e7d37178-f001"
+      },
+      {
+        "id": "L4-M2",
+        "level": "MAY",
+        "file": "scripts/check-defect-classes.ps1",
+        "section": null,
+        "text": "The comment says the check runs before the file is read; the code reads the file first. Correct the comment.",
+        "line": {
+          "from": 71,
+          "to": 71
+        },
+        "class": "5",
+        "finding_id": "mq-20261207T174653097Z-e7d37178-f002"
+      }
+    ],
+    "discarded": [],
+    "notes": [],
+    "open_items": [
+      {
+        "id": "REL-REPOLIST",
+        "file": "scripts/check-defect-classes.ps1",
+        "section": "Get-RepoList",
+        "text": "The test accepts a result that the specification rules out. Compare the exit code as well.",
+        "line": null
+      },
+      {
+        "id": "UNC-LOCALPATH",
+        "file": "scripts/tests/test-check-defect-classes.ps1",
+        "section": "RL10",
+        "text": "Two sentences describe the same case with different results. Keep the one that matches the code.",
+        "line": null
+      },
+      {
+        "id": "RL8C",
+        "file": "scripts/tests/test-check-defect-classes.ps1",
+        "section": "RL8c",
+        "text": "A path that ends with a separator was not measured.",
+        "line": null
+      }
+    ]
+  },
+  "session_id": "a480ddd5-9fe1-2d9d-284c-29c8bea4836a",
+  "answer_file": "written",
+  "tool": "vibe",
+  "request_type": "review",
+  "abort_reason": {
+    "state": "observed",
+    "value": null
+  },
+  "format_version": 6,
+  "rubric_id": "sha256:65797bab661f587913c1a5618d4644ce98044fb39d633eafb9192b09b5e1517b",
+  "run": {
+    "id": "mq-20261207T174653097Z-e7d37178",
+    "started_at": {
+      "state": "observed",
+      "value": "2026-12-07T17:46:53.097Z"
+    },
+    "ended_at": {
+      "state": "observed",
+      "value": "2026-12-07T17:50:33.503Z"
+    },
+    "call_duration_ms": {
+      "state": "observed",
+      "value": 220406
+    },
+    "guest_duration_ms": {
+      "state": "observed",
+      "value": 220147.241
+    },
+    "model_requested": {
+      "state": "observed",
+      "value": "zai-glm-5-3-flash"
+    },
+    "model_reported": {
+      "state": "observed",
+      "value": "zai-glm-5-3-flash"
+    },
+    "route_provider": {
+      "state": "observed",
+      "value": "mistral"
+    },
+    "model_provider": {
+      "state": "not_supported",
+      "value": null
+    },
+    "thinking_requested": {
+      "state": "not_requested",
+      "value": null
+    },
+    "thinking_effective": {
+      "state": "not_supported",
+      "value": null
+    },
+    "input_tokens": {
+      "state": "observed",
+      "value": 1746804
+    },
+    "output_tokens": {
+      "state": "observed",
+      "value": 22298
+    },
+    "cached_input_tokens": {
+      "state": "observed",
+      "value": 1420416
+    },
+    "cache_creation_input_tokens": {
+      "state": "not_supported",
+      "value": null
+    }
+  }
+}

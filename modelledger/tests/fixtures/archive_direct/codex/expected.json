@@ -1,0 +1,8 @@
+{
+ "exp-reparse": {
+  "reviewer_provider": "codex-cli",
+  "reviewer_model": "gpt-6-astra",
+  "reviewer_effort": "high",
+  "recipe_version": "5490a7e8"
+ }
+}

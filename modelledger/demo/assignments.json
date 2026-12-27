@@ -1,0 +1,12 @@
+[
+  {"finding_id": "demo-02__l4_diff_only__r1__general__t1-f001", "defect_id": "D1", "assessment": "confirmed",
+   "duplicate_of": null, "decided_by": "demo", "reason": "names the off-by-one in the loop"},
+  {"finding_id": "demo-02__l4_diff_only__r1__general__t1-f002", "defect_id": "D1", "assessment": "confirmed",
+   "duplicate_of": "demo-02__l4_diff_only__r1__general__t1-f001", "decided_by": "demo",
+   "reason": "second report of the same loop defect"},
+  {"finding_id": "demo-02__l6_ensemble__r1__security__t1-f001", "defect_id": null, "assessment": "rejected",
+   "duplicate_of": null, "decided_by": "demo",
+   "reason": "the diff has no variable timeout; func() is called without any timeout, so no NameError"},
+  {"finding_id": "demo-02__l6_ensemble__r1__pattern__t1-f001", "defect_id": "D1", "assessment": "confirmed",
+   "duplicate_of": null, "decided_by": "demo", "reason": "names the off-by-one in the loop"}
+]

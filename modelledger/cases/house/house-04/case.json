@@ -1,0 +1,26 @@
+{
+  "case_id": "house-04",
+  "case_version": "1",
+  "title": "Add findings.py: course and house finding readers",
+  "diff": "diff --git a/scripts/review_metrics/findings.py b/scripts/review_metrics/findings.py\nnew file mode 100644\nindex 00000000..ea59c314\n--- /dev/null\n+++ b/scripts/review_metrics/findings.py\n@@ -0,0 +1,57 @@\n+\"\"\"Parse review output into findings: course format (ISSUE/SEVERITY) and house format.\"\"\"\n+\n+_HOUSE_SEVERITY = {\"MUSS\": \"high\", \"SOLL\": \"medium\", \"HINWEIS\": \"low\"}\n+\n+\n+def _finding(run_id, n, text, severity, location, defect_class=None):\n+    return {\"finding_id\": f\"{run_id}-f{n:03d}\", \"run_id\": run_id, \"text\": text,\n+            \"severity\": severity, \"location\": location, \"defect_class\": defect_class}\n+\n+\n+def parse_course_findings(text, run_id) -> tuple[list[dict], list[str]]:\n+    \"\"\"Parse ISSUE:/SEVERITY:/LOCATION: blocks; unusable lines are returned verbatim as problems.\"\"\"\n+    blocks, problems = [], []\n+    for line in text.splitlines():\n+        if line.lstrip().startswith(\"ISSUE:\"):\n+            blocks.append([line])\n+        elif blocks:\n+            blocks[-1].append(line)\n+        elif line.strip():\n+            problems.append(line)\n+    found = []\n+    for block in blocks:\n+        severities, location, parts = [], None, [block[0].lstrip()[len(\"ISSUE:\"):].strip()]\n+        for line in block[1:]:\n+            s = line.strip()\n+            if s.startswith(\"SEVERITY:\"):\n+                severities.append(s[len(\"SEVERITY:\"):].strip().lower())\n+            elif s.startswith(\"LOCATION:\") and location is None:\n+                location = s[len(\"LOCATION:\"):].strip()\n+            elif s:\n+                parts.append(s)\n+        if len(severities) == 1 and severities[0] in (\"high\", \"medium\", \"low\"):\n+            found.append(_finding(run_id, len(found) + 1, \" \".join(p for p in parts if p),\n+                                  severities[0], location))\n+        else:\n+            problems.extend(line for line in block if line.strip())\n+    return found, problems\n+\n+\n+def parse_house_findings(text, run_id) -> tuple[list[dict], list[str]]:\n+    \"\"\"Parse ``<MUSS|SOLL|HINWEIS> | <file>:<line> | <class or -> | <text>`` lines.\"\"\"\n+    found, problems = [], []\n+    for line in text.splitlines():\n+        if not line.strip():\n+            continue\n+        fields = [f.strip() for f in line.split(\" | \")]\n+        ok = len(fields) == 4 and fields[0] in _HOUSE_SEVERITY\n+        if ok:\n+            path, _, number = fields[1].rpartition(\":\")\n+            ok = bool(path) and number.isdigit()\n+        if not ok:\n+            problems.append(line)\n+            continue\n+        defect_class = None if fields[2] == \"-\" else fields[2]\n+        found.append(_finding(run_id, len(found) + 1, fields[3], _HOUSE_SEVERITY[fields[0]],\n+                              fields[1], defect_class))\n+    return found, problems\n",
+  "task": "Build findings.py: parse_course_findings(text, run_id) reads ISSUE and SEVERITY blocks, parse_house_findings(text, run_id) reads one finding per line, and both return the findings and the lines they could not read.",
+  "contexts": {},
+  "area": "findings",
+  "meta": {
+    "case_class": "development",
+    "project": "houserepo",
+    "repo": "00_HouseRepo",
+    "base_revision": "1149343c063e8fe941ee84aac751fa0d8ed0f93e",
+    "candidate_revision": null,
+    "source_manifest": {
+      "scripts/review_metrics/findings.py": "00ff397090b1263ddeae57932c01cbe41ef1c8b01160a083099406c2f06b11ce"
+    },
+    "diff_hash": "c5a9cc671ffa12564020ca2bdd64ab82532fcb1645dd9eed315def30fe910e21",
+    "visible_requirements": "The course format is ISSUE: and SEVERITY: blocks. The house format is one line per finding, <MUSS|SOLL|HINWEIS> | <file>:<line> | <error class or -> | <text>, mapped to high, medium and low. The readers return (findings, problems); problems are the unreadable lines verbatim.",
+    "language": "python",
+    "size": 57,
+    "risk_group": "medium",
+    "split": "house-p1",
+    "defect_family": "input-validation"
+  }
+}

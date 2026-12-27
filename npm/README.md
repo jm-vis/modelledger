@@ -19,8 +19,8 @@ console.log(version, install);
 
 ## Status
 
-Version 0.0.1, an early release.
+Version 0.1.0, an alpha release. The version matches that of the Python package.
 
 ## License
 
-MIT, see `LICENSE`.
+MIT, see [LICENSE](LICENSE).

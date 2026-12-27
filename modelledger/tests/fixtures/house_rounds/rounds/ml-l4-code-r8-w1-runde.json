@@ -1,0 +1,147 @@
+{
+  "stem": "ml-l4-code-r8-w1",
+  "status": "incomplete",
+  "reasons": [
+    "panel_usage_error"
+  ],
+  "review_state": {
+    "source": "house",
+    "repo": "C:\\Users\\user\\00_House\\.claude\\worktrees\\agent-afef7bf663c0cec76",
+    "base": "35ef4db5358ccf5ef0a96b288b112d15b8d8619d",
+    "mode": "export",
+    "folder": "C:\\Users\\user\\AppData\\Local\\House\\modelquorum\\pruefordner\\ml-l4-code-r8-w1",
+    "changes": [
+      {
+        "kind": "modified",
+        "path": "house_docs/25_SOW/review-metrics.md",
+        "state": "applied",
+        "sha256": "6f153094cf6875bfd18eba5da1e3e4991bb5cbfebb3b5897cd8eab30d3cbe5be"
+      },
+      {
+        "kind": "modified",
+        "path": "house_docs/10_RFC/0029-context-engine-und-review-lernschleife.md",
+        "state": "applied",
+        "sha256": "e0efef0d48cdb079c108aa03b47c21d81c7554135ab7b3fd4fadf87bff20d666"
+      },
+      {
+        "kind": "modified",
+        "path": "house_docs/30_Plans/2026-11-06-rfc0029-messwerk-phasenplan.md",
+        "state": "applied",
+        "sha256": "bff46a11a7e6cd5664f8129c68bb7c47db2724549bf98b96b57b7afb537d2505"
+      },
+      {
+        "kind": "modified",
+        "path": "70_Library/ai-code-review.md",
+        "state": "applied",
+        "sha256": "05d7a8118a702e6287d5de530c9ddd05b871b0c32065f3dd7a9e7475f4909dc8"
+      },
+      {
+        "kind": "modified",
+        "path": "30_Projects/modelledger/README.md",
+        "state": "applied",
+        "sha256": "70ce45e397e51eca4b2a8603a62d6053c745a01fa4700e22dc7ad8b8b83207d1"
+      },
+      {
+        "kind": "modified",
+        "path": "BETRIEB-Troubleshooting.md",
+        "state": "applied",
+        "sha256": "cbc03182e4d54a57553c847875bd9bc4c73d9032d376d09cea6842d4e9f49969"
+      },
+      {
+        "kind": "modified",
+        "path": "codegraph.json",
+        "state": "applied",
+        "sha256": "f155261b9bc347075cc3f4a009abbbf7ed321ad810ca27046e6b38acf648814f"
+      },
+      {
+        "kind": "modified",
+        "path": "scripts/check-defect-classes.ps1",
+        "state": "applied",
+        "sha256": "b8c8bdcd20a17c896f574bf04ee067e965b37540a919c375cf87c8ebb2a92899"
+      },
+      {
+        "kind": "modified",
+        "path": "scripts/freigabe/defect-classes.json",
+        "state": "applied",
+        "sha256": "4b7cd6cd81a68cee31fbebe38b1f1b601c28dc2d561200dbed76c575b96e36e5"
+      },
+      {
+        "kind": "modified",
+        "path": "scripts/tests/test-check-defect-classes.ps1",
+        "state": "applied",
+        "sha256": "c94fa535b071e8e2c3d0b283b3fef05c87e8a39ed3f8f09b61479dea4e862794"
+      }
+    ],
+    "context": [
+      {
+        "target": "kontext/plan/bauauftrag.md",
+        "state": "copied",
+        "sha256": "b263a9aebb8db7a8af3747e69f85fa08104df8e29c7194d37657724c111e2fe2",
+        "copied_sha256": "b263a9aebb8db7a8af3747e69f85fa08104df8e29c7194d37657724c111e2fe2"
+      },
+      {
+        "target": "kontext/messung/messung-l4.txt",
+        "state": "copied",
+        "sha256": "d3e7035708a5ba8d677bad9f1f6a6ff074b520070253607b13f6cac8994d82fb",
+        "copied_sha256": "d3e7035708a5ba8d677bad9f1f6a6ff074b520070253607b13f6cac8994d82fb"
+      },
+      {
+        "target": "kontext/messung/sweep-l4-repo.md",
+        "state": "copied",
+        "sha256": "bec5535283a3ba1ea401747853e03b352436d6a7108a2c8a416ad347e4190b3a",
+        "copied_sha256": "bec5535283a3ba1ea401747853e03b352436d6a7108a2c8a416ad347e4190b3a"
+      }
+    ],
+    "probes": {
+      "file": "scripts/check-defect-classes.ps1"
+    },
+    "data_file": "review-data.md",
+    "excluded": {
+      "base_after_git_archive": 0,
+      "changes": 0,
+      "context": 0,
+      "context_paths": 0,
+      "paths": 0,
+      "probes": 0,
+      "links": 0
+    }
+  },
+  "panel_id": null,
+  "panel_state": null,
+  "panel_exit_code": 2,
+  "baskets": null,
+  "reviewers": [
+    {
+      "id": "codex",
+      "tool": "codex",
+      "model": "gpt-6.2-astra",
+      "role": "voting",
+      "state": null,
+      "exit_code": null,
+      "verdict": null,
+      "run_id": null,
+      "answer_file": null,
+      "ask_text_file": null,
+      "log_entry": false,
+      "probes": {
+        "file": "not_proven"
+      }
+    },
+    {
+      "id": "vibe",
+      "tool": "vibe",
+      "model": "zai-glm-5-3-flash",
+      "role": "advisory",
+      "state": null,
+      "exit_code": null,
+      "verdict": null,
+      "run_id": null,
+      "answer_file": null,
+      "ask_text_file": null,
+      "log_entry": false,
+      "probes": {
+        "file": "not_proven"
+      }
+    }
+  ]
+}

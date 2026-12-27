@@ -1,0 +1,18 @@
+{
+  "case_id": "demo-01",
+  "case_version": "1",
+  "title": "Add clamp_percent",
+  "diff": "--- a/percent.py\n+++ b/percent.py\n@@ -1,3 +1,12 @@\n+\"\"\"Percentage helpers.\"\"\"\n+\n+\n+def clamp_percent(value):\n+    \"\"\"Return value limited to the range 0 to 100.\"\"\"\n+    return max(0, min(100, value))\n+\n+\n+def to_ratio(value):\n+    \"\"\"Return the percentage as a ratio between 0 and 1.\"\"\"\n+    return clamp_percent(value) / 100\n",
+  "task": "Add clamp_percent: values are limited to the range 0 to 100.",
+  "contexts": {
+    "README.md": "percent.py limits percentages to the range 0 to 100.\n",
+    "tests/test_percent.py": "def test_lower_bound():\n    assert clamp_percent(-5) == 0\n"
+  },
+  "area": "core",
+  "meta": {
+    "case_class": "demo", "project": "demo", "repo": "demo-repo", "base_revision": "b1",
+    "candidate_revision": "c1", "source_manifest": null, "diff_hash": null,
+    "visible_requirements": "Add clamp_percent: values are limited to the range 0 to 100.",
+    "language": "python", "size": null, "risk_group": "low", "split": "demo", "defect_family": null
+  }
+}

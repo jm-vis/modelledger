@@ -1,0 +1,66 @@
+{
+ "experiment_id": "exp",
+ "arms": [
+  "l4_diff_only"
+ ],
+ "repetitions": 1,
+ "written_at": "2026-12-15T06:55:41+00:00",
+ "case_classes": [
+  "demo"
+ ],
+ "reviewer": {
+  "kind": "claude_cli",
+  "provider": "claude-code-cli",
+  "model": "fable",
+  "effort": "high"
+ },
+ "cli_version": "2.1.316",
+ "isolation_hash": "cf30f65b2c1edab38568affb1f7b5a8e58a35410061c29cf28a6923c2e1a5450",
+ "recipes": {
+  "l4_diff_only": "b68441bf"
+ },
+ "jobs": [
+  {
+   "run_id": "demo-01__l4_diff_only__r1",
+   "case_id": "demo-01",
+   "arm": "l4_diff_only",
+   "repetition": 1,
+   "pair_id": "demo-01__r1",
+   "roles": [],
+   "applicable": true,
+   "reason": null,
+   "input_hash": "692af8062e31d9e8ba86d34f10e964738e6ad7955140a666ae768d741d23c3eb",
+   "case_version": "1",
+   "area": "core",
+   "reference_version": "1"
+  },
+  {
+   "run_id": "demo-02__l4_diff_only__r1",
+   "case_id": "demo-02",
+   "arm": "l4_diff_only",
+   "repetition": 1,
+   "pair_id": "demo-02__r1",
+   "roles": [],
+   "applicable": true,
+   "reason": null,
+   "input_hash": "7e42b98f9ba4c49d92676ff8bfaca26ce45b31e976ed552b65cd6dbaa80f711c",
+   "case_version": "1",
+   "area": "net",
+   "reference_version": "1"
+  },
+  {
+   "run_id": "demo-03__l4_diff_only__r1",
+   "case_id": "demo-03",
+   "arm": "l4_diff_only",
+   "repetition": 1,
+   "pair_id": "demo-03__r1",
+   "roles": [],
+   "applicable": true,
+   "reason": null,
+   "input_hash": "ffcfe23bbae25b7bd951d66c35fca4d8f23d8e3597c50b42819f73d08a72d0cb",
+   "case_version": "1",
+   "area": "core",
+   "reference_version": "1"
+  }
+ ]
+}

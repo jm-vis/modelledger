@@ -1,0 +1,26 @@
+request: read - tool codex
+run: started - id mq-20270104T091500012Z-0a1b2c3d, format 7, rubric sha256:0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef
+origin: observed - claude 00000000-1111-4222-8333-444444444444, host h1-00112233445566778899aabbccddeeff
+call: ok - guest process ended
+proof: seen - model example-large-1, version 1.0.0, 68900 ms, 120400 tokens in, 1830 out, session 00000000-aaaa-4aaa-8aaa-000000000001
+thinking: requested - medium
+run started_at: observed - 2027-01-04T09:15:00.012Z
+run ended_at: observed - 2027-01-04T09:16:10.512Z
+run call_duration_ms: observed - 70500
+run guest_duration_ms: observed - 68900
+run model_requested: observed - example-large-1
+run model_reported: observed - example-large-1
+run route_provider: observed - openai
+run model_provider: not_supported - none
+run thinking_requested: observed - medium
+run thinking_effective: observed - medium
+run input_tokens: observed - 120400
+run output_tokens: observed - 1830
+run cached_input_tokens: observed - 96000
+run cache_creation_input_tokens: not_supported - none
+findings: 2 - MUST 1, SHOULD 1, MAY 0
+finding: F01 | MUST | src/slugs.py | line:12-14 | An empty title gives an empty slug; the caller builds a URL from it.
+finding: F02 | SHOULD | tests/test_slugs.py | line:3-9 | No test covers a title with two separators in a row.
+answer: written - one file
+log: written - one entry
+result: revise (10) - verdict line found

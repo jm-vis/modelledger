@@ -1,0 +1,1 @@
+{"type":"review","tool":"vibe","question":"Review src/slugs.py. Does it handle empty input, repeated separators and characters outside ASCII? Name file and line for every finding.","paths":["src/slugs.py","tests/test_slugs.py"]}

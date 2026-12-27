@@ -1,0 +1,7 @@
+{
+  "case_id": "fix-run1",
+  "arm": "l4_diff_only",
+  "title": "Reply probe",
+  "diff": "Reply with the single word OK and nothing else.",
+  "instructions": "You are a code reviewer. Follow the user instruction exactly."
+}

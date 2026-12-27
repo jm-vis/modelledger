@@ -22,5 +22,7 @@ node_modules/
 .DS_Store
 Thumbs.db
 
-# Local safety-net for deletes (a developer-machine hook, not part of the repository)
+# Working folders of local developer tools, not part of the repository
 .trash/
+_derived/
+_graph_code_modelledger/

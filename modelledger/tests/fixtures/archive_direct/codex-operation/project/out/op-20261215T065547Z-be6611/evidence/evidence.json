@@ -1,0 +1,16 @@
+{
+  "base_revision": "70ba06c45283c63c5471ec17be166978aca66e43",
+  "source_manifest": {
+    "pkg/a.py": "19736001a2c39162d9ae1170cceddc3f2ad2e106e2b8818e4e660efc6c097614",
+    "pkg/c.py": "42947f903018e05c80b8d9ea460f1e3f6d31e5b4bbcdd54f1dc9841fe149d313"
+  },
+  "diff_files": [
+    "change.diff"
+  ],
+  "order_file": "order.txt",
+  "project": "demo",
+  "repo": "mini",
+  "area": "pkg-area",
+  "title": "archive",
+  "task": "archive"
+}
