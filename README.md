@@ -216,8 +216,8 @@ Run each one as `python -m modelledger <command>`. All commands with their switc
 
 ## Status
 
-Version 0.1.0 is an alpha release and the first with the measuring tool itself. Commands and settings may still change
-before 1.0; see the [changelog](https://github.com/jm-vis/modelledger/blob/main/CHANGELOG.md) before you update.
+Version 0.1.1 is an alpha release. Commands and settings may still change before 1.0; see the
+[changelog](https://github.com/jm-vis/modelledger/blob/main/CHANGELOG.md) before you update.
 
 ## Documentation
 

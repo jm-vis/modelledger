@@ -1,4 +1,4 @@
-"""Load cases and reference solutions; build the reviewer input per course arm (RFC 0029, 13.2)."""
+"""Load cases and reference solutions; build the reviewer input per course arm (``CONTRACTS.md``, sections 7 and 8)."""
 
 import json
 import re

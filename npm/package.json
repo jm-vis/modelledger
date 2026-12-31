@@ -1,6 +1,6 @@
 {
   "name": "modelledger",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Records and measures AI review runs. The tool itself is the Python package vis-modelledger on PyPI.",
   "keywords": ["ai-coding-tools", "code-review", "llm", "metrics", "evaluation"],
   "license": "MIT",
@@ -10,6 +10,7 @@
     "type": "git",
     "url": "git+https://github.com/jm-vis/modelledger.git"
   },
+  "bugs": "https://github.com/jm-vis/modelledger/issues",
   "type": "module",
   "main": "index.js",
   "exports": "./index.js",

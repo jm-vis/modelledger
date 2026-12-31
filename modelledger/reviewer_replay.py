@@ -1,4 +1,4 @@
-"""Replay reviewer: answers come from stored files, no model is called (RFC 0029, phase 1)."""
+"""Replay reviewer: answers come from stored files, no model is called."""
 
 from datetime import UTC, datetime
 from pathlib import Path

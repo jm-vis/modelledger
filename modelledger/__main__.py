@@ -1,4 +1,4 @@
-"""Command line of modelledger: run, probe, score, report, assess, verify-ledger, selftest (RFC 0029).
+"""Record and measure AI review runs.
 
 Exit 0 on success, 1 on a domain error (message on stderr), 2 on a usage error (argparse) or when a
 probe failed (``run``, ``probe``): no run starts and the probe report is written along with any raw probe records.

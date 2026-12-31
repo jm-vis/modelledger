@@ -1,4 +1,4 @@
-"""Isolation and bait probe at the start of every experiment (RFC 0029 contract 6 and 13.2, P2c, P3a).
+"""Isolation and bait probe at the start of every experiment (``CONTRACTS.md``, section 12).
 
 ``check_start_record`` reads the start record of a ModelQuorum call or of a stored direct Claude or Codex call
 (removed in package D, the records stay readable): a violation (the call was not isolated) and a gap (evidence is

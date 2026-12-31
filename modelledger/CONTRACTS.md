@@ -746,7 +746,11 @@ Tools in `casebuild.py`; none derives anything from the text of a finding, all d
   `<op-id>/ledger-lines.json` (`assess` appends its rows there). Per `finding_id` the latest row applies (replacement
   rule, section 16; if it changes `run_id`, `raw_ref`, `cause`, `location`, `severity` or `defect_class`, that is an
   error). The experiment must have `comparison_kind` `operation`. Every `confirmed` finding needs exactly one
-  annotation, every annotation a `confirmed` finding of this experiment. It stops in each of these cases: there is no
+  annotation, every annotation a `confirmed` finding of this experiment. `confirmed_by` is required here (in
+  `add-defects` it stays optional): a commit hash of 7 to 40 hex characters and nothing else. It is compared with the
+  first word in `assessment_reason` of the finding that consists of 7 to 40 digits and lowercase letters a to f. Both
+  count as the same commit when one hash begins with the other; uppercase letters in `confirmed_by` make no difference.
+  It stops in each of these cases: `confirmed_by` breaks this rule, `assessment_reason` has no such word, there is no
   `confirmed` finding, there is no evidence, the case id already exists, one of the files already exists. Result:
   `<case_dir>/<case-id>/case.json` (`development`, `split` `house-p3`, `case_version` `1`, `candidate_revision` `None`,
   `diff_hash` over the diff files in order, `defect_family` the common `defect_class` of the confirmed findings,
@@ -853,6 +857,18 @@ yet contain with the same content (a row already booked without an index entry g
 `.p11.json`; the check for existence, rows and `.p11.json` stand under one lock, an existing `.p11.json` is never
 overwritten. If there already is a `reparse/<file stem>.json` on a restart, it must equal, except for the two times, the
 new reading of the archived run file; otherwise `ValueError` before the lock.
+
+**Minimum age.** The age counts from `written_at` of the plan. It must reach the time limit of the plan plus 60 seconds,
+or 3,600 seconds if the plan has no time limit. Without a readable plan the age counts from `written_at` of the
+`experiment` row in the ledger and must reach 3,600 seconds too. This applies to `score`, and to `settle_aborted` when
+`min_age_s` is missing or `None`; any other value of `min_age_s` replaces these limits.
+
+**Damaged files.** If `ledger-lines.json`, `plan.json` or the run file holds no valid JSON or only `null` at the closing,
+it is kept beside its place as `<name>.broken` and counts as missing. For `call.json` this applies only when the original
+plan is readable; otherwise the file is not looked at. Any other read error, such as missing permissions, stops the
+closing, and the file stays where it is. `repaired` in the run file names the repairs of the pass that writes the run
+file. `ledger-lines.json` is repaired before the check of the minimum age, and also before `assess` writes assessments. A
+repair by `assess`, or in a pass that does not close the experiment yet, is not listed in `repaired`.
 
 **Closing of old experiments.** `report` shows an experiment without a readable run file as `open` (not a ledger status), as
 far as the way of the report covers it: the package report `report --experiment <op-id>` requires a readable operation plan,

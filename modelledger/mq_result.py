@@ -1,4 +1,4 @@
-"""Reader for results of ModelQuorum, formats 4 to 7 (RFC 0029 Phase 4, packages M1, M1b and M1c).
+"""Reader for results of ModelQuorum, formats 4 to 7 (packages M1, M1b and M1c; ``CONTRACTS.md``, section 19).
 
 Reads the result of ``modelquorum ask --json`` and one line of the run log and translates them into the forms of the
 measuring system. ModelQuorum is an own, tested product of the house and the reader trusts it: it checks only that the

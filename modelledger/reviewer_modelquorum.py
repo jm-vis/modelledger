@@ -1,4 +1,4 @@
-"""ModelQuorum reviewer: at most one ``modelquorum ask`` call per review (RFC 0029 phase 4, package M2; the
+"""ModelQuorum reviewer: at most one ``modelquorum ask`` call per review (package M2; the
 session-file evidence of the guest ``codex`` is package M2b, that of the guest ``claude`` package M2c).
 
 ModelQuorum starts and isolates the guest tool and reports answer, proof, state and exit code; ``mq_result`` reads the

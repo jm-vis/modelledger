@@ -21,7 +21,7 @@ from io import StringIO
 from pathlib import Path
 from unittest import mock
 
-from modelledger import contracts, ledger
+from modelledger import contracts, ledger, mq_result
 from modelledger import house_round as hr
 from modelledger.__main__ import main
 
@@ -248,6 +248,34 @@ class A1Fields(Base):
         self.assertEqual(
             self.one("run", run_id=R14_CODEX)["quorum_state"], log_line(self.ev / "runs.jsonl", R14_CODEX)["state"]
         )
+
+    def test_format_4_takes_session_and_abort_reason_from_the_result(self):
+        """In format 4 the log line carries neither the guest session nor the abort reason, so both come from the
+        result. The round is the real one of format 6, its log lines and results rewritten to format 4."""
+        source = json.loads((self.rounds / f"{R15}-runde.json").read_text(encoding="utf-8"))
+        runs = {rev["tool"]: rev["run_id"] for rev in source["reviewers"]}
+        self.assertEqual(set(runs), {"codex", "vibe"})
+
+        def older(data, keys):
+            data["format_version"] = 4
+            for key in keys:
+                del data[key]
+
+        log, lines = self.ev / "runs.jsonl", []
+        for line in log.read_text(encoding="utf-8").splitlines():
+            data = json.loads(line)
+            if data["run_id"] in runs.values():
+                older(data, mq_result.LOG_KEYS_FROM_5)
+            lines.append(json.dumps(data, ensure_ascii=False))
+        log.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        panel = self.ev / "panel" / R15
+        session = json.loads((panel / "codex.ask.json").read_text(encoding="utf-8"))["session_id"]
+        self.assertTrue(session)
+        for rev in source["reviewers"]:
+            self.edit_json(panel / f"{rev['id']}.ask.json", lambda d: older(d, mq_result.ASK_KEYS_FROM_5))
+        self.imp(R15)
+        self.assertEqual(self.one("run", run_id=runs["codex"])["session_ref"], session)
+        self.assertEqual(self.one("run", run_id=runs["vibe"])["abort_reason"], "turn_limit")
 
     def test_cache_creation_alone_is_usage(self):
         log = self.ev / "runs.jsonl"

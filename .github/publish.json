@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "python": "3.12.13",
+  "node": "24.24.0",
+  "test": ["uv", "run", "--locked", "python", "-B", "-m", "pytest", "modelledger/tests", "-q", "-p", "no:cacheprovider"],
+  "pypi": {
+    "name": "vis-modelledger",
+    "path": ".",
+    "package": "modelledger/",
+    "exclude": ["modelledger/tests/", "modelledger/cases/house/"],
+    "sdist": [".gitignore", "CHANGELOG.md", "LICENSE", "README.md", "pyproject.toml"],
+    "version": ["python", "-c", "import modelledger; print(modelledger.__version__)"],
+    "smoke": ["python", "-m", "modelledger", "selftest", "--out", "st"]
+  },
+  "npm": {
+    "name": "modelledger",
+    "path": "npm",
+    "files": ["LICENSE", "README.md", "index.js", "package.json"],
+    "version": ["node", "--input-type=module", "-e", "import {version} from 'modelledger'; console.log(version)"]
+  }
+}

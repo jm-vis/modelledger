@@ -1,4 +1,4 @@
-"""Metrics for the review-metrics experiments (RFC 0029 measurement contract, 7 and 13.4).
+"""Metrics for the review-metrics experiments (``CONTRACTS.md``, sections 9 and 10).
 
 Rates are fractions between 0 and 1 (float); a rate without denominator is ``None``.
 No rounding and no percent conversion here (the report does that). Standard library only.

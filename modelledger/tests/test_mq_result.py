@@ -262,6 +262,7 @@ class RealResultCodex(unittest.TestCase):
         result = mq_result.read_log_line(text_of("log-line-vibe.json"))
         self.assertEqual(result, EXPECTED_LOG)
         self.assertEqual(set(result), set(mq_result.MQ_LOG_FORM))
+        self.assertEqual(len(mq_result.MQ_LOG_FORM), len(set(mq_result.MQ_LOG_FORM)))
         self.assertEqual(result["panel"], {"id": "mqp-20261203T190021065Z-ed540ca9", "seat": "vibe", "round": 2})
 
 
@@ -1231,6 +1232,13 @@ class Format5(unittest.TestCase):
             self.assertEqual(LOG_READER(dump(log)), {**EXPECTED_F6_LOG_REVISE, "format_version": 5, key: value}, key)
             ask = f6("ask-f6-codex-revise.json", 5)
             log = f6("log-f6-codex-revise.json", 5)
+
+    def test_plain_question_in_format_5(self):
+        """The fixtures of B12 and B14 with ``format_version`` 5 give their expectation with ``format_version`` 5."""
+        ask = f6("ask-f6-codex-plain.json", 5)
+        log = f6("log-f6-codex-plain.json", 5)
+        self.assertEqual(ASK_READER(dump(ask)), {**EXPECTED_F6_PLAIN, "format_version": 5})
+        self.assertEqual(LOG_READER(dump(log)), {**EXPECTED_F6_LOG_PLAIN, "format_version": 5})
 
 
 class AbortReason(unittest.TestCase):

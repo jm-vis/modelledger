@@ -1,4 +1,4 @@
-"""Import of finished ModelQuorum house rounds into project ledgers (RFC 0029 Phase 4, package M3).
+"""Import of finished ModelQuorum house rounds into project ledgers (package M3; ``CONTRACTS.md``, section 20).
 
 A house round is one formal review, of a plan or a code gate by the house runner or a panel taken over by
 ``import-panel``: its round file ``<stem>-runde.json`` (written by the house runner or by ``panel_import``), one line

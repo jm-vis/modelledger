@@ -1,8 +1,8 @@
 """Field set 1.0, data forms and validation for the review-metrics ledger.
 
-Source of truth is RFC 0029 measurement contract, section 13 (addendum 1.0):
-13.2 course arms, 13.4 counting modes, 13.5 field set. Plain tuples, dicts and
-functions only; standard library only.
+``CONTRACTS.md`` describes these forms: the field set (section 1), the data
+forms (section 7), the arms (section 8) and the counting modes (section 9).
+Plain tuples, dicts and functions only; standard library only.
 
 Rates are fractions between 0 and 1; a rate that is not defined (denominator 0)
 is ``None``. Only the report converts to percent with two decimals.

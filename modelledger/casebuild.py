@@ -6,7 +6,7 @@
 The spec describes one case; its defects come from the spec or from ``--defects``. The reference
 solution is written to ``--reference-dir`` only, never into the case folder.
 
-Maintenance of the case set (RFC 0029, addendum 1.2, no. 2, 5 and 6):
+Maintenance of the case set (``CONTRACTS.md``, section 13):
 
     casebuild add-defects --source <references> --target <new references> --batch <annotations.json>
         --cases <case folder>

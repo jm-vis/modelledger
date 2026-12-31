@@ -1,4 +1,4 @@
-"""Markdown report from the report input form (RFC 0029 measurement contract, 7 and 13.4).
+"""Markdown report from the report input form (``CONTRACTS.md``, section 7).
 
 Both counting modes (course, contract) are always shown. Rates arrive as fractions; only here they
 become percent with two decimals, ``None`` is "n/a" (not defined). The parts of phase 2 (limit of

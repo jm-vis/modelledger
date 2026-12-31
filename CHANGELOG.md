@@ -6,6 +6,22 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-31
+
+### Fixed
+
+- The help and the module documentation no longer name a document that is not public. `modelledger/README.md` and
+  `modelledger/CONTRACTS.md` now also state the default `workdir` of `session_link`, the commit rule for `confirmed_by`
+  in `from-review`, the minimum age for closing an old run without a result, and what happens to damaged files.
+- The source distribution on PyPI now includes `CHANGELOG.md`.
+- The npm page now shows the banner, explains what ModelLedger does and how to start, and links to the issues on
+  GitHub.
+
+### Changed
+
+- New versions are published to PyPI and npm by one GitHub workflow. It runs the tests, builds each package once, compares
+  the content with the release commit, tries the installed packages and uploads them after approval, without a stored token.
+
 ## [0.1.0] - 2026-12-28
 
 The first release with the measuring tool itself. Version 0.0.1 was the package scaffold.
